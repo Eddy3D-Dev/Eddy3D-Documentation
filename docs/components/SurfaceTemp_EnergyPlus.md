@@ -12,7 +12,7 @@ Surface temperatures via EnergyPlus, mapped onto a solved VF Model. The counterp
 | VF Model | VF | Solved view-factor model from MRT Scene. | `Generic Data` |
 | EPW | W | Path to the EPW weather file. | `Text` |
 | Settings | C | Optional MRT Settings — view-factor cutoff percentile, small-face cutoff and the engine timeout are read here. | `Generic Data` |
-| Engine |  | Run EnergyPlus natively, via the bundled container image (Podman/Docker), or with the in-house host/GPU thermal + EcoRoof solver (zero EnergyPlus). | `Text` |
+| Engine |  | Run with the in-house host/GPU thermal + EcoRoof solver (default, zero EnergyPlus), natively with installed EnergyPlus, or via the bundled container image (Podman/Docker). | `Text` |
 | Run | R | Run EnergyPlus. | `Boolean` |
 
 #### Output

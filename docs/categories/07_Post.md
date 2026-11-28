@@ -250,6 +250,14 @@
             <div class="index-quicklink-text">Reads the storm against regions you drew — courtyards, plots, streets: how deep each one stood, whether it passed the threshold, and how much of the ground draining into it lies outside it.</div>
         </div>
     </a>
+    <a href="/components/Screenshot/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Screenshot.png" class="nav-gh-icon"> Screenshot
+            </div>
+            <div class="index-quicklink-text">Save the active Rhino viewport as high-resolution PNGs from standard views: top, four isometrics and eight perspectives, ticked on in Views. Every view is framed on the bounding box of the wired Geometry with the same Margin, so the pictures of two design variants line up when the same geometry frames both. Uses the viewport's current display mode on a white background, without grid or axes; right-click for a transparent background, the clay look or outlines on the wired Geometry, and a north arrow. A legend on the canvas is also saved on its own, as <Name>_Legend_<Size>.png. Your own view is restored afterwards.</div>
+        </div>
+    </a>
     <a href="/components/Study_Report/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">

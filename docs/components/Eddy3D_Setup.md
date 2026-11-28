@@ -8,10 +8,10 @@ Opens the Eddy3D setup window: what each simulation capability needs, what is mi
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Open | O | Open the setup window. | `Boolean` |
+| Open |  | Flip true (or click Open Setup) to open the setup window. | `Boolean` |
 
 #### Output
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Status | St | What the setup surface reports — the registered catalog, or why it could not open. | `Text` |
+| Status |  | Live summary of detected simulation engines on this machine, or why setup could not open. | `Text` |

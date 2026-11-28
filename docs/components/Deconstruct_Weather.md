@@ -9,7 +9,7 @@ Deconstruct a Weather object into hourly time series values. More outputs: zoom 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | Weather |  | Weather object, or an EPW file path (e.g. from Download Weather), to deconstruct. | `Generic Data` |
-| Period |  | Slice of the year to output: Year (default), a season, or a single month. Every hourly output is cut to that period's hours, Hour of Year included, so the HOY list can drive UTCI, Sun Hours or any other HOY input for the same hours. Seasons are named by their months (Winter = Dec-Feb), so a southern-hemisphere EPW reads unambiguously. Header values (Latitude, Elevation, ...) are not hourly and are never cut. | `Text` |
+| Period |  | Slice of the year to output: Year (default), a season, a single month, or hours of the year as one integer or a list of integers (0-8759, as the Hour of Year output writes them; from a text panel a single number 0-16 is read as a period index). Every hourly output is cut to that period's hours, Hour of Year included, so the HOY list can drive UTCI, Sun Hours or any other HOY input for the same hours. Seasons are named by their months (Winter = Dec-Feb), so a southern-hemisphere EPW reads unambiguously. Header values (Latitude, Elevation, ...) are not hourly and are never cut. | `Text` |
 
 #### Output
 

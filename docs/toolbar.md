@@ -30,14 +30,15 @@
 <a href="/components/Wind_Rose_Cluster/" class="GhComponentItem" below-dataComment="Wind Rose Cluster"><img src="/images/icons/Wind_Rose_Cluster.png" class="gh-component-selected" alt="Wind Rose Cluster" /></a>
 <a href="/components/Adaptive_Terrain/" class="GhComponentItem" above-dataComment="Adaptive Terrain"><img src="/images/icons/Adaptive_Terrain.png" class="gh-component-selected" alt="Adaptive Terrain" /></a>
 <a href="/components/City_Surface/" class="GhComponentItem" below-dataComment="City Surface"><img src="/images/icons/City_Surface.png" class="gh-component-selected" alt="City Surface" /></a>
-<a href="/components/LiDAR_Site/" class="GhComponentItem" above-dataComment="LiDAR Site"><img src="/images/icons/LiDAR_Site.png" class="gh-component-selected" alt="LiDAR Site" /></a>
-<a href="/components/Analysis_Period/" class="GhComponentItem" below-dataComment="Analysis Period"><img src="/images/icons/Analysis_Period.png" class="gh-component-selected" alt="Analysis Period" /></a>
-<a href="/components/Calendar/" class="GhComponentItem" above-dataComment="Calendar"><img src="/images/icons/Calendar.png" class="gh-component-selected" alt="Calendar" /></a>
-<a href="/components/Hour_of_Year/" class="GhComponentItem" below-dataComment="Hour of Year"><img src="/images/icons/Hour_of_Year.png" class="gh-component-selected" alt="Hour of Year" /></a>
-<a href="/components/Translate_Date_To_Hours/" class="GhComponentItem" above-dataComment="Translate Date To Hours"><img src="/images/icons/Translate_Date_To_Hours.png" class="gh-component-selected" alt="Translate Date To Hours" /></a>
-<a href="/components/STL_Exporter/" class="GhComponentItem" below-dataComment="STL Exporter"><img src="/images/icons/STL_Exporter.png" class="gh-component-selected" alt="STL Exporter" /></a>
-<a href="/components/Safety_Toggle/" class="GhComponentItem" above-dataComment="Safety Toggle"><img src="/images/icons/Safety_Toggle.png" class="gh-component-selected" alt="Safety Toggle" /></a>
-<a href="/components/Settle_Data/" class="GhComponentItem" below-dataComment="Settle Data"><img src="/images/icons/Settle_Data.png" class="gh-component-selected" alt="Settle Data" /></a>
+<a href="/components/Import_GIS_Layer/" class="GhComponentItem" above-dataComment="Import GIS Layer"><img src="/images/icons/Import_GIS_Layer.png" class="gh-component-selected" alt="Import GIS Layer" /></a>
+<a href="/components/LiDAR_Site/" class="GhComponentItem" below-dataComment="LiDAR Site"><img src="/images/icons/LiDAR_Site.png" class="gh-component-selected" alt="LiDAR Site" /></a>
+<a href="/components/Analysis_Period/" class="GhComponentItem" above-dataComment="Analysis Period"><img src="/images/icons/Analysis_Period.png" class="gh-component-selected" alt="Analysis Period" /></a>
+<a href="/components/Calendar/" class="GhComponentItem" below-dataComment="Calendar"><img src="/images/icons/Calendar.png" class="gh-component-selected" alt="Calendar" /></a>
+<a href="/components/Hour_of_Year/" class="GhComponentItem" above-dataComment="Hour of Year"><img src="/images/icons/Hour_of_Year.png" class="gh-component-selected" alt="Hour of Year" /></a>
+<a href="/components/Translate_Date_To_Hours/" class="GhComponentItem" below-dataComment="Translate Date To Hours"><img src="/images/icons/Translate_Date_To_Hours.png" class="gh-component-selected" alt="Translate Date To Hours" /></a>
+<a href="/components/STL_Exporter/" class="GhComponentItem" above-dataComment="STL Exporter"><img src="/images/icons/STL_Exporter.png" class="gh-component-selected" alt="STL Exporter" /></a>
+<a href="/components/Safety_Toggle/" class="GhComponentItem" below-dataComment="Safety Toggle"><img src="/images/icons/Safety_Toggle.png" class="gh-component-selected" alt="Safety Toggle" /></a>
+<a href="/components/Settle_Data/" class="GhComponentItem" above-dataComment="Settle Data"><img src="/images/icons/Settle_Data.png" class="gh-component-selected" alt="Settle Data" /></a>
 </div>
 </div>
 <div class="SubGroup-Title">Pre</div>
@@ -220,6 +221,7 @@
 <a href="/components/Read_checkMesh/" class="GhComponentItem" below-dataComment="Read checkMesh"><img src="/images/icons/Read_checkMesh.png" class="gh-component-selected" alt="Read checkMesh" /></a>
 <a href="/components/Ponding_Report/" class="GhComponentItem" above-dataComment="Ponding Report"><img src="/images/icons/Ponding_Report.png" class="gh-component-selected" alt="Ponding Report" /></a>
 <a href="/components/Region_Report/" class="GhComponentItem" below-dataComment="Region Report"><img src="/images/icons/Region_Report.png" class="gh-component-selected" alt="Region Report" /></a>
+<a href="/components/Screenshot/" class="GhComponentItem" above-dataComment="Screenshot"><img src="/images/icons/Screenshot.png" class="gh-component-selected" alt="Screenshot" /></a>
 <a href="/components/Study_Report/" class="GhComponentItem" below-dataComment="Study Report"><img src="/images/icons/Study_Report.png" class="gh-component-selected" alt="Study Report" /></a>
 <a href="/components/Sun_Report/" class="GhComponentItem" above-dataComment="Sun Report"><img src="/images/icons/Sun_Report.png" class="gh-component-selected" alt="Sun Report" /></a>
 <a href="/components/Ventilation_Comfort_Report/" class="GhComponentItem" below-dataComment="Ventilation Comfort Report"><img src="/images/icons/Ventilation_Comfort_Report.png" class="gh-component-selected" alt="Ventilation Comfort Report" /></a>

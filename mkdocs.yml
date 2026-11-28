@@ -61,6 +61,7 @@ nav:
           - "<img src='/images/icons/Wind_Rose_Cluster.png' class='nav-gh-icon' /> Wind Rose Cluster": components/Wind_Rose_Cluster.md
           - "<img src='/images/icons/Adaptive_Terrain.png' class='nav-gh-icon' /> Adaptive Terrain": components/Adaptive_Terrain.md
           - "<img src='/images/icons/City_Surface.png' class='nav-gh-icon' /> City Surface": components/City_Surface.md
+          - "<img src='/images/icons/Import_GIS_Layer.png' class='nav-gh-icon' /> Import GIS Layer": components/Import_GIS_Layer.md
           - "<img src='/images/icons/LiDAR_Site.png' class='nav-gh-icon' /> LiDAR Site": components/LiDAR_Site.md
           - "<img src='/images/icons/Analysis_Period.png' class='nav-gh-icon' /> Analysis Period": components/Analysis_Period.md
           - "<img src='/images/icons/Calendar.png' class='nav-gh-icon' /> Calendar": components/Calendar.md
@@ -221,6 +222,7 @@ nav:
           - "<img src='/images/icons/Read_checkMesh.png' class='nav-gh-icon' /> Read checkMesh": components/Read_checkMesh.md
           - "<img src='/images/icons/Ponding_Report.png' class='nav-gh-icon' /> Ponding Report": components/Ponding_Report.md
           - "<img src='/images/icons/Region_Report.png' class='nav-gh-icon' /> Region Report": components/Region_Report.md
+          - "<img src='/images/icons/Screenshot.png' class='nav-gh-icon' /> Screenshot": components/Screenshot.md
           - "<img src='/images/icons/Study_Report.png' class='nav-gh-icon' /> Study Report": components/Study_Report.md
           - "<img src='/images/icons/Sun_Report.png' class='nav-gh-icon' /> Sun Report": components/Sun_Report.md
           - "<img src='/images/icons/Ventilation_Comfort_Report.png' class='nav-gh-icon' /> Ventilation Comfort Report": components/Ventilation_Comfort_Report.md
