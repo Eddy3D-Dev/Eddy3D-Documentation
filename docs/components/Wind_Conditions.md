@@ -8,7 +8,7 @@ Bin a year of EPW wind into direction sectors — frequency, speed histogram, me
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| EPW |  | Path to the EPW weather file (Download Weather's EPW output). | `Text` |
+| EPW |  | Path to the EPW weather file (Download Weather's EPW output). | `Generic Data` |
 | Sectors | N | Direction sectors around the compass; 16 = 22.5° sectors centred on the compass points (N, NNE, …). 8 and 36 are the other common choices. | `Integer` |
 | Solve Sectors | Solve | How many sectors to SIMULATE. 0 or ≥ Sectors solves every sector; a divisor of Sectors takes every k-th (8 of 16 = the 45° compass); anything else takes the most frequent. The Directions/Speeds outputs and the ABL follow this choice; the record keeps every sector for the report. | `Integer` |
 | Calm Threshold | Calm | Speeds below this (m/s) are calm: no usable direction, excluded from the sectors and reported as the calm share. | `Number` |

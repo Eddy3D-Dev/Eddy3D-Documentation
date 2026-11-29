@@ -10,7 +10,7 @@ Surface temperatures via EnergyPlus, mapped onto a solved VF Model. The counterp
 | ---- | -------- | ----------- | ---- |
 | Working Directory | Dir | Folder the EnergyPlus case is written to. Unwired = a folder named after this document's study under the Eddy3D MRT folder in your home directory. | `Text` |
 | VF Model | VF | Solved view-factor model from MRT Scene. | `Generic Data` |
-| EPW | W | Path to the EPW weather file. | `Text` |
+| EPW | W | Path to an EPW weather file or a Weather object (e.g. WRF Weather). | `Generic Data` |
 | Settings | C | Optional MRT Settings — view-factor cutoff percentile, small-face cutoff and the engine timeout are read here. | `Generic Data` |
 | Engine |  | Run with the in-house host/GPU thermal + EcoRoof solver (default, zero EnergyPlus), natively with installed EnergyPlus, or via the bundled container image (Podman/Docker). | `Text` |
 | Run | R | Run EnergyPlus. | `Boolean` |

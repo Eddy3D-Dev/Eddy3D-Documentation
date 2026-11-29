@@ -20,6 +20,7 @@ Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is ideal
 | Output Variables | Out | PALM data_output names, one per item — pick from the catalog or type any name PALM knows. Empty uses the default set: pedestrian-level u/v/w/theta, surface temperature, and PET/UTCI/MRT when Comfort is on. | `Text` |
 | Comfort | C | Run radiation and biometeorology (PET, UTCI, MRT maps). Off makes a plain LES — faster, wind only. | `Boolean` |
 | Cores | N | MPI ranks for the run. Empty picks them automatically at launch: the container daemon's CPU count (on macOS and Docker Desktop the VM's allotment is the real ceiling), capped so every rank owns a worthwhile patch of the grid. | `Integer` |
+| ABL |  | Optional ABL Flow, Uniform Flow, or WRF ABL (IAblBoundary). Wired, its reference speed and wind direction override Wind Speed and Wind Direction. | `Generic Data` |
 
 #### Output
 

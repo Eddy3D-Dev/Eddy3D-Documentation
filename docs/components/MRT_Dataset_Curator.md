@@ -11,7 +11,7 @@ Export the solved MRT field as a machine-learning dataset: one row per sensor pe
 | Probes | X | Solved probes from the MRT component. Sensors that never went through the solve carry no MRT series and are rejected. | `Generic Data` |
 | Buildings | B | Building Breps or meshes, used for the signed-distance and roof-height features. Leave unconnected to write those columns as NaN. | `Geometry` |
 | UTCI | U | Optional UTCI tree from the UTCI (Simulation) component, {hour}(probes) or {probe}(hours). Branch order must match the Probes list. Unconnected writes NaN. | `Number` |
-| EPW | W | Path to the EPW weather file — supplies the hourly climate columns (DNI, DHI, GHI, dry-bulb, RH, wind, sun position). Unconnected writes those columns as NaN. | `Text` |
+| EPW | W | Path to an EPW weather file or a Weather object — supplies the hourly climate columns (DNI, DHI, GHI, dry-bulb, RH, wind, sun position). Unconnected writes those columns as NaN. | `Generic Data` |
 | Folder | F | Output folder for the CSV parts. Created if it does not exist. | `Text` |
 | Name | N | File-name stem; parts are written as {Name}_part0001.csv. Defaults to the folder name. | `Text` |
 | Ground Level | G | Datum the relative height and roof height are measured from. Defaults to the lowest sensor. Pin it explicitly when curating several cases into one dataset, or the datum shifts with the sensor grid and the height features stop being comparable. | `Number` |

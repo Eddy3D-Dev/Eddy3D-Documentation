@@ -8,7 +8,7 @@ Tags Breps or Meshes as a radiation surface for an MRT analysis. Breps are meshe
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Geometry | G | Surface geometry: Breps (meshed at Patch Size) or Meshes (faces larger than Patch Size are split to it; with Temperature given per face and no Temperature Points they are kept). | `Geometry` |
+| Geometry | G | Surface geometry: Breps (meshed at Patch Size), Meshes (faces larger than Patch Size are split to it; with Temperature given per face and no Temperature Points they are kept), or tree objects (Outdoor Trees / Outdoor+ Vegetation Region). | `Generic Data` |
 | Type | T | Surface type. Drives the default reflectance, the EnergyPlus construction, and the type-specific view-factor totals. | `Text` |
 | Simulated | S | True if the surface temperature is solved; false treats it as ambient. | `Boolean` |
 | Patch Size | P | Target patch edge length (m) for view-factor resolution: each patch radiates from its centre, so keep it near the sensor's distance to the surface. | `Number` |
