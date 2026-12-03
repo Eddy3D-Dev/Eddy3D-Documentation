@@ -12,9 +12,9 @@ Create, write, and manage an Eddy3D outdoor wind simulation case. Method: Kastne
 | Working Directory | Dir | Folder for case files and results (default: %USERPROFILE%/Eddy3D/Outdoor). | `Text` |
 | Boundary Conditions | BC | Boundary conditions from the ABL or Uniform Flow component, carrying the wind directions (required for Write Case). | `Generic Data` |
 | Domain Parameters | Domain | Domain parameters from the Box Domain or Cylinder Domain component (box with auto extents when empty). | `Generic Data` |
-| Buildings | Bldgs | Closed building meshes (required for Write Case). | `Mesh` |
+| Buildings | Bldgs | Closed building meshes (required for Write Case). | `Geometry` |
 | Trees |  | Tree canopy meshes or Tree porous-zone objects from the Tree component (optional). | `Generic Data` |
-| Terrain |  | Terrain mesh (optional). It becomes the domain FLOOR. A Box domain is sized from the buildings and trees alone, so make the terrain cover its whole footprint — the component warns with the Terrain Radius it needs when it does not. | `Mesh` |
+| Terrain |  | Terrain mesh (optional). It becomes the domain FLOOR. A Box domain is sized from the buildings and trees alone, so make the terrain cover its whole footprint — the component warns with the Terrain Radius it needs when it does not. | `Geometry` |
 | Mesh Settings | MeshSet | Mesh settings from the Mesh Settings component. | `Generic Data` |
 | Run Settings | RunSet | Run settings from the Run Settings component. | `Generic Data` |
 | Ground Roughness | GroundZ0 | Ground roughness zones from the Ground Roughness or Land Cover Roughness component (optional). Each zone becomes its own ground patch with an explicit roughness length z0; floor area not covered by a zone keeps the global ABL roughness. With a Terrain, every zone becomes the terrain under its footprint (a Ground Roughness plate included), in list order — where zones overlap the first one wins, and a zone left with no terrain cell is skipped (a Remark counts them). | `Generic Data` |

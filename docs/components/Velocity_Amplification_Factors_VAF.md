@@ -10,7 +10,7 @@ Compute Velocity Amplification Factors (VAF) and annual wind speed at probes fro
 | ---- | -------- | ----------- | ---- |
 | Boundary Conditions | BC | OutdoorBoundaryConditions object from the ABL or Uniform Flow component. | `Generic Data` |
 | Wind Velocity | U | DataTree {direction}[probe] of velocity vectors from the CFD probe results, OR of scalar wind speeds (m/s) from the Wind Predictor's Values output — either engine feeds the same annual wind field. | `Generic Data` |
-| EPW |  | Path to the EPW weather file. | `Text` |
+| EPW |  | Path to the EPW weather file. | `Generic Data` |
 | Probe Height | Height | Probing/pedestrian height in meters. | `Number` |
 | Interpolate | Interp | How each weather hour's direction is mapped onto the simulated directions — for any number of them. Interpolate blends the two BRACKETING directions by angular proximity; Nearest snaps to the closest simulated direction. A wired boolean from an older document still works: True means Interpolate, False means Nearest. | `Text` |
 | Points | P | Optional probe points in the same order as the Wind Velocity tree's branches. Embedded into the Wind Speed output so downstream components — the Pedestrian Wind Comfort mesh — know where each series lives without extra wiring. | `Point` |

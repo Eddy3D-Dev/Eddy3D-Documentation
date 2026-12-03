@@ -10,9 +10,9 @@ Solves MRT on a prepared VF Model: shortwave (direct raycast, or Radiance DDS wh
 | ---- | -------- | ----------- | ---- |
 | Working Directory | Dir | Folder the Radiance case is written to. Only needed when MRT Settings enables Radiance Reflections. | `Text` |
 | VF Model | VF | Solved model from MRT Scene, optionally enriched by SurfaceTemp (EnergyPlus). Not needed to see the results a reopened document was saved with. | `Generic Data` |
-| EPW | W | Path to the EPW weather file. | `Text` |
+| EPW | W | Path to an EPW weather file or a Weather object (e.g. WRF Weather). | `Generic Data` |
 | Settings | C | Optional MRT Settings. Unconnected = fast pure-C# path (raycast shortwave). | `Generic Data` |
-| Engine |  | Run Radiance natively, via the bundled container image, or with the in-house host/OpenCL GPU DDS tracer (zero Radiance). Only relevant when MRT Settings enables Radiance Reflections. | `Text` |
+| Engine |  | Run with the in-house host/OpenCL GPU DDS tracer (default, zero Radiance), natively with installed Radiance, or via the bundled container image. Only relevant when MRT Settings enables Radiance Reflections. | `Text` |
 | Compute | Comp | Who runs the view-factor-weighted longwave accumulation (probes x polygons x 8760 h). Auto: the OpenCL GPU when one answers, else the CPU; a fallback is reported in the log and as a warning. CPU: the parallel loop. GPU: refuse to run silently on the CPU. The GPU's rows are bit-identical to the CPU's. A model with tree crowns always runs on the CPU. | `Text` |
 | Run | R | Solve MRT. | `Boolean` |
 

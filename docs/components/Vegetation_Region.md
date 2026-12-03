@@ -8,7 +8,7 @@ Create a vegetation region from tree crown solids. Pick a Tree Type preset for a
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Vegetation Mesh | Mesh | Tree crown / vegetation solids (closed meshes). Model the canopy volume, not the trunk. | `Mesh` |
+| Vegetation Mesh | Mesh | Tree crown / vegetation solids (closed meshes). Model the canopy volume, not the trunk. Optional when Generate 3D Tree from Point is enabled. | `Generic Data` |
 | Leaf Area Density | LAD | Leaf area density (m2 of leaf per m3 of crown). Only used when Tree Type is Custom; presets bring their own typical value. | `Number` |
 | Vegetation Properties | Props | Optional vegetation property settings (from the Vegetation Properties component). Carries Cd and the transpiration/radiation coefficients; defaults are used when unwired. | `Generic Data` |
 | Mesh Settings | MeshSet | Optional meshing settings for vegetation. | `Generic Data` |

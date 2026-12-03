@@ -10,7 +10,7 @@ Solves outdoor surface temperature per analysis point via the frequency-domain a
 | ---- | -------- | ----------- | ---- |
 | Points | P | Analysis points. | `Point` |
 | Vectors | Vec | Normal vector at each analysis point (e.g. from Eddy3D's Brep Grid Points), one per point. | `Vector` |
-| EPW | W | Path to an EPW weather file. | `Text` |
+| EPW | W | Path to an EPW weather file or a Weather object (e.g. WRF Weather). | `Generic Data` |
 | Material | Mat | SurfaceTemp material (from the SurfaceTemp Material component). | `Generic Data` |
 | Indoor Temp | Tin | Indoor design temperature (°C) for wall/roof materials. Ignored for ground materials, which use the EPW annual mean air temperature instead. | `Number` |
 | Sky View | Sky | Optional sky view factor (0-1) per analysis point, from Sky Exposure. One value per point, or a single value for all points. Unconnected points fall back to the ideal tilt-based value (no context occlusion). | `Number` |

@@ -8,7 +8,7 @@ Build a solid building region for the UMF case: from the façade surface meshes,
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Building Mesh | Mesh | Building façade surface meshes. The wall layers are extruded inward from these surfaces, so supply the outer building surfaces (not closed solids). | `Mesh` |
+| Building Mesh | Mesh | Building façade surface meshes. The wall layers are extruded inward from these surfaces, so supply the outer building surfaces (not closed solids). | `Geometry` |
 | Outer Material | OM | Material of the outer wall layer — the façade-side layer extruded inward from the mesh. | `Generic Data` |
 | Inner Material | IM | Material of the inner wall layer — the interior-side layer behind the outer layer. | `Generic Data` |
 | Outer Thickness | OT | Thickness of the outer wall layer, in meters. Optional; default is 0.1. | `Number` |

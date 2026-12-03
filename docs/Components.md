@@ -31,14 +31,15 @@
 <a href="/components/Wind_Rose_Cluster/" class="GhComponentItem" below-dataComment="Wind Rose Cluster"><img src="/images/icons/Wind_Rose_Cluster.png" class="gh-component-selected" alt="Wind Rose Cluster" /></a>
 <a href="/components/Adaptive_Terrain/" class="GhComponentItem" above-dataComment="Adaptive Terrain"><img src="/images/icons/Adaptive_Terrain.png" class="gh-component-selected" alt="Adaptive Terrain" /></a>
 <a href="/components/City_Surface/" class="GhComponentItem" below-dataComment="City Surface"><img src="/images/icons/City_Surface.png" class="gh-component-selected" alt="City Surface" /></a>
-<a href="/components/LiDAR_Site/" class="GhComponentItem" above-dataComment="LiDAR Site"><img src="/images/icons/LiDAR_Site.png" class="gh-component-selected" alt="LiDAR Site" /></a>
-<a href="/components/Analysis_Period/" class="GhComponentItem" below-dataComment="Analysis Period"><img src="/images/icons/Analysis_Period.png" class="gh-component-selected" alt="Analysis Period" /></a>
-<a href="/components/Calendar/" class="GhComponentItem" above-dataComment="Calendar"><img src="/images/icons/Calendar.png" class="gh-component-selected" alt="Calendar" /></a>
-<a href="/components/Hour_of_Year/" class="GhComponentItem" below-dataComment="Hour of Year"><img src="/images/icons/Hour_of_Year.png" class="gh-component-selected" alt="Hour of Year" /></a>
-<a href="/components/Translate_Date_To_Hours/" class="GhComponentItem" above-dataComment="Translate Date To Hours"><img src="/images/icons/Translate_Date_To_Hours.png" class="gh-component-selected" alt="Translate Date To Hours" /></a>
-<a href="/components/STL_Exporter/" class="GhComponentItem" below-dataComment="STL Exporter"><img src="/images/icons/STL_Exporter.png" class="gh-component-selected" alt="STL Exporter" /></a>
-<a href="/components/Safety_Toggle/" class="GhComponentItem" above-dataComment="Safety Toggle"><img src="/images/icons/Safety_Toggle.png" class="gh-component-selected" alt="Safety Toggle" /></a>
-<a href="/components/Settle_Data/" class="GhComponentItem" below-dataComment="Settle Data"><img src="/images/icons/Settle_Data.png" class="gh-component-selected" alt="Settle Data" /></a>
+<a href="/components/Import_GIS_Layer/" class="GhComponentItem" above-dataComment="Import GIS Layer"><img src="/images/icons/Import_GIS_Layer.png" class="gh-component-selected" alt="Import GIS Layer" /></a>
+<a href="/components/LiDAR_Site/" class="GhComponentItem" below-dataComment="LiDAR Site"><img src="/images/icons/LiDAR_Site.png" class="gh-component-selected" alt="LiDAR Site" /></a>
+<a href="/components/Analysis_Period/" class="GhComponentItem" above-dataComment="Analysis Period"><img src="/images/icons/Analysis_Period.png" class="gh-component-selected" alt="Analysis Period" /></a>
+<a href="/components/Calendar/" class="GhComponentItem" below-dataComment="Calendar"><img src="/images/icons/Calendar.png" class="gh-component-selected" alt="Calendar" /></a>
+<a href="/components/Hour_of_Year/" class="GhComponentItem" above-dataComment="Hour of Year"><img src="/images/icons/Hour_of_Year.png" class="gh-component-selected" alt="Hour of Year" /></a>
+<a href="/components/Translate_Date_To_Hours/" class="GhComponentItem" below-dataComment="Translate Date To Hours"><img src="/images/icons/Translate_Date_To_Hours.png" class="gh-component-selected" alt="Translate Date To Hours" /></a>
+<a href="/components/STL_Exporter/" class="GhComponentItem" above-dataComment="STL Exporter"><img src="/images/icons/STL_Exporter.png" class="gh-component-selected" alt="STL Exporter" /></a>
+<a href="/components/Safety_Toggle/" class="GhComponentItem" below-dataComment="Safety Toggle"><img src="/images/icons/Safety_Toggle.png" class="gh-component-selected" alt="Safety Toggle" /></a>
+<a href="/components/Settle_Data/" class="GhComponentItem" above-dataComment="Settle Data"><img src="/images/icons/Settle_Data.png" class="gh-component-selected" alt="Settle Data" /></a>
 </div>
 </div>
 <div class="SubGroup-Title">Pre</div>
@@ -221,6 +222,7 @@
 <a href="/components/Read_checkMesh/" class="GhComponentItem" below-dataComment="Read checkMesh"><img src="/images/icons/Read_checkMesh.png" class="gh-component-selected" alt="Read checkMesh" /></a>
 <a href="/components/Ponding_Report/" class="GhComponentItem" above-dataComment="Ponding Report"><img src="/images/icons/Ponding_Report.png" class="gh-component-selected" alt="Ponding Report" /></a>
 <a href="/components/Region_Report/" class="GhComponentItem" below-dataComment="Region Report"><img src="/images/icons/Region_Report.png" class="gh-component-selected" alt="Region Report" /></a>
+<a href="/components/Screenshot/" class="GhComponentItem" above-dataComment="Screenshot"><img src="/images/icons/Screenshot.png" class="gh-component-selected" alt="Screenshot" /></a>
 <a href="/components/Study_Report/" class="GhComponentItem" below-dataComment="Study Report"><img src="/images/icons/Study_Report.png" class="gh-component-selected" alt="Study Report" /></a>
 <a href="/components/Sun_Report/" class="GhComponentItem" above-dataComment="Sun Report"><img src="/images/icons/Sun_Report.png" class="gh-component-selected" alt="Sun Report" /></a>
 <a href="/components/Ventilation_Comfort_Report/" class="GhComponentItem" below-dataComment="Ventilation Comfort Report"><img src="/images/icons/Ventilation_Comfort_Report.png" class="gh-component-selected" alt="Ventilation Comfort Report" /></a>
@@ -387,7 +389,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Select_Template.png" class="nav-gh-icon"> Select Template
             </div>
-            <div class="index-quicklink-text">Load example Grasshopper definitions for common workflows.  Templates include microclimate simulations, outdoor comfort studies, and CFD analysis setups.  Version: 1.24.0.827</div>
+            <div class="index-quicklink-text">Load example Grasshopper definitions for common workflows.  Templates include microclimate simulations, outdoor comfort studies, and CFD analysis setups.  Version: 1.26.0.827</div>
         </div>
     </a>
 </div>
@@ -537,6 +539,14 @@
                 <img src="/images/icons/City_Surface.png" class="nav-gh-icon"> City Surface
             </div>
             <div class="index-quicklink-text">Build ONE watertight surface of terrain, buildings (LoD 1.2 boxes to LoD 2.2 roofs) and surface layers (water, roads, green) for urban CFD. Ground comes from points (wired, or class 2 of a LAS/XYZ cloud) and every footprint and layer outline is carried into its triangulation, so buildings stand IN the terrain with walls down to the ground on every side instead of boxes sunk through a plate. A roof is the footprint's Height above its median ground, or else the Roof Percentile of the roof points (class 6) inside it, or — with neither, typically a house the survey saw only as the tree canopy over it — a flat box at the median height of its five nearest reconstructed buildings (the Report counts them). Overlapping footprints are separated (the earlier one wins); flattened layers sit at one level. Outputs are split by part so each can be its own patch. Method: Pađen et al. (2022), Frontiers in Built Environment 8:899332, doi:10.3389/fbuil.2022.899332; Biljecki et al. (2016), Computers, Environment and Urban Systems 59, 25-37, doi:10.1016/j.compenvurbsys.2016.04.005.</div>
+        </div>
+    </a>
+    <a href="/components/Import_GIS_Layer/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Import_GIS_Layer.png" class="nav-gh-icon"> Import GIS Layer
+            </div>
+            <div class="index-quicklink-text">Reads a GeoJSON (.geojson/.json), a Shapefile (.shp with its .dbf and .prj beside it) or a GeoPackage (.gpkg) layer and places its features on the site: metres east/north of the site's latitude/longitude, the frame Site Context and City Surface build in. Shapefiles in WGS 84, a UTM zone, Lambert-93, RD New, LV95, British National Grid, LAEA Europe, Web Mercator and a few other national systems are projected back; any other system is refused by name — re-export it as GeoJSON. Each feature is one branch: its outlines in Curves (polygon rings closed, holes included), its points in Points, its attributes in Values (one per Fields entry, as text). Radius keeps only what reaches the site, and a GeoPackage's spatial index then reads only that part of a national file.</div>
         </div>
     </a>
     <a href="/components/LiDAR_Site/" style="text-decoration: none;">
@@ -1751,6 +1761,14 @@
                 <img src="/images/icons/Region_Report.png" class="nav-gh-icon"> Region Report
             </div>
             <div class="index-quicklink-text">Reads the storm against regions you drew — courtyards, plots, streets: how deep each one stood, whether it passed the threshold, and how much of the ground draining into it lies outside it.</div>
+        </div>
+    </a>
+    <a href="/components/Screenshot/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Screenshot.png" class="nav-gh-icon"> Screenshot
+            </div>
+            <div class="index-quicklink-text">Save the active Rhino viewport as high-resolution PNGs from standard views: top, four isometrics and eight perspectives, ticked on in Views. Every view is framed on the bounding box of the wired Geometry with the same Margin, so the pictures of two design variants line up when the same geometry frames both. Uses the viewport's current display mode on a white background, without grid or axes; right-click for a transparent background, the clay look or outlines on the wired Geometry, and a north arrow. A legend on the canvas is also saved on its own, as <Name>_Legend_<Size>.png. Your own view is restored afterwards.</div>
         </div>
     </a>
     <a href="/components/Study_Report/" style="text-decoration: none;">
