@@ -17,29 +17,30 @@
 <a href="/components/Download_Weather/" class="GhComponentItem" below-dataComment="Download Weather"><img src="/images/icons/Download_Weather.png" class="gh-component-selected" alt="Download Weather" /></a>
 <a href="/components/Morph_Settings/" class="GhComponentItem" above-dataComment="Morph Settings"><img src="/images/icons/Morph_Settings.png" class="gh-component-selected" alt="Morph Settings" /></a>
 <a href="/components/Morph_Weather/" class="GhComponentItem" below-dataComment="Morph Weather"><img src="/images/icons/Morph_Weather.png" class="gh-component-selected" alt="Morph Weather" /></a>
-<a href="/components/Compare_Weather/" class="GhComponentItem" above-dataComment="Compare Weather"><img src="/images/icons/Compare_Weather.png" class="gh-component-selected" alt="Compare Weather" /></a>
-<a href="/components/Compare_Wind_Climates/" class="GhComponentItem" below-dataComment="Compare Wind Climates"><img src="/images/icons/Compare_Wind_Climates.png" class="gh-component-selected" alt="Compare Wind Climates" /></a>
-<a href="/components/Deconstruct_Weather/" class="GhComponentItem" above-dataComment="Deconstruct Weather"><img src="/images/icons/Deconstruct_Weather.png" class="gh-component-selected" alt="Deconstruct Weather" /></a>
-<a href="/components/Monthly_Climate_Chart/" class="GhComponentItem" below-dataComment="Monthly Climate Chart"><img src="/images/icons/Monthly_Climate_Chart.png" class="gh-component-selected" alt="Monthly Climate Chart" /></a>
-<a href="/components/Wind_Climate/" class="GhComponentItem" above-dataComment="Wind Climate"><img src="/images/icons/Wind_Climate.png" class="gh-component-selected" alt="Wind Climate" /></a>
-<a href="/components/Geometry_Repair/" class="GhComponentItem" below-dataComment="Geometry Repair"><img src="/images/icons/Geometry_Repair.png" class="gh-component-selected" alt="Geometry Repair" /></a>
-<a href="/components/Land_Cover_Roughness/" class="GhComponentItem" above-dataComment="Land Cover Roughness"><img src="/images/icons/Land_Cover_Roughness.png" class="gh-component-selected" alt="Land Cover Roughness" /></a>
-<a href="/components/Site_Context/" class="GhComponentItem" below-dataComment="Site Context"><img src="/images/icons/Site_Context.png" class="gh-component-selected" alt="Site Context" /></a>
-<a href="/components/Site_Picker/" class="GhComponentItem" above-dataComment="Site Picker"><img src="/images/icons/Site_Picker.png" class="gh-component-selected" alt="Site Picker" /></a>
-<a href="/components/Watertight/" class="GhComponentItem" below-dataComment="Watertight"><img src="/images/icons/Watertight.png" class="gh-component-selected" alt="Watertight" /></a>
-<a href="/components/Wind_Compass/" class="GhComponentItem" above-dataComment="Wind Compass"><img src="/images/icons/Wind_Compass.png" class="gh-component-selected" alt="Wind Compass" /></a>
-<a href="/components/Wind_Rose_Cluster/" class="GhComponentItem" below-dataComment="Wind Rose Cluster"><img src="/images/icons/Wind_Rose_Cluster.png" class="gh-component-selected" alt="Wind Rose Cluster" /></a>
-<a href="/components/Adaptive_Terrain/" class="GhComponentItem" above-dataComment="Adaptive Terrain"><img src="/images/icons/Adaptive_Terrain.png" class="gh-component-selected" alt="Adaptive Terrain" /></a>
-<a href="/components/City_Surface/" class="GhComponentItem" below-dataComment="City Surface"><img src="/images/icons/City_Surface.png" class="gh-component-selected" alt="City Surface" /></a>
-<a href="/components/Import_GIS_Layer/" class="GhComponentItem" above-dataComment="Import GIS Layer"><img src="/images/icons/Import_GIS_Layer.png" class="gh-component-selected" alt="Import GIS Layer" /></a>
-<a href="/components/LiDAR_Site/" class="GhComponentItem" below-dataComment="LiDAR Site"><img src="/images/icons/LiDAR_Site.png" class="gh-component-selected" alt="LiDAR Site" /></a>
-<a href="/components/Analysis_Period/" class="GhComponentItem" above-dataComment="Analysis Period"><img src="/images/icons/Analysis_Period.png" class="gh-component-selected" alt="Analysis Period" /></a>
-<a href="/components/Calendar/" class="GhComponentItem" below-dataComment="Calendar"><img src="/images/icons/Calendar.png" class="gh-component-selected" alt="Calendar" /></a>
-<a href="/components/Hour_of_Year/" class="GhComponentItem" above-dataComment="Hour of Year"><img src="/images/icons/Hour_of_Year.png" class="gh-component-selected" alt="Hour of Year" /></a>
-<a href="/components/Translate_Date_To_Hours/" class="GhComponentItem" below-dataComment="Translate Date To Hours"><img src="/images/icons/Translate_Date_To_Hours.png" class="gh-component-selected" alt="Translate Date To Hours" /></a>
-<a href="/components/STL_Exporter/" class="GhComponentItem" above-dataComment="STL Exporter"><img src="/images/icons/STL_Exporter.png" class="gh-component-selected" alt="STL Exporter" /></a>
-<a href="/components/Safety_Toggle/" class="GhComponentItem" below-dataComment="Safety Toggle"><img src="/images/icons/Safety_Toggle.png" class="gh-component-selected" alt="Safety Toggle" /></a>
-<a href="/components/Settle_Data/" class="GhComponentItem" above-dataComment="Settle Data"><img src="/images/icons/Settle_Data.png" class="gh-component-selected" alt="Settle Data" /></a>
+<a href="/components/Representative_Days/" class="GhComponentItem" above-dataComment="Representative Days"><img src="/images/icons/Representative_Days.png" class="gh-component-selected" alt="Representative Days" /></a>
+<a href="/components/Compare_Weather/" class="GhComponentItem" below-dataComment="Compare Weather"><img src="/images/icons/Compare_Weather.png" class="gh-component-selected" alt="Compare Weather" /></a>
+<a href="/components/Compare_Wind_Climates/" class="GhComponentItem" above-dataComment="Compare Wind Climates"><img src="/images/icons/Compare_Wind_Climates.png" class="gh-component-selected" alt="Compare Wind Climates" /></a>
+<a href="/components/Deconstruct_Weather/" class="GhComponentItem" below-dataComment="Deconstruct Weather"><img src="/images/icons/Deconstruct_Weather.png" class="gh-component-selected" alt="Deconstruct Weather" /></a>
+<a href="/components/Monthly_Climate_Chart/" class="GhComponentItem" above-dataComment="Monthly Climate Chart"><img src="/images/icons/Monthly_Climate_Chart.png" class="gh-component-selected" alt="Monthly Climate Chart" /></a>
+<a href="/components/Wind_Climate/" class="GhComponentItem" below-dataComment="Wind Climate"><img src="/images/icons/Wind_Climate.png" class="gh-component-selected" alt="Wind Climate" /></a>
+<a href="/components/Geometry_Repair/" class="GhComponentItem" above-dataComment="Geometry Repair"><img src="/images/icons/Geometry_Repair.png" class="gh-component-selected" alt="Geometry Repair" /></a>
+<a href="/components/Land_Cover_Roughness/" class="GhComponentItem" below-dataComment="Land Cover Roughness"><img src="/images/icons/Land_Cover_Roughness.png" class="gh-component-selected" alt="Land Cover Roughness" /></a>
+<a href="/components/Site_Context/" class="GhComponentItem" above-dataComment="Site Context"><img src="/images/icons/Site_Context.png" class="gh-component-selected" alt="Site Context" /></a>
+<a href="/components/Site_Picker/" class="GhComponentItem" below-dataComment="Site Picker"><img src="/images/icons/Site_Picker.png" class="gh-component-selected" alt="Site Picker" /></a>
+<a href="/components/Watertight/" class="GhComponentItem" above-dataComment="Watertight"><img src="/images/icons/Watertight.png" class="gh-component-selected" alt="Watertight" /></a>
+<a href="/components/Wind_Compass/" class="GhComponentItem" below-dataComment="Wind Compass"><img src="/images/icons/Wind_Compass.png" class="gh-component-selected" alt="Wind Compass" /></a>
+<a href="/components/Wind_Rose_Cluster/" class="GhComponentItem" above-dataComment="Wind Rose Cluster"><img src="/images/icons/Wind_Rose_Cluster.png" class="gh-component-selected" alt="Wind Rose Cluster" /></a>
+<a href="/components/Adaptive_Terrain/" class="GhComponentItem" below-dataComment="Adaptive Terrain"><img src="/images/icons/Adaptive_Terrain.png" class="gh-component-selected" alt="Adaptive Terrain" /></a>
+<a href="/components/City_Surface/" class="GhComponentItem" above-dataComment="City Surface"><img src="/images/icons/City_Surface.png" class="gh-component-selected" alt="City Surface" /></a>
+<a href="/components/Import_GIS_Layer/" class="GhComponentItem" below-dataComment="Import GIS Layer"><img src="/images/icons/Import_GIS_Layer.png" class="gh-component-selected" alt="Import GIS Layer" /></a>
+<a href="/components/LiDAR_Site/" class="GhComponentItem" above-dataComment="LiDAR Site"><img src="/images/icons/LiDAR_Site.png" class="gh-component-selected" alt="LiDAR Site" /></a>
+<a href="/components/Analysis_Period/" class="GhComponentItem" below-dataComment="Analysis Period"><img src="/images/icons/Analysis_Period.png" class="gh-component-selected" alt="Analysis Period" /></a>
+<a href="/components/Calendar/" class="GhComponentItem" above-dataComment="Calendar"><img src="/images/icons/Calendar.png" class="gh-component-selected" alt="Calendar" /></a>
+<a href="/components/Hour_of_Year/" class="GhComponentItem" below-dataComment="Hour of Year"><img src="/images/icons/Hour_of_Year.png" class="gh-component-selected" alt="Hour of Year" /></a>
+<a href="/components/Translate_Date_To_Hours/" class="GhComponentItem" above-dataComment="Translate Date To Hours"><img src="/images/icons/Translate_Date_To_Hours.png" class="gh-component-selected" alt="Translate Date To Hours" /></a>
+<a href="/components/STL_Exporter/" class="GhComponentItem" below-dataComment="STL Exporter"><img src="/images/icons/STL_Exporter.png" class="gh-component-selected" alt="STL Exporter" /></a>
+<a href="/components/Safety_Toggle/" class="GhComponentItem" above-dataComment="Safety Toggle"><img src="/images/icons/Safety_Toggle.png" class="gh-component-selected" alt="Safety Toggle" /></a>
+<a href="/components/Settle_Data/" class="GhComponentItem" below-dataComment="Settle Data"><img src="/images/icons/Settle_Data.png" class="gh-component-selected" alt="Settle Data" /></a>
 </div>
 </div>
 <div class="SubGroup-Title">Pre</div>
@@ -429,6 +430,14 @@
             <div class="index-quicklink-text">Morph a present-day EPW into future-climate EPWs with the Future Weather Generator (future-weather-generator.adai.pt), then feed the result to any Eddy3D workflow. Needs Java 17+ and the generator's .jar, which Eddy3D does not ship: download the distribution you need (CMIP6 Global, CORDEX-CMIP5 Europe, …) into ~/Eddy3D/FWG. The tool is licensed CC BY-NC-SA 4.0 — noncommercial use, attribution required. Alternatively set Morph Settings' Method to a CCKP entry: the World Bank Climate Change Knowledge Portal's CMIP6 ensemble (0.25°, no key, no Java, no jar) is read for the site's grid cell and applied to the file as monthly shifts and stretches.</div>
         </div>
     </a>
+    <a href="/components/Representative_Days/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Representative_Days.png" class="nav-gh-icon"> Representative Days
+            </div>
+            <div class="index-quicklink-text">Finds the few days that stand for a whole weather year, so a study that cannot afford 365 days (a UMF microclimate run, an MRT day, a transient wind case) is run on those and weighted by how many days each one represents. ReCliDaR clusters the year's 365 days on eight hourly variables (dry-bulb and dew-point temperature, relative humidity, global, direct and diffuse radiation, wind speed and direction) with k-means, a Gaussian mixture or Ward hierarchical clustering, picks the number of clusters (2 to 5) itself, and returns each cluster's medoid day.  Writes the files of the authors' Python tool: representative days, days per month for each cluster, a seasonal continuity report and a radar plot.  ReCliDaR software: https://doi.org/10.5281/zenodo.20255919. Method: Manapragada & Pignatta (2026), Building and Environment 304:114998, doi:10.1016/j.buildenv.2026.114998.</div>
+        </div>
+    </a>
     <a href="/components/Compare_Weather/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
@@ -546,7 +555,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Import_GIS_Layer.png" class="nav-gh-icon"> Import GIS Layer
             </div>
-            <div class="index-quicklink-text">Reads a GeoJSON (.geojson/.json), a Shapefile (.shp with its .dbf and .prj beside it) or a GeoPackage (.gpkg) layer and places its features on the site: metres east/north of the site's latitude/longitude, the frame Site Context and City Surface build in. Shapefiles in WGS 84, a UTM zone, Lambert-93, RD New, LV95, British National Grid, LAEA Europe, Web Mercator and a few other national systems are projected back; any other system is refused by name — re-export it as GeoJSON. Each feature is one branch: its outlines in Curves (polygon rings closed, holes included), its points in Points, its attributes in Values (one per Fields entry, as text). Radius keeps only what reaches the site, and a GeoPackage's spatial index then reads only that part of a national file.</div>
+            <div class="index-quicklink-text">Reads a GeoJSON (.geojson/.json), a Shapefile (.shp with its .dbf and .prj beside it) or a GeoPackage (.gpkg) layer and places its features on the site: metres east/north of the site's latitude/longitude, the frame Site Context and City Surface build in. Shapefiles in WGS 84, a UTM zone, Lambert-93, RD New, LV95, British National Grid, LAEA Europe, Web Mercator and a few other national systems are projected back; any other system is refused by name — re-export it as GeoJSON. Each feature is one branch: its outlines in Curves (polygon rings closed, holes included), its points in Points, its attributes in Values (one per Fields entry, as text). Radius keeps only what reaches the site, and a GeoPackage's spatial index then reads only that part of a national file. File also takes the address of an ArcGIS REST service (…/FeatureServer or …/MapServer, as city open-data portals publish them): Layers lists its layers, Layer picks one, and Radius asks the service only for what meets the site.</div>
         </div>
     </a>
     <a href="/components/LiDAR_Site/" style="text-decoration: none;">

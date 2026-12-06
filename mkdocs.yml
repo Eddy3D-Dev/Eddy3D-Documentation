@@ -47,6 +47,7 @@ nav:
           - "<img src='/images/icons/Download_Weather.png' class='nav-gh-icon' /> Download Weather": components/Download_Weather.md
           - "<img src='/images/icons/Morph_Settings.png' class='nav-gh-icon' /> Morph Settings": components/Morph_Settings.md
           - "<img src='/images/icons/Morph_Weather.png' class='nav-gh-icon' /> Morph Weather": components/Morph_Weather.md
+          - "<img src='/images/icons/Representative_Days.png' class='nav-gh-icon' /> Representative Days": components/Representative_Days.md
           - "<img src='/images/icons/Compare_Weather.png' class='nav-gh-icon' /> Compare Weather": components/Compare_Weather.md
           - "<img src='/images/icons/Compare_Wind_Climates.png' class='nav-gh-icon' /> Compare Wind Climates": components/Compare_Wind_Climates.md
           - "<img src='/images/icons/Deconstruct_Weather.png' class='nav-gh-icon' /> Deconstruct Weather": components/Deconstruct_Weather.md
