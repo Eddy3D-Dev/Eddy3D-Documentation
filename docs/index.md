@@ -63,11 +63,11 @@ Install **Eddy3D** via the Rhino Package Manager (`yak`) on either platform &mda
 ### Simulation Engines (Windows / Mac)
 Choose a simulation engine (one of the following):
 
-- **Docker or Podman:** [Download Docker Desktop](https://www.docker.com/products/docker-desktop/){ target="_blank" rel="noopener noreferrer" aria-label="Download Docker Desktop (opens in a new tab)" } or [download Podman Desktop](https://podman-desktop.io/downloads){ target="_blank" rel="noopener noreferrer" aria-label="Download Podman Desktop (opens in a new tab)" } (**Recommended cross-platform** — either engine pulls the same pre-configured OpenFOAM 12 image automatically; Auto-detect prefers Podman and falls back to Docker)
+- **FoamWin (Windows Only, native OpenFOAM 14):** Installed automatically by **Eddy3D Setup** from [`dhanninacs/foamWin`](https://github.com/dhanninacs/foamWin){ target="_blank" rel="noopener noreferrer" aria-label="dhanninacs/foamWin on GitHub (opens in a new tab)" } along with Eddy3D's precompiled Win64 solver overlay (`urbanMicroclimateFoam` + `hamFoam`) — no WSL, MSYS2, or administrator elevation required (MS-MPI optional for multi-core runs).
+- **Docker or Podman:** [Download Docker Desktop](https://www.docker.com/products/docker-desktop/){ target="_blank" rel="noopener noreferrer" aria-label="Download Docker Desktop (opens in a new tab)" } or [download Podman Desktop](https://podman-desktop.io/downloads){ target="_blank" rel="noopener noreferrer" aria-label="Download Podman Desktop (opens in a new tab)" } (**Recommended cross-platform** — either engine pulls the same pre-configured OpenFOAM 14 image automatically; Auto-detect prefers Podman and falls back to Docker)
     - **Docker** — larger ecosystem, most familiar tooling; Docker Desktop needs a paid subscription for larger companies and runs containers through a privileged background daemon.
     - **Podman** — free, open-source, no licensing restrictions; daemonless and rootless by default, which keeps the attack surface smaller on shared or locked-down machines.
-- **BlueCFD-Core 2024 (Windows Only):** [Download blueCFD-Core](https://bluecfd.github.io/Core/Downloads/){ target="_blank" rel="noopener noreferrer" aria-label="Download blueCFD-Core (opens in a new tab)" }. **Install into a folder without spaces in the name** (e.g. `C:\blueCFD-Core\2024`) — a location like `C:\Program Files\...` breaks the OpenFOAM toolchain and the UMF solver can never be built or found.
-- **WSL (Windows Only):** [WSL Installation guide for Windows](https://learn.microsoft.com/en-us/windows/wsl/install){ target="_blank" rel="noopener noreferrer" aria-label="WSL Installation guide for Windows (opens in a new tab)" } (Requires `urbanMicroclimateFoam` to be installed manually)
+- **WSL (Windows Only):** [WSL Installation guide for Windows](https://learn.microsoft.com/en-us/windows/wsl/install){ target="_blank" rel="noopener noreferrer" aria-label="WSL Installation guide for Windows (opens in a new tab)" } (Ubuntu 24.04 + `openfoam14`; Eddy3D Setup compiles `urbanMicroclimateFoam` on demand)
 
 The **MRT** component uses [Radiance](https://github.com/LBNL-ETA/Radiance){ target="_blank" rel="noopener noreferrer" aria-label="Radiance on GitHub (opens in a new tab)" }. The **Install Engines** component downloads and installs it automatically (Windows &amp; Mac, release `rad6R0P2`) under the per-user Eddy3D folder &mdash; no manual install needed.
 
@@ -79,9 +79,9 @@ Eddy3D is free for all users. To keep it that way, the plugin collects anonymous
 
 | Module   | Overview                                                     | Core engine            | Package | Rhino (ver) | OS support  | OpenFOAM (ver) | Radiance (ver) |
 |----------|--------------------------------------------------------------|------------------------|-----------------------|-------------|----------------|----------------|----------------|
-| Outdoor  | Decoupled wind + mean radiant temp                           | OpenFOAM; Radiance     | **Eddy3D**            | 8.27        | Windows / Mac     | 12 (Foundation) |  Auto (rad6R0P2)  |
-| Outdoor+ | Fully coupled (wind, radiation, heat, moisture) | OpenFOAM   | **Eddy3D** | 8.27                  | Windows / Mac | 12 (Foundation) | —              |
-| Indoor   | Airflow, moisture, passive scalars (indoor)                  | OpenFOAM               | **Eddy3D**            | 8.27        | Windows / Mac     | 12 (Foundation) | -              |
+| Outdoor  | Decoupled wind + mean radiant temp                           | OpenFOAM; Radiance     | **Eddy3D**            | 8.27        | Windows / Mac     | 14 (Foundation) |  Auto (rad6R0P2)  |
+| Outdoor+ | Fully coupled (wind, radiation, heat, moisture) | OpenFOAM   | **Eddy3D** | 8.27                  | Windows / Mac | 14 (Foundation) | —              |
+| Indoor   | Airflow, moisture, passive scalars (indoor)                  | OpenFOAM               | **Eddy3D**            | 8.27        | Windows / Mac     | 14 (Foundation) | -              |
 
 ## Downloads
 
@@ -109,7 +109,7 @@ Decoupled microclimate simulations via wind (OpenFOAM) and mean radiant temperat
 
 ### Parallel computation
 
-There is currently an issue with Microsoft’s and BlueCFD’s MPI dll which is why a run with multiple CPUs might fail. You need both dlls to be the same file, see the [CFD Online instructions for matching MPI DLL files](https://www.cfd-online.com/Forums/openfoam-installation/200437-bluecfd-core-2016-user-compiled-solvers-not-running-parallel.html#post687582){ target="_blank" rel="noopener noreferrer" aria-label="CFD Online instructions for matching MPI DLL files (opens in a new tab)" } to ensure that both DLLs are the same file.
+Parallel FoamWin runs on Windows use **Microsoft MPI** (`mpiexec`), which Eddy3D Setup installs on demand. Containerized (Podman / Docker) and WSL runs use OpenMPI (`mpirun`) automatically.
 
 ### Simple workflows
 
