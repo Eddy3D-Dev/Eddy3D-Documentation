@@ -23,7 +23,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Indoor_Case.png" class="nav-gh-icon"> Indoor Case
             </div>
-            <div class="index-quicklink-text">Build an indoor ventilation case (room + inlets + outlets + sinks + sources) for OpenFOAM 12. Isothermal by default. Wiring a Wall Temp, an Indoor Wall with a temperature or heat load, or a Heat Source switches it to the buoyant solver (foamRun -solver fluid: gravity, an energy equation and a temperature-dependent density), so temperature differences drive the flow — plumes, downdraughts, stratification, stack effect. The solve is steady unless Transient gives the buoyant solver a duration to integrate over; Write Interval sets how often it keeps a snapshot, uniformly or dense-then-sparse. Steady or transient, the solve runs on every core but one when Wind Run's Parallel is on. Method: De Simone, Kastner & Dogan (2021), Building Simulation 2021, Bruges, doi:10.26868/25222708.2021.30632.</div>
+            <div class="index-quicklink-text">Build an indoor ventilation case (room + inlets + outlets + sinks + sources) for OpenFOAM 14. Isothermal by default. Wiring a Wall Temp, an Indoor Wall with a temperature or heat load, or a Heat Source switches it to the buoyant solver (foamRun -solver fluid: gravity, an energy equation and a temperature-dependent density), so temperature differences drive the flow — plumes, downdraughts, stratification, stack effect. The solve is steady unless Transient gives the buoyant solver a duration to integrate over; Write Interval sets how often it keeps a snapshot, uniformly or dense-then-sparse. Steady or transient, the solve runs on every core but one when Wind Run's Parallel is on. Method: De Simone, Kastner & Dogan (2021), Building Simulation 2021, Bruges, doi:10.26868/25222708.2021.30632.</div>
         </div>
     </a>
     <a href="/components/Occupant_CO2/" style="text-decoration: none;">
@@ -119,7 +119,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Indoor_Species_Case.png" class="nav-gh-icon"> Indoor Species Case
             </div>
-            <div class="index-quicklink-text">Build a CO2 species case (OpenFOAM 12 multicomponentFluid) with a breathing manikin.</div>
+            <div class="index-quicklink-text">Build a CO2 species case (OpenFOAM 14 multicomponentFluid) with a breathing manikin.</div>
         </div>
     </a>
     <a href="/components/CO2_Air_Quality/" style="text-decoration: none;">

@@ -19,6 +19,8 @@ Configure mesh refinement, layers, and grading for Eddy3D.
 | Grading Strength (Vertical) | GradZ | Adaptive grading strength in Z: 1 = uniform, up to 10 = cells concentrate over the building height and coarsen aloft. | `Number` |
 | Adaptive Grading | Adaptive | Enable adaptive grading near buildings. Optional; default is true. | `Boolean` |
 | Cells Between Levels | nCells | snappyHexMesh nCellsBetweenLevels: how many buffer cells separate two refinement levels. Higher is a gentler transition (and more cells). Optional; -1 keeps the existing behaviour — 8 when Add Layers is on, otherwise the template's 4. | `Integer` |
+| Perimeter Surface Level | PerimLvl | Refinement level for the outer ground ring between the inner ground and the domain edge. Lower than the Ground Surface Level saves cells far from the buildings. Optional; -1 uses the Ground Surface Level. | `Integer` |
+| Perimeter Layer Count | PerimLayers | Number of prism layers on the outer ground ring; 0 adds none there. Optional; -1 uses the Layer Count. | `Integer` |
 
 #### Output
 

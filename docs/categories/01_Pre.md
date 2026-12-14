@@ -42,6 +42,14 @@
             <div class="index-quicklink-text">Morph a present-day EPW into future-climate EPWs with the Future Weather Generator (future-weather-generator.adai.pt), then feed the result to any Eddy3D workflow. Needs Java 17+ and the generator's .jar, which Eddy3D does not ship: download the distribution you need (CMIP6 Global, CORDEX-CMIP5 Europe, …) into ~/Eddy3D/FWG. The tool is licensed CC BY-NC-SA 4.0 — noncommercial use, attribution required. Alternatively set Morph Settings' Method to a CCKP entry: the World Bank Climate Change Knowledge Portal's CMIP6 ensemble (0.25°, no key, no Java, no jar) is read for the site's grid cell and applied to the file as monthly shifts and stretches.</div>
         </div>
     </a>
+    <a href="/components/Representative_Days/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Representative_Days.png" class="nav-gh-icon"> Representative Days
+            </div>
+            <div class="index-quicklink-text">Finds the few days that stand for a whole weather year, so a study that cannot afford 365 days (a UMF microclimate run, an MRT day, a transient wind case) is run on those and weighted by how many days each one represents. ReCliDaR clusters the year's 365 days on eight hourly variables (dry-bulb and dew-point temperature, relative humidity, global, direct and diffuse radiation, wind speed and direction) with k-means, a Gaussian mixture or Ward hierarchical clustering, picks the number of clusters (2 to 5) itself, and returns each cluster's medoid day.  Writes the files of the authors' Python tool: representative days, days per month for each cluster, a seasonal continuity report and a radar plot.  ReCliDaR software: https://doi.org/10.5281/zenodo.20255919. Method: Manapragada & Pignatta (2026), Building and Environment 304:114998, doi:10.1016/j.buildenv.2026.114998.</div>
+        </div>
+    </a>
     <a href="/components/Compare_Weather/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
@@ -159,7 +167,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Import_GIS_Layer.png" class="nav-gh-icon"> Import GIS Layer
             </div>
-            <div class="index-quicklink-text">Reads a GeoJSON (.geojson/.json), a Shapefile (.shp with its .dbf and .prj beside it) or a GeoPackage (.gpkg) layer and places its features on the site: metres east/north of the site's latitude/longitude, the frame Site Context and City Surface build in. Shapefiles in WGS 84, a UTM zone, Lambert-93, RD New, LV95, British National Grid, LAEA Europe, Web Mercator and a few other national systems are projected back; any other system is refused by name — re-export it as GeoJSON. Each feature is one branch: its outlines in Curves (polygon rings closed, holes included), its points in Points, its attributes in Values (one per Fields entry, as text). Radius keeps only what reaches the site, and a GeoPackage's spatial index then reads only that part of a national file.</div>
+            <div class="index-quicklink-text">Reads a GeoJSON (.geojson/.json), a Shapefile (.shp with its .dbf and .prj beside it) or a GeoPackage (.gpkg) layer and places its features on the site: metres east/north of the site's latitude/longitude, the frame Site Context and City Surface build in. Shapefiles in WGS 84, a UTM zone, Lambert-93, RD New, LV95, British National Grid, LAEA Europe, Web Mercator and a few other national systems are projected back; any other system is refused by name — re-export it as GeoJSON. Each feature is one branch: its outlines in Curves (polygon rings closed, holes included), its points in Points, its attributes in Values (one per Fields entry, as text). Radius keeps only what reaches the site, and a GeoPackage's spatial index then reads only that part of a national file. File also takes the address of an ArcGIS REST service (…/FeatureServer or …/MapServer, as city open-data portals publish them): Layers lists its layers, Layer picks one, and Radius asks the service only for what meets the site.</div>
         </div>
     </a>
     <a href="/components/LiDAR_Site/" style="text-decoration: none;">

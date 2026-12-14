@@ -16,7 +16,7 @@ Define grass patches and parameters for the terrain. OutdoorPlus
 | Beta |  | Beta parameter. Optional; default is 0.5. | `Number` |
 | Beta Longwave | BetaLW | Longwave beta parameter (betaLW). Optional; default is 1000. | `Number` |
 | Soil Albedo | Albedo | Soil albedo (albedoSoil). Optional; default is 0.4. | `Number` |
-| Surface Resistance (rs) | rs | Grass surface resistance to evapotranspiration (rs) [s/m]. Optional; default is 250 (matches the OpenFOAM 12 urbanMicroclimateFoam tutorials). | `Number` |
+| Surface Resistance (rs) | rs | Grass surface resistance to evapotranspiration (rs) [s/m]. Optional; default is 250 (matches the OpenFOAM 14 urbanMicroclimateFoam tutorials). | `Number` |
 
 #### Output
 
