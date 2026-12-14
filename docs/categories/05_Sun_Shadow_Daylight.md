@@ -79,7 +79,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Daily_Light_Integral.png" class="nav-gh-icon"> Daily Light Integral
             </div>
-            <div class="index-quicklink-text">Daily Light Integral per point in mol/m²/day — the photosynthetically active photons (400-700 nm) landing on each point per day, averaged over the analysed period.  Shares Solar Irradiation's geometry: beam plus isotropic sky plus a ground term, no interreflection. The ground albedo here is a PAR albedo and is much lower than the broadband one. Vegetation is deliberately not accepted — see the Canopy note in the docs.</div>
+            <div class="index-quicklink-text">Daily Light Integral per point in mol/m²/day — the photosynthetically active photons (400-700 nm) landing on each point per day, averaged over the analysed period.  Shares Solar Irradiation's geometry: beam plus sky (isotropic, or a cumulative Perez dome) plus a ground term, no interreflection. The ground albedo here is a PAR albedo and is much lower than the broadband one. Vegetation is deliberately not accepted — see the Canopy note in the docs. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.</div>
         </div>
     </a>
     <a href="/components/Deconstruct_DLI/" style="text-decoration: none;">
@@ -95,7 +95,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Solar_Irradiation.png" class="nav-gh-icon"> Solar Irradiation
             </div>
-            <div class="index-quicklink-text">Cumulative incident solar energy per point in kWh/m² — beam plus isotropic sky plus ground reflection. An interactive preview, not a Radiance simulation.</div>
+            <div class="index-quicklink-text">Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch). An interactive preview, not a Radiance simulation. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.</div>
         </div>
     </a>
     <a href="/components/Annual_Daylight/" style="text-decoration: none;">

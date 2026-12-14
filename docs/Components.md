@@ -390,7 +390,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Select_Template.png" class="nav-gh-icon"> Select Template
             </div>
-            <div class="index-quicklink-text">Load example Grasshopper definitions for common workflows.  Templates include microclimate simulations, outdoor comfort studies, and CFD analysis setups.  Version: 1.26.0.827</div>
+            <div class="index-quicklink-text">Load example Grasshopper definitions for common workflows.  Templates include microclimate simulations, outdoor comfort studies, and CFD analysis setups.  Version: 1.27.0.827</div>
         </div>
     </a>
 </div>
@@ -1082,7 +1082,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Indoor_Case.png" class="nav-gh-icon"> Indoor Case
             </div>
-            <div class="index-quicklink-text">Build an indoor ventilation case (room + inlets + outlets + sinks + sources) for OpenFOAM 12. Isothermal by default. Wiring a Wall Temp, an Indoor Wall with a temperature or heat load, or a Heat Source switches it to the buoyant solver (foamRun -solver fluid: gravity, an energy equation and a temperature-dependent density), so temperature differences drive the flow — plumes, downdraughts, stratification, stack effect. The solve is steady unless Transient gives the buoyant solver a duration to integrate over; Write Interval sets how often it keeps a snapshot, uniformly or dense-then-sparse. Steady or transient, the solve runs on every core but one when Wind Run's Parallel is on. Method: De Simone, Kastner & Dogan (2021), Building Simulation 2021, Bruges, doi:10.26868/25222708.2021.30632.</div>
+            <div class="index-quicklink-text">Build an indoor ventilation case (room + inlets + outlets + sinks + sources) for OpenFOAM 14. Isothermal by default. Wiring a Wall Temp, an Indoor Wall with a temperature or heat load, or a Heat Source switches it to the buoyant solver (foamRun -solver fluid: gravity, an energy equation and a temperature-dependent density), so temperature differences drive the flow — plumes, downdraughts, stratification, stack effect. The solve is steady unless Transient gives the buoyant solver a duration to integrate over; Write Interval sets how often it keeps a snapshot, uniformly or dense-then-sparse. Steady or transient, the solve runs on every core but one when Wind Run's Parallel is on. Method: De Simone, Kastner & Dogan (2021), Building Simulation 2021, Bruges, doi:10.26868/25222708.2021.30632.</div>
         </div>
     </a>
     <a href="/components/Occupant_CO2/" style="text-decoration: none;">
@@ -1178,7 +1178,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Indoor_Species_Case.png" class="nav-gh-icon"> Indoor Species Case
             </div>
-            <div class="index-quicklink-text">Build a CO2 species case (OpenFOAM 12 multicomponentFluid) with a breathing manikin.</div>
+            <div class="index-quicklink-text">Build a CO2 species case (OpenFOAM 14 multicomponentFluid) with a breathing manikin.</div>
         </div>
     </a>
     <a href="/components/CO2_Air_Quality/" style="text-decoration: none;">
@@ -1303,7 +1303,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Daily_Light_Integral.png" class="nav-gh-icon"> Daily Light Integral
             </div>
-            <div class="index-quicklink-text">Daily Light Integral per point in mol/m²/day — the photosynthetically active photons (400-700 nm) landing on each point per day, averaged over the analysed period.  Shares Solar Irradiation's geometry: beam plus isotropic sky plus a ground term, no interreflection. The ground albedo here is a PAR albedo and is much lower than the broadband one. Vegetation is deliberately not accepted — see the Canopy note in the docs.</div>
+            <div class="index-quicklink-text">Daily Light Integral per point in mol/m²/day — the photosynthetically active photons (400-700 nm) landing on each point per day, averaged over the analysed period.  Shares Solar Irradiation's geometry: beam plus sky (isotropic, or a cumulative Perez dome) plus a ground term, no interreflection. The ground albedo here is a PAR albedo and is much lower than the broadband one. Vegetation is deliberately not accepted — see the Canopy note in the docs. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.</div>
         </div>
     </a>
     <a href="/components/Deconstruct_DLI/" style="text-decoration: none;">
@@ -1319,7 +1319,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Solar_Irradiation.png" class="nav-gh-icon"> Solar Irradiation
             </div>
-            <div class="index-quicklink-text">Cumulative incident solar energy per point in kWh/m² — beam plus isotropic sky plus ground reflection. An interactive preview, not a Radiance simulation.</div>
+            <div class="index-quicklink-text">Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch). An interactive preview, not a Radiance simulation. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.</div>
         </div>
     </a>
     <a href="/components/Annual_Daylight/" style="text-decoration: none;">

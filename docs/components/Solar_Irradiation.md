@@ -2,7 +2,7 @@
 
 ![](/images/components/Solar_Irradiation-crop.png)
 
-Cumulative incident solar energy per point in kWh/m² — beam plus isotropic sky plus ground reflection. An interactive preview, not a Radiance simulation.
+Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch). An interactive preview, not a Radiance simulation. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.
 
 #### Input
 
@@ -18,9 +18,10 @@ Cumulative incident solar energy per point in kWh/m² — beam plus isotropic sk
 | Ground Reflectance | GR | Albedo for the ground-reflected term. | `Number` |
 | Offset | O | Distance to lift each point off its surface before tracing. The default 0.2 m also clears a kerb foot or an unwelded terrain seam (see Sun Hours). | `Number` |
 | North | Nth | Counter-clockwise degrees from the model's +Y axis to true north (Ladybug's convention). The sun is rotated, not the model. | `Number` |
-| Canopy | Cn | Optional canopy layers from the Canopy component. Vegetation here attenuates the BEAM only — the isotropic sky term is unaffected, because a canopy that dims the sun also blocks sky, and the sky view fraction already accounts for it if you measured SVF with the canopy in place. Geometry wired straight in (a tree mesh) gets the Canopy component's defaults: crowns passing 20 % of the beam, in leaf all year. | `Generic Data` |
+| Canopy | Cn | Optional canopy layers from the Canopy component. Under the Sun + isotropic sky, vegetation attenuates the BEAM only — the isotropic sky term is unaffected, because a canopy that dims the sun also blocks sky, and the sky view fraction already accounts for it if you measured SVF with the canopy in place. Under a cumulative sky it attenuates every sky patch as well, with its leaf season. Geometry wired straight in (a tree mesh) gets the Canopy component's defaults: crowns passing 20 % of the beam, in leaf all year. | `Generic Data` |
 | Engine | Eng | Who traces the rays. Auto: the OpenCL GPU when there is one, else the CPU. GPU: the OpenCL GPU; a fallback to the CPU is reported, never silent. CPU: the SIMD BVH on every core. | `Text` |
 | Date |  | A report date — equinox (20 Mar), summer solstice (21 Jun) or winter solstice (21 Dec) — accumulates that whole day and overrides HOY. Custom leaves HOY in charge. One component per date feeds the Sun Report. | `Text` |
+| Sky |  | Sun + isotropic sky (default): every sun sample traced, the sky an isotropic dome scaled by Sky View. Cumulative sky: the period's Perez all-weather sky and sun binned onto a Tregenza (145) or Reinhart (577, 2305) dome — Radiance's gendaymtx, Ladybug's incident-radiation sky — and ONE ray per patch, the sky's obstruction traced. A year takes 145 rays a point against ~4,400 hourly suns; the price is that each hour's sun is spread over the four nearest patches, so a shadow edge blurs by about a patch (12°, 6°, 3°). Timestep and Sky View are not used by a cumulative sky. | `Text` |
 
 #### Output
 
