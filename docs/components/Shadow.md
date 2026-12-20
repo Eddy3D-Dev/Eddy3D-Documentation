@@ -16,7 +16,9 @@ Lit or shaded at each analysis point for one or more sun instants — the shadow
 | Offset | O | Distance to lift each point off its surface before tracing. The default 0.2 m also clears a kerb foot or an unwelded terrain seam (see Sun Hours). | `Number` |
 | North | Nth | Counter-clockwise degrees from the model's +Y axis to true north (Ladybug's convention). The sun is rotated, not the model. | `Number` |
 | Engine | Eng | Who traces the rays. Auto: the OpenCL GPU when there is one, else the CPU. GPU: the OpenCL GPU; a fallback to the CPU is reported, never silent. CPU: the SIMD BVH on every core. | `Text` |
-| Date |  | A report date — equinox (20 Mar), summer solstice (21 Jun) or winter solstice (21 Dec) — evaluates every daylight hour of that day and overrides HOY. Custom leaves HOY in charge. One component per date feeds the Sun Report's shadow grid. | `Text` |
+| Date |  | A report date — equinox (20 Mar), summer solstice (21 Jun) or winter solstice (21 Dec) — evaluates every daylight hour of that day and overrides HOY. Southern-hemisphere weather files swap the summer and winter solstices automatically. Custom leaves HOY in charge. | `Text` |
+| Proposal | Prop | Optional proposed building/tree geometry to test against the existing Context. Leave empty for a single-state study; connect proposed geometry and choose Added shadow to isolate ONLY points newly shaded by the proposal. | `Generic Data` |
+| Mode |  | How Proposal interacts with Context: Total shadow (Context + Proposal), Added shadow (points sunlit in Context but shaded by Proposal), or Baseline shadow (Context only). | `Text` |
 
 #### Output
 

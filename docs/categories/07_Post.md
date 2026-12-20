@@ -98,6 +98,14 @@
             <div class="index-quicklink-text">Cut building footprints out of a ground mesh to make an analysis ground mesh. The ground is quad-remeshed to Target Face Count (or taken as wired when that is 0), then every vertex under a building is removed together with the faces that use it.</div>
         </div>
     </a>
+    <a href="/components/Field_Contours/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Field_Contours.png" class="nav-gh-icon"> Field Contours
+            </div>
+            <div class="index-quicklink-text">Extracts 3D iso-contour polylines and label anchor points from any scalar result field (wind speed, UTCI, daylight, noise dB(A), stormwater depth or time-to-dry) over Points or a Mesh.</div>
+        </div>
+    </a>
     <a href="/components/Flex_Legend/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
@@ -234,6 +242,14 @@
             <div class="index-quicklink-text">Read and visualize sets produced by checkMesh. OutdoorPlus</div>
         </div>
     </a>
+    <a href="/components/Noise_Report/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Noise_Report.png" class="nav-gh-icon"> Noise Report
+            </div>
+            <div class="index-quicklink-text">Assembles a CNOSSOS-EU environmental noise study into a Markdown/CSV summary and a Site Report chapter (IReportContributor) covering period statistics, END 5 dB band shares and optional building exposure compliance. Wire Report to Site Report's Results.</div>
+        </div>
+    </a>
     <a href="/components/Ponding_Report/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
@@ -255,7 +271,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Screenshot.png" class="nav-gh-icon"> Screenshot
             </div>
-            <div class="index-quicklink-text">Save the active Rhino viewport as high-resolution PNGs from standard views: top, four isometrics and eight perspectives, ticked on in Views. Every view is framed on the bounding box of the wired Geometry with the same Margin, so the pictures of two design variants line up when the same geometry frames both. Uses the viewport's current display mode on a white background, without grid or axes; right-click for a transparent background, the clay look or outlines on the wired Geometry, and a north arrow. A legend on the canvas is also saved on its own, as <Name>_Legend_<Size>.png. Your own view is restored afterwards.</div>
+            <div class="index-quicklink-text">Save the active Rhino viewport as high-resolution PNGs from standard views or Rhino Named Views: top, four isometrics, eight perspectives, or any saved Named Views ticked or wired on Views. Wire Timestamps to batch-capture multiple instants with a corner badge. Every view is framed on the bounding box of the wired Geometry with the same Margin, so the pictures of two design variants line up when the same geometry frames both. Uses the viewport's current display mode on a white background, without grid or axes; right-click for a transparent background, the clay look or outlines on the wired Geometry, and a north arrow. A legend on the canvas is also saved on its own, as <Name>_Legend_<Size>.png. Your own view is restored afterwards.</div>
         </div>
     </a>
     <a href="/components/Study_Report/" style="text-decoration: none;">

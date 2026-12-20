@@ -24,7 +24,7 @@ Create, write, and manage an Eddy3D outdoor wind simulation case. Method: Kastne
 | Pedestrian Boundary | PedBound | Optional closed planar curve the pedestrian probes are clipped to (read in plan). Default: the refinement region (a circle for a cylinder domain, the refinement box for a box domain). Points inside buildings are always removed. | `Curve` |
 | Engine |  | OpenFOAM execution engine stored on the study and used by Wind Run, Wind Scripts, Probe and Streamlines: FoamWin, WSL (Windows only) or Containerized (Podman/Docker). Written into the study manifest so a reopened case keeps the engine it was solved with. | `Text` |
 | Write |  | Write the case files to the working directory. | `Boolean` |
-| Clear Case | Clear | Delete all files for this case in the working directory. | `Boolean` |
+| Clear Case | Clear | Delete the files Eddy3D wrote for this case. Your own files in that folder are kept. | `Boolean` |
 
 #### Output
 

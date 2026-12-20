@@ -23,7 +23,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Download_Weather.png" class="nav-gh-icon"> Download Weather
             </div>
-            <div class="index-quicklink-text">Pick an EPW weather file from a bundled catalog of 60,867 climate files — every TMYx station on climate.onebuilding.org plus the EnergyPlus store (IWEC, TMY3, CWEC, SWERA, …) — with your own folders and Morph Weather results listed alongside them; its second list, Built for this site, holds the sources that build a file for your site (Open-Meteo, PVGIS, NASA POWER, Copernicus CDS, NSRDB). Click the Station widget and choose Weather file (catalog)… for a searchable table with a map, or type a name, WMO id, direct URL or a full address. The catalog is searched offline; only the chosen file is downloaded, once, into the weather cache. An address no file is named after is the one text that leaves the machine: it is sent to OpenStreetMap's search (Nominatim, then Photon) to be located, and the nearest file is taken. The catalog browser's unit setting (SI or Imperial) changes only what is displayed — the Message strip, the match list and the Info text; the EPW file and every number this component outputs stay SI, so wire them to other components as before.</div>
+            <div class="index-quicklink-text">Pick an EPW weather file from a bundled catalog of 72,671 climate files — every TMYx station on climate.onebuilding.org plus the EnergyPlus store (IWEC, TMY3, CWEC, SWERA, …) — with your own folders and Morph Weather results listed alongside them; its second list, Built for this site, holds the sources that build a file for your site (Open-Meteo, PVGIS, NASA POWER, Copernicus CDS, NSRDB). Click the Station widget and choose Weather file (catalog)… for a searchable table with a map, or type a name, WMO id, direct URL or a full address. The catalog is searched offline; only the chosen file is downloaded, once, into the weather cache. An address no file is named after is the one text that leaves the machine: it is sent to OpenStreetMap's search (Nominatim, then Photon) to be located, and the nearest file is taken. The catalog browser's unit setting (SI or Imperial) changes only what is displayed — the Message strip, the match list and the Info text; the EPW file and every number this component outputs stay SI, so wire them to other components as before.</div>
         </div>
     </a>
     <a href="/components/Morph_Settings/" style="text-decoration: none;">
@@ -191,7 +191,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Calendar.png" class="nav-gh-icon"> Calendar
             </div>
-            <div class="index-quicklink-text">Interactively select a month, day, and hour for annual analysis. Click the controls on the component to change the date and time.</div>
+            <div class="index-quicklink-text">Interactively select a month, day, and hour for annual analysis. Click the controls on the component to change the date and time. Right-click to select a key date such as an equinox, a key hour, a season or a whole month.</div>
         </div>
     </a>
     <a href="/components/Hour_of_Year/" style="text-decoration: none;">

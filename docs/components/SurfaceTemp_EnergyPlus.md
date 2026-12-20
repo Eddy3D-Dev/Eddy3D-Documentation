@@ -20,3 +20,4 @@ Surface temperatures via EnergyPlus, mapped onto a solved VF Model. The counterp
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | VF Model | VF | The same model with EnergyPlus surface temperatures applied — feed to MRT Solve. | `Generic Data` |
+| Log |  | The run's full log, one line per item — surface selection, engine output, timings. | `Text` |

@@ -22,3 +22,4 @@ Per-point sun exposure (and, for an explicit HOY selection, the per-instant tree
 | Lit | L | Lit or shaded at each SELECTED instant — one branch per HOY, each holding every point's flag. Populated only when HOY is connected. | `Boolean` |
 | Sunlit Points | SP | Just the lit points at each selected instant, one branch per HOY. Populated only when HOY is connected. | `Point` |
 | Instants | I | The local date and time of each selected instant, in branch order. | `Text` |
+| Outlines | Out | Vector shadow boundary polylines (0.5 lit-fraction iso-contour). With HOY wired, one branch per selected instant; without HOY, the 50% sunlit boundary across the study. | `Curve` |

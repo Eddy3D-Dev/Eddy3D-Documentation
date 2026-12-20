@@ -22,6 +22,6 @@ Read a WRF run at a site and build the weather an Eddy3D case needs. Feed the We
 | ---- | -------- | ----------- | ---- |
 | Weather | W | The weather. Wire this to Timing Parameters' Weather input. | `Generic Data` |
 | Start HOY | H | Hour of year of the run's first hour. Wire to Timing Parameters' Hour of Year. | `Integer` |
-| Duration | D | How many hours the run covers. Wire to Timing Parameters' Duration. | `Integer` |
+| Duration | D | Hours to simulate: one less than the hours the run covers, because the weather table closes at the end time. Wire to Timing Parameters' Duration. | `Integer` |
 | Series | S | The extracted site series. Feed to WRF ABL, or deconstruct it. | `Generic Data` |
 | Report | R | What was read, which cell answered, and which methods actually ran. | `Text` |

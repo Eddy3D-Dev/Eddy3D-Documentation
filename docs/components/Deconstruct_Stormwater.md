@@ -12,7 +12,7 @@ Turns a stormwater result into meshes and numbers. This is the ONLY component th
 | Field |  | Which field to draw. The (max) fields are peaks over the whole run — what a design is checked against — and are tracked every solver step, so they never miss a peak between snapshots. The (at time) fields read the stored snapshot nearest the Time input. The last three come from the terrain alone and are available from a Fast run. | `Text` |
 | Time |  | Minutes from the storm's start, for the (at time) fields. The nearest stored snapshot is used. | `Number` |
 | Range |  | Value range mapped onto the colour ramp. Leave unconnected to fit the data. Pin it when comparing two options — otherwise each rescales to its own maximum and the worse one can look identical to the better one. | `Domain` |
-| Cutoff |  | Hide cells at or below this value. For a depth field it is in MILLIMETRES, and it is what stops a site-wide film of numerically-zero water from painting the whole model and hiding the ponding that matters. 10 mm is a sensible floor for ponding. | `Number` |
+| Cutoff |  | Hide cells at or below this depth; the other fields draw every cell above zero. It is in MILLIMETRES, and it is what stops a site-wide film of numerically-zero water from painting the whole model and hiding the ponding that matters. 10 mm is a sensible floor for ponding. | `Number` |
 
 #### Output
 

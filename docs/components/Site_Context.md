@@ -38,3 +38,12 @@ One click from a location to the site's context: buildings with heights, bare-ea
 | z0 per Direction | z0 [m] | Upstream z0 (m) per wind direction: the log-mean of the land cover over the 3 km the wind crosses before the terrain edge, ±15°. Wire into ABL's z0 per Direction. A sector with no classified land (off the WorldCover map) gets the log-mean of the other directions, with a Warning naming it — never a gap, which would shift every later direction's z0. | `Number` |
 | Report |  | Origin, as JSON: every source, licence, date, count, what was left out and why, and the building heights by KIND. | `Text` |
 | Ground Zones | GZones | The land-cover zones as Ground Zone objects (mesh, roughness length z0, name): wire into Outdoor Case's Ground Roughness. Zones itself is plain meshes for display and carries no z0. | `Generic Data` |
+| Tree Density | Density | Descriptive LAD bands per Tree Crown. Coarse below 1, Medium below 2, Dense otherwise. Use Crown Preset for drag. | `Text` |
+| Tree Type | LeafCycle | Mapped leaf cycle per Tree Crown. Unknown when no leaf cycle is available. | `Text` |
+| Crown Preset | Preset | Vegetation library analogue per Tree Crown for Trees → Crown Preset. Predicted drag, not a species identification. | `Text` |
+| Leaf Area Density | LAD | Assumed leaf area density [m²/m³] per Tree Crown from the preset. | `Number` |
+| Drag Coefficient | Cd | Assumed foliage drag coefficient per Tree Crown. Momentum drag per metre is Cd × LAD. | `Number` |
+| Tree Confidence | Confidence | Basis for each estimate. LiDAR crown / (crown + ground) return shares below 0.35, below 0.75 and above select sparse, typical and dense presets. At least 20 classified returns required. | `Text` |
+| Tree Zones | TreeZones | Wire directly to Outdoor Case Trees. One porous region per preset. Use these OR the Trees component to avoid double counting. | `Generic Data` |
+| Land Terrain | Land | Bare-earth terrain mesh with classified water triangles removed (when Fetch land cover is on). Plug into MRT Surface (Ground) alongside Water Terrain → MRT Surface (Water), or into Brep Grid Points / Analysis Grid so comfort sensors stay on dry land. Equals Terrain when the site has no water or Fetch land cover is off. | `Mesh` |
+| Water Terrain | Water | Water-body triangles classified on the terrain (ESA WorldCover class 80: ocean, lakes, rivers, canals), as one mesh. Plug into MRT Surface (Type = Water). Empty when the site has no water or Fetch land cover is off. | `Mesh` |

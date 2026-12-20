@@ -24,6 +24,7 @@ Write results as files anyone can open without Rhino: ONE self-contained HTML vi
 | Formats | F | Which files: a choice, or a list such as "html,glb,tif,pdf,png". | `Text` |
 | Color Map | CM | Colour ramp of every continuous layer — pick the same map as the legend on the canvas. Class layers keep their class colours. | `Text` |
 | Steps |  | Bands the colour bar is cut into: every value in a band takes one colour, in the map, the legend and the viewer. 0 (or 1) keeps the smooth ramp; at most 64. | `Integer` |
+| Vectors | Vec | Optional velocity vectors (one branch per layer, or one shared branch). Overlays curved quivers (path-following arrows scaled by speed with a matching speed key) on PNG, PDF, Site Report and HTML exports; when Values is empty, vector magnitude \|V\| supplies the layer values. | `Vector` |
 | Write | W | Write the bundle. Edge-triggered: a click, or a wired value turning true, writes once. | `Boolean` |
 
 #### Output

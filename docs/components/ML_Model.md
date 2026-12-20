@@ -9,7 +9,7 @@ Download an ONNX wind-prediction model from HuggingFace for the Wind Predictor c
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | Model |  | Select the ONNX model to download. | `Text` |
-| HF Token | HFToken | HuggingFace access token (starts with hf_) or a file path to a .txt file containing the token. Required for private models (Esen, Poyraz). Not required for public models (Yel). | `Text` |
+| HF Token | HFToken | HuggingFace access token (starts with hf_) or a file path to a .txt file containing the token. Required for private models (Esen, Poyraz). Not required for public models (Yel). Right-click the component → Hugging Face Token to save, reload, or forget a token locally. | `Text` |
 | Run |  | Set to True to validate the token and download the model if needed. | `Boolean` |
 
 #### Output

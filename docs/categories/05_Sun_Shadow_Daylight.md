@@ -90,6 +90,14 @@
             <div class="index-quicklink-text">Per-point daily light integral — period mean and worst month — and, for an explicit Month selection, the per-month tree, from a Daily Light Integral Result.</div>
         </div>
     </a>
+    <a href="/components/Illuminance/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Illuminance.png" class="nav-gh-icon"> Illuminance
+            </div>
+            <div class="index-quicklink-text">Point-in-time or annual daylight illuminance (lux) on room and facade grids from opaque surfaces, glazing transmittance (VLT), and EPW hours or CIE Overcast / Clear skies. Outputs illuminance values for Daylight Factor and annual .ill matrices for Annual Daylight (sDA / ASE).</div>
+        </div>
+    </a>
     <a href="/components/Solar_Irradiation/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">

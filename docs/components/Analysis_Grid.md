@@ -14,6 +14,7 @@ Analysis points with outward normals and per-cell areas over terrain and buildin
 | Max Tilt | MT | Keep only faces whose normal is within this many degrees of horizontal — i.e. how far from VERTICAL a face may lean and still count as facade. 90 keeps everything, so roofs and ground are included. | `Number` |
 | Flip | F | Reverse every normal. Use when a surface's own orientation points into the building and the outward test could not tell — the Sun Path diagram makes this obvious. | `Boolean` |
 | Ground Height | Height | Lift for cells that face up (ground, roofs): straight up by this much, instead of Offset. 1.1 puts ground points at body height while walls keep Offset. 0 = Offset everywhere. | `Number` |
+| Edge Margin | Margin | Inset from surface outer boundaries and openings in metres (e.g. 0.5 m per EN 17037 / LM-83 to keep daylight/views readings on the usable floor area). | `Number` |
 
 #### Output
 

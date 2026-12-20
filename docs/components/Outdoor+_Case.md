@@ -10,7 +10,7 @@ Create, read, and manage an Outdoor+ (UMF microclimate) case. Validated in: Rahi
 | ---- | -------- | ----------- | ---- |
 | Read Case | Read | Read an existing case from the working directory. A case already written there is read on its own when the definition opens; press Read to read it again after changing inputs. | `Boolean` |
 | Write |  | Write the case files to the working directory. | `Boolean` |
-| Clear Case | Clear | Delete all files for this case in the working directory. | `Boolean` |
+| Clear Case | Clear | Delete the files Eddy3D wrote for this case. Your own files in that folder are kept. | `Boolean` |
 | Case Name | Name | Case folder name (no spaces). Optional: defaults to OutdoorPlusCase. | `Text` |
 | Working Directory | Dir | Folder for case files and results. | `Text` |
 | Air Region | Air | Air region for this case. | `Generic Data` |
