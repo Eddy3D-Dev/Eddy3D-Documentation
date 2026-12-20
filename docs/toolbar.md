@@ -345,11 +345,12 @@
 <div class="sub-group">
 <a href="/components/PALM_Domain/" class="GhComponentItem" above-dataComment="PALM Domain"><img src="/images/icons/PALM_Domain.png" class="gh-component-selected" alt="PALM Domain" /></a>
 <a href="/components/PALM_Land_Cover/" class="GhComponentItem" below-dataComment="PALM Land Cover"><img src="/images/icons/PALM_Land_Cover.png" class="gh-component-selected" alt="PALM Land Cover" /></a>
-<a href="/components/PALM_Case/" class="GhComponentItem" above-dataComment="PALM Case"><img src="/images/icons/PALM_Case.png" class="gh-component-selected" alt="PALM Case" /></a>
-<a href="/components/PALM_Settings/" class="GhComponentItem" below-dataComment="PALM Settings"><img src="/images/icons/PALM_Settings.png" class="gh-component-selected" alt="PALM Settings" /></a>
-<a href="/components/PALM_Progress/" class="GhComponentItem" above-dataComment="PALM Progress"><img src="/images/icons/PALM_Progress.png" class="gh-component-selected" alt="PALM Progress" /></a>
-<a href="/components/PALM_Run/" class="GhComponentItem" below-dataComment="PALM Run"><img src="/images/icons/PALM_Run.png" class="gh-component-selected" alt="PALM Run" /></a>
-<a href="/components/PALM_Results/" class="GhComponentItem" above-dataComment="PALM Results"><img src="/images/icons/PALM_Results.png" class="gh-component-selected" alt="PALM Results" /></a>
+<a href="/components/PALM_Surface/" class="GhComponentItem" above-dataComment="PALM Surface"><img src="/images/icons/PALM_Surface.png" class="gh-component-selected" alt="PALM Surface" /></a>
+<a href="/components/PALM_Case/" class="GhComponentItem" below-dataComment="PALM Case"><img src="/images/icons/PALM_Case.png" class="gh-component-selected" alt="PALM Case" /></a>
+<a href="/components/PALM_Settings/" class="GhComponentItem" above-dataComment="PALM Settings"><img src="/images/icons/PALM_Settings.png" class="gh-component-selected" alt="PALM Settings" /></a>
+<a href="/components/PALM_Progress/" class="GhComponentItem" below-dataComment="PALM Progress"><img src="/images/icons/PALM_Progress.png" class="gh-component-selected" alt="PALM Progress" /></a>
+<a href="/components/PALM_Run/" class="GhComponentItem" above-dataComment="PALM Run"><img src="/images/icons/PALM_Run.png" class="gh-component-selected" alt="PALM Run" /></a>
+<a href="/components/PALM_Results/" class="GhComponentItem" below-dataComment="PALM Results"><img src="/images/icons/PALM_Results.png" class="gh-component-selected" alt="PALM Results" /></a>
 </div>
 </div>
 <div class="SubGroup-Title">PALM-4U</div>

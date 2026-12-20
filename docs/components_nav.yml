@@ -275,6 +275,7 @@
           - "Overview": categories/14_PALM-4U.md
           - "<img src='/images/icons/PALM_Domain.png' class='nav-gh-icon' /> PALM Domain": components/PALM_Domain.md
           - "<img src='/images/icons/PALM_Land_Cover.png' class='nav-gh-icon' /> PALM Land Cover": components/PALM_Land_Cover.md
+          - "<img src='/images/icons/PALM_Surface.png' class='nav-gh-icon' /> PALM Surface": components/PALM_Surface.md
           - "<img src='/images/icons/PALM_Case.png' class='nav-gh-icon' /> PALM Case": components/PALM_Case.md
           - "<img src='/images/icons/PALM_Settings.png' class='nav-gh-icon' /> PALM Settings": components/PALM_Settings.md
           - "<img src='/images/icons/PALM_Progress.png' class='nav-gh-icon' /> PALM Progress": components/PALM_Progress.md
