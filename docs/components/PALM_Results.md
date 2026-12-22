@@ -18,7 +18,7 @@ Read a PALM output field: one variable, one time frame, as values and a colored 
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Mesh |  | The field as a colored mesh at z = 0 (blue low to red high). | `Mesh` |
+| Mesh |  | The field as a colored mesh (blue low to red high). Starred variables (tsurf*, bio_pet*, ...) lie on the terrain and roofs, the others on PALM's flat section height above the lowest ground; heights come from the case's static driver. | `Mesh` |
 | Values |  | The field row-major, south-west first — one value per mesh face. | `Number` |
 | Variables | Vars | Every data variable the file carries. | `Text` |
 | Times |  | Simulated date and time of every frame in the file. | `Text` |

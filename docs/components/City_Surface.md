@@ -45,3 +45,5 @@ Build ONE watertight surface of terrain, buildings (LoD 1.2 boxes to LoD 2.2 roo
 | Tree Zones | TreeZones | Wire directly to Outdoor Case Trees. One porous region per preset. Use these OR the Trees component to avoid double counting. | `Generic Data` |
 | Directions | Dirs | Wind-from bearings clockwise from north, in the order of z0 per Direction. | `Number` |
 | z0 per Direction | DirZ0 | Upwind roughness [m] for ABL. WorldCover outside the domain when georeferenced. Otherwise a local layer estimate only. | `Number` |
+| Roof Source | RoofSrc | What each footprint's roof was built from, aligned with Roof Heights: Planes, Form or Flat (fitted to its returns), Height (given); Hint and Neighbours are guesses, for a footprint with too few returns; Skipped was not built. | `Text` |
+| Roof Error | RoofErr | How closely each roof follows its returns [m], aligned with Roof Heights: the 90th percentile of \|surface - return\| 1 m or more inside the footprint, NaN without returns. Agreement with the survey, not accuracy. | `Number` |

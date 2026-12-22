@@ -14,8 +14,8 @@ Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is ideal
 | Wind Speed | U | Driving wind speed (m/s), applied as a constant geostrophic wind. | `Number` |
 | Wind Direction | Dir | Meteorological wind direction in degrees (wind FROM; 270 = westerly). | `Number` |
 | Air Temperature | Ta | Near-surface air temperature (°C). | `Number` |
-| Humidity | q | Near-surface specific humidity (kg water per kg air). 0.008 is a mild mid-latitude day. | `Number` |
-| Date Time | Dt | Simulation start, 'YYYY-MM-DD hh:mm:ss +zz'. Drives the sun. | `Text` |
+| Humidity | q | Near-surface specific humidity (kg/kg, e.g. 0.008) or relative humidity (%, 1–100, e.g. from Deconstruct Weather — converted to specific humidity at Air Temperature). | `Number` |
+| Date Time | Dt | Simulation start, 'YYYY-MM-DD hh:mm:ss +zz' or Calendar Date ('Jun 21 · 14:00'). Drives the sun. | `Text` |
 | Slice Height | H | Height above ground of the horizontal result slices (m). 2 m is pedestrian level. | `Number` |
 | Output Variables | Out | PALM data_output names, one per item — pick from the catalog or type any name PALM knows. Empty uses the default set: pedestrian-level u/v/w/theta, surface temperature, and PET/UTCI/MRT when Comfort is on. | `Text` |
 | Comfort | C | Run radiation and biometeorology (PET, UTCI, MRT maps). Off makes a plain LES — faster, wind only. | `Boolean` |
