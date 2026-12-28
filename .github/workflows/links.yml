@@ -6,12 +6,19 @@ on:
   push:
     branches: [dev]
     paths:
-      - "docs/**/*.md"
+      - "docs/**"
+      - "hooks/**"
+      - "mkdocs.yml"
+      - "requirements.txt"
       - ".github/workflows/links.yml"
   pull_request:
     branches: [dev]
     paths:
-      - "docs/**/*.md"
+      - "docs/**"
+      - "hooks/**"
+      - "mkdocs.yml"
+      - "requirements.txt"
+      - ".github/workflows/links.yml"
 
 jobs:
   link-checker:
@@ -35,3 +42,48 @@ jobs:
             --accept '100..=103,200..=299,503'
             ./docs/**/*.md              # original sources
 
+  # The job above reads the Markdown and never fails. This one builds the site the way it is served,
+  # under a version prefix, and fails on any internal link or image that does not resolve there.
+  versioned-site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0               # the git-date and git-author plugins read the history
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: 3.x
+
+      - run: pip install -r requirements.txt
+
+      - name: Build the versioned site
+        run: |
+          set -euo pipefail
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          VERSION="$(tr -d '[:space:]' < docs/version.txt)"
+          # A local branch, never pushed: only this build, not the versions already published.
+          mike deploy --branch link-check --ignore-remote-status "$VERSION" latest --update-aliases
+          mike set-default --branch link-check --ignore-remote-status latest
+          mkdir "$RUNNER_TEMP/site"
+          git archive link-check | tar -x -C "$RUNNER_TEMP/site"
+          # `latest` is a symlink; a real copy makes the checker walk it as its own prefix.
+          rm "$RUNNER_TEMP/site/latest"
+          cp -R "$RUNNER_TEMP/site/$VERSION" "$RUNNER_TEMP/site/latest"
+
+      - name: Check internal links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: true
+          args: >
+            --offline
+            --no-progress
+            --root-dir ${{ runner.temp }}/site
+            --index-files index.html
+            --exclude-path /overrides/
+            '${{ runner.temp }}/site/**/*.html'
