@@ -1,4 +1,4 @@
-"""Rewrite root-absolute asset references to page-relative ones.
+"""Rewrite root-absolute asset and component references to page-relative ones.
 
 The nav in mkdocs.yml carries a component icon per entry as raw HTML with a
 root-absolute src (``<img src='/images/icons/Foo.png' …>``), written there by
@@ -11,8 +11,11 @@ across 94 pages were affected when versioning was introduced.
 
 Rewriting the nav by hand would fix the symptom for one release and reintroduce
 it the next time patch_nav.py runs. This hook instead normalises at build time:
-every root-absolute reference into images/ or assets/ becomes relative to the
-page that carries it, which is correct at any prefix, versioned or not.
+every root-absolute reference into images/, assets/ or components/ becomes
+relative to the page that carries it, which is correct at any prefix, versioned
+or not. components/ covers the toolbar and category cards that
+tools/export_components.py writes: toolbar.md is included at two depths, so no
+single relative path in the source could serve both.
 """
 
 import re
@@ -21,9 +24,9 @@ import re
 # The unquoted case is not hypothetical: mkdocs-minify-plugin strips attribute
 # quotes, and depending on event order this hook can see the minified output — a
 # quotes-only pattern silently rewrites nothing while appearing to work.
-_ABSOLUTE_ASSET = re.compile(
-    r"""(src|href)=(?:(?P<q>["'])/(?P<qpath>(?:images|assets)/[^"']*)(?P=q)"""
-    r"""|/(?P<upath>(?:images|assets)/[^\s>"']*))"""
+_ABSOLUTE_PATH = re.compile(
+    r"""(src|href)=(?:(?P<q>["'])/(?P<qpath>(?:images|assets|components)/[^"']*)(?P=q)"""
+    r"""|/(?P<upath>(?:images|assets|components)/[^\s>"']*))"""
 )
 
 
@@ -44,4 +47,4 @@ def on_post_page(output: str, page, config) -> str:
             return f"{attr}={quote}{prefix}{path}{quote}"
         return f"{attr}={prefix}{path}"
 
-    return _ABSOLUTE_ASSET.sub(replace, output)
+    return _ABSOLUTE_PATH.sub(replace, output)
