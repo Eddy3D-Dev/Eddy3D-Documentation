@@ -9,7 +9,7 @@ Runoff zones from the ground layers a site model already has: wire LiDAR Site's 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | Layer Outlines | Layer | The ground layers' closed outlines: LiDAR Site's Layer Outlines, most specific first, as City Surface takes them. | `Curve` |
-| Layer Kinds | Kinds | What the ground of each outline is (water, grass, park, forest, residential, roads, paved…): LiDAR Site's Layer Kinds, one per outline. | `Text` |
+| Layer Kinds | Kinds | What the ground of each outline is (water, grass, park, forest, residential, roads, paved…): LiDAR Site's Layer Kinds (zoom in and add it with the +), one per outline. | `Text` |
 | Soil Group | Soil | Hydrologic soil group under the site: it decides the Curve Number of every pervious kind. | `Text` |
 
 #### Output

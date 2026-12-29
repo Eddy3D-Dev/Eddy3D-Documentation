@@ -19,7 +19,7 @@ Sketch a site against the wind: a 2D lattice-Boltzmann wind tunnel that runs con
 | Live |  | Run the tunnel. Off pauses it and keeps the flow; right-click → Restart flow starts it from rest. | `Boolean` |
 | ABL |  | Optional ABL Flow, the component the wind studies and LBM Case take. Wired, it replaces Wind Speed and Wind Direction: the inflow is the log-law profile's speed at Cut Height, blowing in the ABL's first wind direction. The tunnel is 2D, so it carries that one speed; the profile's gradient up the buildings is not modelled. | `Generic Data` |
 | Average | Avg | Time-mean window in simulated seconds, for the Mean toggle. 0 = auto: ten flow-throughs of the site (its larger side over the wind speed). The mean starts once the flow has developed and restarts when the geometry or the wind direction changes or Mean is switched on; Status says how full it is. | `Number` |
-| Engine | Eng | Where the lattice steps. Auto: the OpenCL GPU when one answers, else the CPU with a remark. GPU: the GPU, and a fallback to the CPU is reported loud, never silent. CPU: every core but one. Switching engines restarts the flow; the Status output names the engine that runs. | `Text` |
+| Engine | Eng | Where the lattice steps. Auto: the OpenCL GPU when one answers, else the CPU with a remark. GPU: the GPU, and a fallback to the CPU is reported loud, never silent. CPU: every core but one. Switching engines restarts the flow; the Status output (zoom in and add it with the +) names the engine that runs. | `Text` |
 | Mean |  | Show and output time-means instead of the instantaneous frame: Speed, Pressure and Vorticity averaged over the Average window; the Smoke view shows the time-mean concentration. The window fills from the moment Mean is switched on; the banner says how full it is. | `Boolean` |
 | Forces |  | Draw each building's wind-load arrow and label in the viewport. Off by default; the Force and Cd outputs are always computed. | `Boolean` |
 | Tunnel |  | Optional: the wind tunnel itself, as a rectangle, box, surface (its plan footprint), or a Box Domain component (Front/Back/Side margins applied around the geometry). The flow is solved over this area, so draw it large enough to hold the wake: wind enters on the upwind face and leaves on the downwind one. Unwired, the tunnel is sized around the geometry (three times its larger side). | `Generic Data` |
@@ -31,8 +31,3 @@ Sketch a site against the wind: a 2D lattice-Boltzmann wind tunnel that runs con
 | ---- | -------- | ----------- | ---- |
 | Field |  | The tunnel's current frame as a vertex-coloured mesh in the selected View (bake to keep it). | `Mesh` |
 | Speed | V | Speed at each probe, m/s (empty inside a wall); the time-mean with Mean on. | `Number` |
-| Pressure | P | Gauge pressure at each probe, Pa; the time-mean with Mean on. | `Number` |
-| Vorticity | W | Vorticity at each probe, 1/s (positive = anticlockwise); the time-mean with Mean on. | `Number` |
-| Force | F | Wind load on each building per metre of height, N/m (the site is a section). | `Vector` |
-| Cd |  | Drag coefficient of each building: drag / (0.5 rho U² frontal width). | `Number` |
-| Status | S | Lattice, speed and how far the run is from real air. | `Text` |

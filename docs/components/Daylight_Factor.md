@@ -19,7 +19,3 @@ Daylight factor: interior illuminance under the CIE standard overcast sky as a p
 | ---- | -------- | ----------- | ---- |
 | Daylight Factor | DF | Daylight factor at each sensor, percent. | `Number` |
 | Average | Avg | Mean daylight factor over the grid, percent. | `Number` |
-| Minimum | Min | Lowest daylight factor on the grid, percent. | `Number` |
-| Uniformity | U | Minimum divided by average — a space can meet an average target while leaving its depth dark, and this is what shows that. | `Number` |
-| Above Target | %>T | Fraction of sensors at or above the target, 0-1. | `Number` |
-| Report | R | The sky, sensor count and target these numbers were produced under. | `Text` |

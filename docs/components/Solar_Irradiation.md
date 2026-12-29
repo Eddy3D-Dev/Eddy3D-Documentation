@@ -2,7 +2,7 @@
 
 ![](/images/components/Solar_Irradiation-crop.png)
 
-Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch). An interactive preview, not a Radiance simulation. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.
+Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch), or the same sky path-traced with reflections between surfaces in passes that sharpen the map. An interactive preview, not the MRT path. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.
 
 #### Input
 
@@ -21,15 +21,11 @@ Cumulative incident solar energy per point in kWh/m² — beam plus sky plus gro
 | Canopy | Cn | Optional canopy layers from the Canopy component. Under the Sun + isotropic sky, vegetation attenuates the BEAM only — the isotropic sky term is unaffected, because a canopy that dims the sun also blocks sky, and the sky view fraction already accounts for it if you measured SVF with the canopy in place. Under a cumulative sky it attenuates every sky patch as well, with its leaf season. Geometry wired straight in (a tree mesh) gets the Canopy component's defaults: crowns passing 20 % of the beam, in leaf all year. | `Generic Data` |
 | Engine | Eng | Who traces the rays. Auto: the OpenCL GPU when there is one, else the CPU. GPU: the OpenCL GPU; a fallback to the CPU is reported, never silent. CPU: the SIMD BVH on every core. | `Text` |
 | Date |  | A report date — equinox (20 Mar), summer solstice (21 Jun) or winter solstice (21 Dec) — accumulates that whole day and overrides HOY. Custom leaves HOY in charge. One component per date feeds the Sun Report. | `Text` |
-| Sky |  | Sun + isotropic sky (default): every sun sample traced, the sky an isotropic dome scaled by Sky View. Cumulative sky: the period's Perez all-weather sky and sun binned onto a Tregenza (145) or Reinhart (577, 2305) dome — Radiance's gendaymtx, Ladybug's incident-radiation sky — and ONE ray per patch, the sky's obstruction traced. A year takes 145 rays a point against ~4,400 hourly suns; the price is that each hour's sun is spread over the four nearest patches, so a shadow edge blurs by about a patch (12°, 6°, 3°). Timestep and Sky View are not used by a cumulative sky. | `Text` |
+| Sky |  | Sun + isotropic sky (default): every sun sample traced, the sky an isotropic dome scaled by Sky View. Cumulative sky: the period's Perez all-weather sky and sun binned onto a Tregenza (145) or Reinhart (577, 2305) dome — Radiance's gendaymtx, Ladybug's incident-radiation sky — and ONE ray per patch, the sky's obstruction traced. A year takes 145 rays a point against ~4,400 hourly suns; the price is that each hour's sun is spread over the four nearest patches, so a shadow edge blurs by about a patch (12°, 6°, 3°). Timestep and Sky View are not used by a cumulative sky. Progressive path tracing: the 145-patch sky with up to three reflections between surfaces, as Radiance's rfluxmtx traces it. A noisy map appears at once and sharpens in the background; the strip shows its estimated error, and right-click stops it. Gives Total only; Canopy is not traced. | `Text` |
+| Surface Reflectance | Refl | Diffuse reflectance of everything in Context, 0 to below 1. Used by Progressive path tracing only; Ground Reflectance stays the ground around the model, which is unshaded. | `Number` |
 
 #### Output
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | Total | T | Total incident irradiation, kWh/m². | `Number` |
-| Direct | Dir | Beam component, kWh/m². | `Number` |
-| Diffuse | Dif | Sky diffuse component, kWh/m². | `Number` |
-| Reflected | Ref | Ground-reflected component, kWh/m². | `Number` |
-| Colors | Col | Colour ramp over the total. | `Colour` |
-| Report | R | Totals, rays and the assumptions used. | `Text` |

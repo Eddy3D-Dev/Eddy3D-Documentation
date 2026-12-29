@@ -217,9 +217,7 @@
 <a href="/components/CheckMesh/" class="GhComponentItem" below-dataComment="CheckMesh"><img src="/images/icons/CheckMesh.png" class="gh-component-selected" alt="CheckMesh" /></a>
 <a href="/components/Face_Warnings/" class="GhComponentItem" above-dataComment="Face Warnings"><img src="/images/icons/Face_Warnings.png" class="gh-component-selected" alt="Face Warnings" /></a>
 <a href="/components/Live_Residuals/" class="GhComponentItem" below-dataComment="Live Residuals"><img src="/images/icons/Live_Residuals.png" class="gh-component-selected" alt="Live Residuals" /></a>
-<a href="/components/Meshing_Progress/" class="GhComponentItem" above-dataComment="Meshing Progress"><img src="/images/icons/Meshing_Progress.png" class="gh-component-selected" alt="Meshing Progress" /></a>
-<a href="/components/Parse_Case_Logs/" class="GhComponentItem" below-dataComment="Parse Case Logs"><img src="/images/icons/Parse_Case_Logs.png" class="gh-component-selected" alt="Parse Case Logs" /></a>
-<a href="/components/Plot_Residuals/" class="GhComponentItem" above-dataComment="Plot Residuals"><img src="/images/icons/Plot_Residuals.png" class="gh-component-selected" alt="Plot Residuals" /></a>
+<a href="/components/Parse_Case_Logs/" class="GhComponentItem" above-dataComment="Parse Case Logs"><img src="/images/icons/Parse_Case_Logs.png" class="gh-component-selected" alt="Parse Case Logs" /></a>
 <a href="/components/Read_Results/" class="GhComponentItem" below-dataComment="Read Results"><img src="/images/icons/Read_Results.png" class="gh-component-selected" alt="Read Results" /></a>
 <a href="/components/Read_checkMesh/" class="GhComponentItem" above-dataComment="Read checkMesh"><img src="/images/icons/Read_checkMesh.png" class="gh-component-selected" alt="Read checkMesh" /></a>
 <a href="/components/Noise_Report/" class="GhComponentItem" below-dataComment="Noise Report"><img src="/images/icons/Noise_Report.png" class="gh-component-selected" alt="Noise Report" /></a>

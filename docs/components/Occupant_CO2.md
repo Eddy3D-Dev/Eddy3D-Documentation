@@ -23,7 +23,3 @@ CO2 generation rate of one occupant by age, activity and sex (Persily & de Jonge
 | Occupant | O | This occupant, for the Indoor Species Case component — which then derives the mouth boundary from these numbers rather than from a guessed velocity. | `Generic Data` |
 | CO2 Rate | Q | CO2 generation rate (L/s). | `Number` |
 | Exhaled CO2 | E | Exhaled-breath CO2 concentration (ppm). | `Number` |
-| Body Mass | kg | Mean body mass for the group (kg). | `Number` |
-| BMR | B | Basal metabolic rate (MJ/day). | `Number` |
-| Body Surface Area | BSA | Du Bois body surface area (m2), from the group's mass and a 171 cm height. | `Number` |
-| Tidal Volume | TV | Air moved per breath (L). | `Number` |

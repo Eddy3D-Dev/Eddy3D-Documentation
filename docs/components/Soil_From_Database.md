@@ -20,7 +20,4 @@ Looks up surface soil texture, NRCS Hydrologic Soil Group (A–D) and Green-Ampt
 | ---- | -------- | ----------- | ---- |
 | Soil Name | Soil | USDA soil texture class name (e.g. Sandy loam), ready for Runoff Zones. | `Text` |
 | Soil Group | Group | NRCS Hydrologic Soil Group (A, B, C or D), ready for Land Cover Runoff. | `Text` |
-| Ksat |  | Saturated hydraulic conductivity (mm/h). | `Number` |
-| Suction | Psi | Green-Ampt wetting-front suction head (mm). | `Number` |
-| Texture | Tex | Sand / silt / clay fractions (%). | `Text` |
 | Report | Rep | Database source, soil series, hydrologic group and notes. | `Text` |

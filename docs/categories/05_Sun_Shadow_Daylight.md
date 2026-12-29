@@ -103,7 +103,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Solar_Irradiation.png" class="nav-gh-icon"> Solar Irradiation
             </div>
-            <div class="index-quicklink-text">Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch). An interactive preview, not a Radiance simulation. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.</div>
+            <div class="index-quicklink-text">Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch), or the same sky path-traced with reflections between surfaces in passes that sharpen the map. An interactive preview, not the MRT path. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.</div>
         </div>
     </a>
     <a href="/components/Annual_Daylight/" style="text-decoration: none;">

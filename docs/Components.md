@@ -218,9 +218,7 @@
 <a href="/components/CheckMesh/" class="GhComponentItem" below-dataComment="CheckMesh"><img src="/images/icons/CheckMesh.png" class="gh-component-selected" alt="CheckMesh" /></a>
 <a href="/components/Face_Warnings/" class="GhComponentItem" above-dataComment="Face Warnings"><img src="/images/icons/Face_Warnings.png" class="gh-component-selected" alt="Face Warnings" /></a>
 <a href="/components/Live_Residuals/" class="GhComponentItem" below-dataComment="Live Residuals"><img src="/images/icons/Live_Residuals.png" class="gh-component-selected" alt="Live Residuals" /></a>
-<a href="/components/Meshing_Progress/" class="GhComponentItem" above-dataComment="Meshing Progress"><img src="/images/icons/Meshing_Progress.png" class="gh-component-selected" alt="Meshing Progress" /></a>
-<a href="/components/Parse_Case_Logs/" class="GhComponentItem" below-dataComment="Parse Case Logs"><img src="/images/icons/Parse_Case_Logs.png" class="gh-component-selected" alt="Parse Case Logs" /></a>
-<a href="/components/Plot_Residuals/" class="GhComponentItem" above-dataComment="Plot Residuals"><img src="/images/icons/Plot_Residuals.png" class="gh-component-selected" alt="Plot Residuals" /></a>
+<a href="/components/Parse_Case_Logs/" class="GhComponentItem" above-dataComment="Parse Case Logs"><img src="/images/icons/Parse_Case_Logs.png" class="gh-component-selected" alt="Parse Case Logs" /></a>
 <a href="/components/Read_Results/" class="GhComponentItem" below-dataComment="Read Results"><img src="/images/icons/Read_Results.png" class="gh-component-selected" alt="Read Results" /></a>
 <a href="/components/Read_checkMesh/" class="GhComponentItem" above-dataComment="Read checkMesh"><img src="/images/icons/Read_checkMesh.png" class="gh-component-selected" alt="Read checkMesh" /></a>
 <a href="/components/Noise_Report/" class="GhComponentItem" below-dataComment="Noise Report"><img src="/images/icons/Noise_Report.png" class="gh-component-selected" alt="Noise Report" /></a>
@@ -567,7 +565,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Import_GIS_Layer.png" class="nav-gh-icon"> Import GIS Layer
             </div>
-            <div class="index-quicklink-text">Reads a GeoJSON (.geojson/.json), a Shapefile (.shp with its .dbf and .prj beside it) or a GeoPackage (.gpkg) layer and places its features on the site: metres east/north of the site's latitude/longitude, the frame Site Context and City Surface build in. Shapefiles in WGS 84, a UTM zone, Lambert-93, RD New, LV95, British National Grid, LAEA Europe, Web Mercator and a few other national systems are projected back; any other system is refused by name — re-export it as GeoJSON. Each feature is one branch: its outlines in Curves (polygon rings closed, holes included), its points in Points, its attributes in Values (one per Fields entry, as text). Radius keeps only what reaches the site, and a GeoPackage's spatial index then reads only that part of a national file. File also takes the address of an ArcGIS REST service (…/FeatureServer or …/MapServer, as city open-data portals publish them): Layers lists its layers, Layer picks one, and Radius asks the service only for what meets the site.</div>
+            <div class="index-quicklink-text">Reads a GeoJSON (.geojson/.json), a Shapefile (.shp with its .dbf and .prj beside it) or a GeoPackage (.gpkg) layer and places its features on the site: metres east/north of the site's latitude/longitude, the frame Site Context and City Surface build in. Shapefiles in WGS 84, a UTM zone, Lambert-93, RD New, LV95, British National Grid, LAEA Europe, Web Mercator and a few other national systems are projected back; any other system is refused by name — re-export it as GeoJSON. Each feature is one branch: its outlines in Curves (polygon rings closed, holes included), its points in Points, its attributes in Values (one per Fields entry, as text; zoom in and add both with the +). Radius keeps only what reaches the site, and a GeoPackage's spatial index then reads only that part of a national file. File also takes the address of an ArcGIS REST service (…/FeatureServer or …/MapServer, as city open-data portals publish them): Layers (zoom in and add it with the +) lists its layers, Layer picks one, and Radius asks the service only for what meets the site.</div>
         </div>
     </a>
     <a href="/components/LiDAR_Site/" style="text-decoration: none;">
@@ -575,7 +573,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/LiDAR_Site.png" class="nav-gh-icon"> LiDAR Site
             </div>
-            <div class="index-quicklink-text">Fetch open LiDAR and building footprints for a site from its latitude and longitude, for City Surface: the footprints over a square of the given Size, the point cloud (the terrain) over a larger square, Terrain Size — the ground a CFD domain stands on reaches further than the buildings that matter. The Netherlands: AHN (Het Waterschapshuis, CC-BY 4.0) from its official sheets — a sheet is ~5 GB and is downloaded once into the cache, then every site in it is read from there — with BAG footprints (Kadaster, CC0). The United States: USGS 3DEP (public domain), only the point-cloud nodes over the site, with GlobalBuildingAtlas footprints (TUM, CC BY-NC 4.0; OpenStreetMap if it cannot be read). France (IGN LiDAR HD, Licence Ouverte), Switzerland (swissSURFACE3D, swisstopo), Bavaria (CC BY 4.0), Scotland (National LiDAR Programme, OGL), Estonia (Maa- ja Ruumiamet), Denmark (Danmarks Højdemodel), Spain (PNOA 2022-25: Aragon, Extremadura, the Canaries) and Slovenia (GURS CLSS), the last three from the open-lidar-data mirror: the 1 km tiles over the site, 65-250 MB each (Slovenia's 2024 flight up to 1 GB), cached once, with the same footprints. Everything comes out in metres around the site centre: wire Point Cloud, Footprints and Domain into City Surface. Tree Crowns are read from the cloud's own vegetation returns (one closed mesh per cluster, for the Tree component); Trees, Barriers and Street Objects are for looking at and for a render (trees with rhombicuboctahedron crowns; with Roads on, OpenStreetMap fences, walls, hedges and street furniture); Layer Outlines, Layer Names, Layer Roughness and Flatten are OpenStreetMap land cover (ODbL) with its Davenport z0, in the footprints' frame — wire them into the City Surface inputs of the same names. Rivers, streams and canals mapped as lines come with them as water ribbons (the OpenStreetMap width tag, else river 20 m, canal 8 m, stream 3 m).</div>
+            <div class="index-quicklink-text">Fetch open LiDAR and building footprints for a site from its latitude and longitude, for City Surface: the footprints over a square of the given Size, the point cloud (the terrain) over a larger square, Terrain Size — the ground a CFD domain stands on reaches further than the buildings that matter. The Netherlands: AHN (Het Waterschapshuis, CC-BY 4.0) from its official sheets — a sheet is ~5 GB and is downloaded once into the cache, then every site in it is read from there — with BAG footprints (Kadaster, CC0). The United States: USGS 3DEP (public domain), only the point-cloud nodes over the site, or whole tiles from The National Map where that has a newer flight, with GlobalBuildingAtlas footprints (TUM, CC BY-NC 4.0; OpenStreetMap if it cannot be read). France (IGN LiDAR HD, Licence Ouverte), Switzerland (swissSURFACE3D, swisstopo), Bavaria (CC BY 4.0), Scotland (National LiDAR Programme, OGL), Estonia (Maa- ja Ruumiamet), Denmark (Danmarks Højdemodel), Spain (PNOA 2022-25: Aragon, Extremadura, the Canaries) and Slovenia (GURS CLSS), the last three from the open-lidar-data mirror: the 1 km tiles over the site, 65-250 MB each (Slovenia's 2024 flight up to 1 GB), cached once, with the same footprints. Everything comes out in metres around the site centre: wire Point Cloud, Footprints and Domain into City Surface. Tree Crowns are read from the cloud's own vegetation returns (one closed mesh per cluster, for the Tree component); Trees, Barriers and Street Objects are for looking at and for a render (trees with rhombicuboctahedron crowns; with Roads on, OpenStreetMap fences, walls, hedges and street furniture); Layer Outlines, Layer Names, Layer Roughness and Flatten are OpenStreetMap land cover (ODbL) with its Davenport z0, in the footprints' frame — wire them into the City Surface inputs of the same names. Rivers, streams and canals mapped as lines come with them as water ribbons (the OpenStreetMap width tag, else river 20 m, canal 8 m, stream 3 m).</div>
         </div>
     </a>
     <a href="/components/Analysis_Period/" style="text-decoration: none;">
@@ -1238,7 +1236,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Ventilation_Effectiveness.png" class="nav-gh-icon"> Ventilation Effectiveness
             </div>
-            <div class="index-quicklink-text">How well the supply reaches the occupants, from a solved Indoor case. Turn on Age of Air on the Indoor Case, probe 'age' (seconds) at the occupied points, give the room volume, and wire what the case wrote under postProcessing/ through Read Results: the flow it carried (Dataset exhaustFlow, m³/s on both the isothermal and the buoyant path), the flux-weighted exhaust age (exhaustAge) and, for a tracer, its flux-weighted exhaust value (exhaustCO2 / exhaustViral). Returns the nominal time constant τn = V/Q, the local air-change index εp = τref/τp per point, the air-change efficiency εa = τref/(2⟨τ⟩) (50 % mixing, 100 % piston; REHVA Guidebook 2, Mundt et al. 2004), ASHRAE 129's air change effectiveness E = τref/⟨τ⟩ over the breathing zone, and — from a probed tracer (CO2, viral) with its exhaust value — the contaminant removal effectiveness εc = (Ce − Cs)/(⟨C⟩ − Cs). τref is the exhaust age τe when it is wired, else τn: the Indoor case keeps the age function object's turbulent diffusion on (without it the ages follow the mesh), and with age fixed at 0 on the supply age can diffuse out through the supply opening. The isothermal case derives its supply turbulence from the opening and balances (τe/τn 0.999); the buoyant path keeps the template's fixed supply turbulence and leaks — every age reads low, τe/τn 0.891 on the 300 W reference room, 0.797 on the isothermal room at 0.15 m/s with that turbulence. τe carries the same leak, so the indices referenced to it land within a few percent of a leak-free supply (measured down to τe/τn 0.745), where V/Q-referenced ones read 27–32 % high at 0.797 (enough to move E across 1). The Exhaust Check output is τe/τn: 1.00 for pure advection, below 1 by the leak; outside the range a converged field with the case's volume and carried flow can give, E, εa and εp are WITHHELD (an Error names why) — referenced to τe they would look plausible whatever state the age field is in. Point means are volume means only on a uniform grid.</div>
+            <div class="index-quicklink-text">How well the supply reaches the occupants, from a solved Indoor case. Turn on Age of Air on the Indoor Case, probe 'age' (seconds) at the occupied points, give the room volume, and wire what the case wrote under postProcessing/ through Read Results: the flow it carried (Dataset exhaustFlow, m³/s on both the isothermal and the buoyant path), the flux-weighted exhaust age (exhaustAge) and, for a tracer, its flux-weighted exhaust value (exhaustCO2 / exhaustViral). Returns the nominal time constant τn = V/Q, the local air-change index εp = τref/τp per point, the air-change efficiency εa = τref/(2⟨τ⟩) (50 % mixing, 100 % piston; REHVA Guidebook 2, Mundt et al. 2004), ASHRAE 129's air change effectiveness E = τref/⟨τ⟩ over the breathing zone, and — from a probed tracer (CO2, viral) with its exhaust value — the contaminant removal effectiveness εc = (Ce − Cs)/(⟨C⟩ − Cs). τref is the exhaust age τe when it is wired, else τn: the Indoor case keeps the age function object's turbulent diffusion on (without it the ages follow the mesh), and with age fixed at 0 on the supply age can diffuse out through the supply opening. The isothermal case derives its supply turbulence from the opening and balances (τe/τn 0.999); the buoyant path keeps the template's fixed supply turbulence and leaks — every age reads low, τe/τn 0.891 on the 300 W reference room, 0.797 on the isothermal room at 0.15 m/s with that turbulence. τe carries the same leak, so the indices referenced to it land within a few percent of a leak-free supply (measured down to τe/τn 0.745), where V/Q-referenced ones read 27–32 % high at 0.797 (enough to move E across 1). The Exhaust Check output (zoom in and add it with the +) is τe/τn: 1.00 for pure advection, below 1 by the leak; outside the range a converged field with the case's volume and carried flow can give, E, εa and εp are WITHHELD (an Error names why) — referenced to τe they would look plausible whatever state the age field is in. Point means are volume means only on a uniform grid.</div>
         </div>
     </a>
 </div>
@@ -1339,7 +1337,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Solar_Irradiation.png" class="nav-gh-icon"> Solar Irradiation
             </div>
-            <div class="index-quicklink-text">Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch). An interactive preview, not a Radiance simulation. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.</div>
+            <div class="index-quicklink-text">Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch), or the same sky path-traced with reflections between surfaces in passes that sharpen the map. An interactive preview, not the MRT path. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.</div>
         </div>
     </a>
     <a href="/components/Annual_Daylight/" style="text-decoration: none;">
@@ -1741,15 +1739,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Live_Residuals.png" class="nav-gh-icon"> Live Residuals
             </div>
-            <div class="index-quicklink-text">Draws a case's residual convergence directly on the Grasshopper canvas, with lightweight timed updates. Wire the case and toggle 'Live' to monitor a running simulation without an external plotter window. When a warm-up ramp is enabled the solver restarts mid-run and writes a separate residual file per phase; all phases are stitched into one continuous curve so you see the full history (warm-up + main), not just the latest phase. An Outdoor+ (UMF) case solves its air region to convergence inside each time step, so its curve counts fluid iterations and the strip reads 'step 3/24 · iter 51'.</div>
-        </div>
-    </a>
-    <a href="/components/Meshing_Progress/" style="text-decoration: none;">
-        <div class="index-quicklink">
-            <div class="index-quicklink-title">
-                <img src="/images/icons/Meshing_Progress.png" class="nav-gh-icon"> Meshing Progress
-            </div>
-            <div class="index-quicklink-text">Monitor blockMesh, surfaceFeatures, and snappyHexMesh progress from the mesh case logs.</div>
+            <div class="index-quicklink-text">Draws a case's residual convergence directly on the Grasshopper canvas, with lightweight timed updates. Wire the case and toggle 'Live' to monitor a running simulation without an external plotter window. When a warm-up ramp is enabled the solver restarts mid-run and writes a separate residual file per phase; all phases are stitched into one continuous curve so you see the full history (warm-up + main), not just the latest phase. An Outdoor+ (UMF) case solves its air region to convergence inside each time step, so its curve counts fluid iterations and the strip reads 'step 3/24 · iter 51'. 'Web Plot' opens the same history in the web plotter.</div>
         </div>
     </a>
     <a href="/components/Parse_Case_Logs/" style="text-decoration: none;">
@@ -1757,15 +1747,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Parse_Case_Logs.png" class="nav-gh-icon"> Parse Case Logs
             </div>
-            <div class="index-quicklink-text">Parses log files in a case folder and reports any FOAM errors. OutdoorPlus</div>
-        </div>
-    </a>
-    <a href="/components/Plot_Residuals/" style="text-decoration: none;">
-        <div class="index-quicklink">
-            <div class="index-quicklink-title">
-                <img src="/images/icons/Plot_Residuals.png" class="nav-gh-icon"> Plot Residuals
-            </div>
-            <div class="index-quicklink-text">Open the web-based residual plotter for a wind case's convergence history (one trace per direction).</div>
+            <div class="index-quicklink-text">Parses log files in a case folder and reports any FOAM errors. For a wind or indoor case it also reads the meshing progress (blockMesh, surfaceFeatures, snappyHexMesh); toggle 'Live' to follow it. OutdoorPlus</div>
         </div>
     </a>
     <a href="/components/Read_Results/" style="text-decoration: none;">
@@ -2363,7 +2345,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/WRF_Map.png" class="nav-gh-icon"> WRF Map
             </div>
-            <div class="index-quicklink-text">Lat/lon graticule with labels, the run's own coastline from LANDMASK, and a site marker — in the same plane as the WRF Probe points and WRF Domain rectangles. Wire Labels + Label Points (and Site Label + Site Point) to a Text Tag to draw the annotations.</div>
+            <div class="index-quicklink-text">Lat/lon graticule with labels, the run's own coastline from LANDMASK, and a site marker — in the same plane as the WRF Probe points and WRF Domain rectangles. The component draws the annotations itself; for a Text Tag of your own, zoom in and add Labels + Label Points (and Site Label + Site Point) with the +.</div>
         </div>
     </a>
     <a href="/components/WRF_Probe/" style="text-decoration: none;">
@@ -2432,7 +2414,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/PALM_Settings.png" class="nav-gh-icon"> PALM Settings
             </div>
-            <div class="index-quicklink-text">Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is idealized (constant wind, cyclic boundaries). Comfort switches on radiation and the biometeorology module, whose PET/UTCI/MRT maps are PALM-4U's point.</div>
+            <div class="index-quicklink-text">Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is idealized: a constant wind, going round through cyclic sides or, with Fresh Air, entering at the upwind side. Comfort switches on radiation and the biometeorology module, whose PET/UTCI/MRT maps are PALM-4U's point.</div>
         </div>
     </a>
     <a href="/components/PALM_Progress/" style="text-decoration: none;">

@@ -18,9 +18,3 @@ Pick an EPW weather file from a bundled catalog of 72,671 climate files — ever
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | EPW File | EPW | Path to the downloaded EPW weather file. | `Text` |
-| Logs | L | Execution log. | `Text` |
-| Stations | Stn | The catalog entries that matched, nearest the site first. One line per file: name, dataset, source and distance. | `Text` |
-| Station | S | What the chosen file is: station, period, publisher, WMO id, position, elevation, time zone, ASHRAE climate zone and the design conditions its publisher states. | `Text` |
-| Extra Files | X | The .stat and .ddy files that came with the EPW, when the publisher ships them — design days and the climate summary. Empty for a file that has none. | `Text` |
-| Site Latitude | Lat | Latitude of the SITE in decimal degrees (north positive): the Latitude/Longitude inputs when BOTH are given, else the document's Earth Anchor Point (which also replaces a half-given pair); empty when neither gives a full site — half a site is not a site. NOT the weather station's position — that is Deconstruct Weather's Latitude, and a station can sit tens of km from the site (an airfield, usually, whose open land cover is the wrong answer). Wire it into Land Cover Roughness's Latitude so land cover and terrain are fetched where the model is. Available as soon as the site is known, before any file is downloaded. | `Number` |
-| Site Longitude | Lon | Longitude of the SITE in decimal degrees (east positive), from the same source as Site Latitude — never the weather station's. Wire it into Land Cover Roughness's Longitude. | `Number` |

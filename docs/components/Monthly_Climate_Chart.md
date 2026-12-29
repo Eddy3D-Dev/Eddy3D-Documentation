@@ -17,10 +17,5 @@ Visualize monthly dry-bulb temperature and relative humidity from Eddy3D Weather
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Months |  | January through December. | `Text` |
-| Temperature Minimum | TempMin | Monthly minimum dry-bulb temperature (°C). | `Number` |
 | Temperature Mean | TempMean | Monthly mean dry-bulb temperature (°C). | `Number` |
-| Temperature Maximum | TempMax | Monthly maximum dry-bulb temperature (°C). | `Number` |
-| Humidity Minimum | HumidityMin | Monthly minimum relative humidity (%). | `Number` |
 | Humidity Mean | HumidityMean | Monthly mean relative humidity (%). | `Number` |
-| Humidity Maximum | HumidityMax | Monthly maximum relative humidity (%). | `Number` |

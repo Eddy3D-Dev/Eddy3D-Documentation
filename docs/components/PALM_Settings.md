@@ -2,7 +2,7 @@
 
 ![](/images/components/PALM_Settings-crop.png)
 
-Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is idealized (constant wind, cyclic boundaries). Comfort switches on radiation and the biometeorology module, whose PET/UTCI/MRT maps are PALM-4U's point.
+Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is idealized: a constant wind, going round through cyclic sides or, with Fresh Air, entering at the upwind side. Comfort switches on radiation and the biometeorology module, whose PET/UTCI/MRT maps are PALM-4U's point.
 
 #### Input
 
@@ -21,6 +21,7 @@ Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is ideal
 | Comfort | C | Run radiation and biometeorology (PET, UTCI, MRT maps). Off makes a plain LES — faster, wind only. | `Boolean` |
 | Cores | N | MPI ranks for the run. Empty picks them automatically at launch: the container daemon's CPU count (on macOS and Docker Desktop the VM's allotment is the real ceiling), capped so every rank owns a worthwhile patch of the grid. | `Integer` |
 | ABL |  | Optional ABL Flow, Uniform Flow, or WRF ABL (IAblBoundary). Wired, its reference speed and wind direction override Wind Speed and Wind Direction. | `Generic Data` |
+| Fresh Air | Fresh | Let air enter at the upwind side of the domain and leave at the opposite one. Off, the sides are cyclic: the same air goes round again and again and keeps warming, so design options are hard to compare. The air enters at the side nearest the wind direction, with the same wind at every height and no turbulence of its own. Leave open ground upwind of the first building. Needs an even Cells Z; a multiple of 4 solves best. | `Boolean` |
 
 #### Output
 

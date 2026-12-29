@@ -12,7 +12,7 @@ Road and railway traffic noise after CNOSSOS-EU (Directive 2015/996, 2021/1226 c
 | Receivers |  | The receiver set from Noise Receivers. | `Generic Data` |
 | Buildings | Bldgs | Building solids or meshes: what blocks, diffracts and reflects sound. Branches are flattened. | `Geometry` |
 | Terrain |  | Terrain meshes or surfaces. Flat at the lowest building base (z = 0 with no buildings) when unwired. Branches are flattened. | `Geometry` |
-| Ground |  | Optional land-cover ground zones (from Site Context's Ground Zones or Zones, or Land Cover Roughness) for spatially varying CNOSSOS ground factor G, or a uniform factor 0..1 ('hard', 'mixed', 'soft'). Unwired = 0 (hard/paved urban ground); unmapped street gaps between polygons also use 0. | `Generic Data` |
+| Ground |  | Optional land-cover ground zones (from Site Context's Ground Zones, or Land Cover Roughness) for spatially varying CNOSSOS ground factor G, or a uniform factor 0..1 ('hard', 'mixed', 'soft'). Unwired = 0 (hard/paved urban ground); unmapped street gaps between polygons also use 0. | `Generic Data` |
 | Cell Size | Cell | Raster cell of the scene heightfield, m. 5 m is a quick look on a large site; 1 m resolves ordinary buildings. A wall thinner than a cell is not seen. | `Number` |
 | Weather | W | Optional EPW path or Weather record for directional wind-weighted favourable propagation, or a single wind-from bearing (degrees). Unwired = homogeneous conditions. | `Generic Data` |
 | Barriers |  | Optional thin acoustic barriers from Acoustic Barrier. | `Generic Data` |

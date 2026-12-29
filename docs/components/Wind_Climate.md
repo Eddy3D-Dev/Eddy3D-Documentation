@@ -29,10 +29,3 @@ Long-term directional wind statistics for pedestrian comfort: for every directio
 | Wind Climate | Climate | The climate object — for Pedestrian Wind Comfort's Wind Climate input and the CLI (its JSON is what `E3D wind-climate --out` writes). | `Generic Data` |
 | Directions | Dir | Sector centres (° from north, wind FROM). | `Number` |
 | Probabilities | p | Annual share of all hours per sector (%); with the calm share they sum to 100. | `Number` |
-| Weibull c | c | Annual Weibull scale per sector (m/s, after any transfer). | `Number` |
-| Weibull k | k | Annual Weibull shape per sector. | `Number` |
-| Calm |  | Annual calm share (%). | `Number` |
-| Sector Table | Table | The annual sector table as Markdown (p, hours, mean, max, c, k, fit). | `Text` |
-| Report |  | Origin, per-year completeness, exposure, transfer, every season's table, and whether the record is long enough to measure a 0.022 % safety tail. | `Text` |
-| Rose Frequencies | Rose | Wind-rose petals: {sector}[speed band] annual frequency (%) from the fitted Weibulls, bands as in Rose Bands. | `Number` |
-| Rose Bands | Bands | Speed-band labels for Rose Frequencies (m/s). | `Text` |

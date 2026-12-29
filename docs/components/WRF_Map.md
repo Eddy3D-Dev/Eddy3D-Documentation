@@ -2,7 +2,7 @@
 
 ![](/images/components/WRF_Map-crop.png)
 
-Lat/lon graticule with labels, the run's own coastline from LANDMASK, and a site marker — in the same plane as the WRF Probe points and WRF Domain rectangles. Wire Labels + Label Points (and Site Label + Site Point) to a Text Tag to draw the annotations.
+Lat/lon graticule with labels, the run's own coastline from LANDMASK, and a site marker — in the same plane as the WRF Probe points and WRF Domain rectangles. The component draws the annotations itself; for a Text Tag of your own, zoom in and add Labels + Label Points (and Site Label + Site Point) with the +.
 
 #### Input
 
@@ -22,12 +22,6 @@ Lat/lon graticule with labels, the run's own coastline from LANDMASK, and a site
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Graticule | G | Lat/lon grid lines clipped to the domain. | `Curve` |
-| Labels | L | Graticule labels, e.g. 34N or 84.5W, one per label point. | `Text` |
-| Label Points | LP | Anchor for each graticule label, on the domain edge. | `Point` |
 | Coastline | C | The run's own land/water boundary: LANDMASK contoured at 0.5. | `Curve` |
-| Site Point | SP | The site marker position. | `Point` |
-| Site Label | SL | The site marker text. | `Text` |
 | Borders | B | Country and state borders inside the domain, from the embedded Natural Earth base map. | `Curve` |
-| Urban Areas | U | Urban-area outlines inside the domain (Natural Earth 10m urban areas) — the metro footprint, not an administrative city limit. | `Curve` |
 | Water | W | Lakes and ocean coastline inside the domain, from the base map. | `Curve` |

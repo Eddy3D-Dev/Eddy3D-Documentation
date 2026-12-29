@@ -20,11 +20,6 @@ Compute Outdoor Thermal Comfort Autonomy (OTCA) metrics from either a UTCI/PET (
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | Comfort Autonomy | OTCA | Outdoor thermal comfort autonomy OTCA (%): share of evaluated hours inside the acceptability band, per probe. | `Number` |
-| Weighted Autonomy | Weighted | Weighted comfort autonomy OTCA_w (%) per probe: OTCA scaled down by how far uncomfortable hours deviate from the band. | `Number` |
-| Thermal Stress | Stress | Thermal stress indicator ΔT_ave (°C) per probe: how far evaluated hours sit outside the acceptability band on average. 0 when every hour is comfortable. | `Number` |
-| Cold % | Cold | Share (%) of evaluated hours below the acceptability band, per probe. | `Number` |
-| Hot % | Hot | Share (%) of evaluated hours above the acceptability band, per probe. | `Number` |
-| Comfort Hours | Hours | Count of comfortable hours per probe over the selected hours. | `Integer` |
 | Spatial Autonomy | Spatial | Spatial OTCA (%): share of finite probes whose OTCA meets or exceeds Threshold. | `Number` |
 | Continuous Autonomy | Cont | Continuous OTCA (%): as Spatial, but a probe below Threshold earns partial credit OTCA / Threshold. | `Number` |
 | Points | Pts | Probe positions carried inside a ThermalComfortResult (empty for raw number trees). | `Point` |

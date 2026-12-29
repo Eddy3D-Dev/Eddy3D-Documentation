@@ -28,8 +28,3 @@ Direct sun hours and shadow by ray casting — an interactive preview, not a Rad
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | Sun Hours | H | Hours of direct sun at each point. | `Number` |
-| Fraction | F | Sunlit hours as a fraction of the daylight hours considered (0-1). | `Number` |
-| Colors | Col | Point-specific colour ramp over the sunlit fraction, for a mesh or point preview. | `Colour` |
-| Report | R | Rays traced, daylight hours, and elapsed time. | `Text` |
-| Morning Hours | AM | Hours of direct sun BEFORE solar noon at each point (the sun east of the meridian). Morning + Afternoon is Sun Hours. | `Number` |
-| Afternoon Hours | PM | Hours of direct sun AFTER solar noon at each point. | `Number` |

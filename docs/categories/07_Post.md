@@ -199,15 +199,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Live_Residuals.png" class="nav-gh-icon"> Live Residuals
             </div>
-            <div class="index-quicklink-text">Draws a case's residual convergence directly on the Grasshopper canvas, with lightweight timed updates. Wire the case and toggle 'Live' to monitor a running simulation without an external plotter window. When a warm-up ramp is enabled the solver restarts mid-run and writes a separate residual file per phase; all phases are stitched into one continuous curve so you see the full history (warm-up + main), not just the latest phase. An Outdoor+ (UMF) case solves its air region to convergence inside each time step, so its curve counts fluid iterations and the strip reads 'step 3/24 · iter 51'.</div>
-        </div>
-    </a>
-    <a href="/components/Meshing_Progress/" style="text-decoration: none;">
-        <div class="index-quicklink">
-            <div class="index-quicklink-title">
-                <img src="/images/icons/Meshing_Progress.png" class="nav-gh-icon"> Meshing Progress
-            </div>
-            <div class="index-quicklink-text">Monitor blockMesh, surfaceFeatures, and snappyHexMesh progress from the mesh case logs.</div>
+            <div class="index-quicklink-text">Draws a case's residual convergence directly on the Grasshopper canvas, with lightweight timed updates. Wire the case and toggle 'Live' to monitor a running simulation without an external plotter window. When a warm-up ramp is enabled the solver restarts mid-run and writes a separate residual file per phase; all phases are stitched into one continuous curve so you see the full history (warm-up + main), not just the latest phase. An Outdoor+ (UMF) case solves its air region to convergence inside each time step, so its curve counts fluid iterations and the strip reads 'step 3/24 · iter 51'. 'Web Plot' opens the same history in the web plotter.</div>
         </div>
     </a>
     <a href="/components/Parse_Case_Logs/" style="text-decoration: none;">
@@ -215,15 +207,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Parse_Case_Logs.png" class="nav-gh-icon"> Parse Case Logs
             </div>
-            <div class="index-quicklink-text">Parses log files in a case folder and reports any FOAM errors. OutdoorPlus</div>
-        </div>
-    </a>
-    <a href="/components/Plot_Residuals/" style="text-decoration: none;">
-        <div class="index-quicklink">
-            <div class="index-quicklink-title">
-                <img src="/images/icons/Plot_Residuals.png" class="nav-gh-icon"> Plot Residuals
-            </div>
-            <div class="index-quicklink-text">Open the web-based residual plotter for a wind case's convergence history (one trace per direction).</div>
+            <div class="index-quicklink-text">Parses log files in a case folder and reports any FOAM errors. For a wind or indoor case it also reads the meshing progress (blockMesh, surfaceFeatures, snappyHexMesh); toggle 'Live' to follow it. OutdoorPlus</div>
         </div>
     </a>
     <a href="/components/Read_Results/" style="text-decoration: none;">

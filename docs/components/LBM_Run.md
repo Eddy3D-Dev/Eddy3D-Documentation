@@ -17,10 +17,3 @@ Launch a lattice-Boltzmann case from the LBM Case component (OpenLB in a contain
 | ---- | -------- | ----------- | ---- |
 | Logs | L | Run log / status. | `Text` |
 | Case | C | Case directory the readers resolve against (the OpenLB case, or the FluidX3D VTK export directory) — plug into Probe, LBM Field or FluidX3D Live View. | `Text` |
-| Domain | D | Resolved simulation domain in world coordinates, as on the LBM Case component. | `Box` |
-| Folder | F | Case root folder: the OpenLB case directory, or the FluidX3D case root holding the source tree beside the VTK export directory that Case points at. | `Text` |
-| Progress |  | 0 to 1 of the simulated window (an ensemble: of all its members). | `Number` |
-| Done |  | True once the run finished and wrote its results. | `Boolean` |
-| Remaining | Left | Estimated seconds until the run finishes, from how fast it has been progressing. Empty until the progress has moved twice. | `Number` |
-| Simulated Time | SimT | Simulated time [s] at each progress report of the run so far — the x axis for Max Speed. | `Number` |
-| Max Speed | MaxU | Peak velocity [m/s] in the domain at each Simulated Time (OpenLB; FluidX3D does not report it). A run heading for instability climbs here long before it fails. | `Number` |

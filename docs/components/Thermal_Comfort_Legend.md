@@ -29,11 +29,7 @@ Color UTCI, PET, NOAA Heat Index, WBGT (Japanese heat-stroke guideline bands) or
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Colors |  | Color drawn for every input value: the thermal-stress category color, or the ramp color when the legend is scaled to actual values. | `Colour` |
-| Categories |  | Thermal-stress category for every UTCI value. | `Text` |
 | Legend Mesh | LM | Legend bar: one block per thermal-stress category, or a value ramp when scaled to actual values. | `Mesh` |
 | Label Points | LP | Text anchors for the metric title followed by each legend block or tick. | `Point` |
 | Labels |  | Metric title followed by its ranges and thermal-stress labels, or by its numeric ticks when scaled to actual values. | `Text` |
 | UTCI Mesh | UM | Colored sensor disks for face-based UTCI data, or a colored mesh for vertex-based data. | `Mesh` |
-| Centered Labels | Text | Centered metric title and thermal-stress label text. | `Geometry` |
-| Range |  | The range the palette spans when scaled to actual values: the Range input, or the field's own minimum and maximum. Empty on the comfort bins. | `Domain` |

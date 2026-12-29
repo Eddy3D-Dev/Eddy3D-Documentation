@@ -182,9 +182,7 @@
           - "<img src='/images/icons/CheckMesh.png' class='nav-gh-icon' /> CheckMesh": components/CheckMesh.md
           - "<img src='/images/icons/Face_Warnings.png' class='nav-gh-icon' /> Face Warnings": components/Face_Warnings.md
           - "<img src='/images/icons/Live_Residuals.png' class='nav-gh-icon' /> Live Residuals": components/Live_Residuals.md
-          - "<img src='/images/icons/Meshing_Progress.png' class='nav-gh-icon' /> Meshing Progress": components/Meshing_Progress.md
           - "<img src='/images/icons/Parse_Case_Logs.png' class='nav-gh-icon' /> Parse Case Logs": components/Parse_Case_Logs.md
-          - "<img src='/images/icons/Plot_Residuals.png' class='nav-gh-icon' /> Plot Residuals": components/Plot_Residuals.md
           - "<img src='/images/icons/Read_Results.png' class='nav-gh-icon' /> Read Results": components/Read_Results.md
           - "<img src='/images/icons/Read_checkMesh.png' class='nav-gh-icon' /> Read checkMesh": components/Read_checkMesh.md
           - "<img src='/images/icons/Noise_Report.png' class='nav-gh-icon' /> Noise Report": components/Noise_Report.md

@@ -40,14 +40,4 @@ Create a metric-aware color legend and an optional colored mesh from point/value
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Legend Mesh | LM | Vertex-colored legend bar, for baking. | `Mesh` |
-| Legend Points | LP | Anchor point per tick label (e.g. for a Text Tag component). | `Point` |
-| Legend Values | LV | Tick label text with metric units, aligned with Legend Points. | `Text` |
 | Field Mesh | Mesh | Vertex-colored mesh created from Points and Values (one polygonal cell per sample), oriented by the corresponding Normals and lifted by Offset. | `Mesh` |
-| Colors |  | Color per finite input value, aligned with Points. | `Colour` |
-| Resolved Range | Domain | Range used to color both the legend and field mesh. | `Domain` |
-| Contours |  | Isoline polylines at each level edge, empty unless a Style with isolines is selected. | `Curve` |
-| Contour Values | CValues | Field value of each isoline curve, aligned with Contours. | `Number` |
-| Bin Centers | Centers | Centre of each drawn hexagon, empty unless a Hexbins style is selected. | `Point` |
-| Bin Values | BinValues | Aggregated value per hexagon, aligned with Bin Centers. | `Number` |
-| Highlights |  | Circles around the Highlight Top hexagons, highest first. | `Curve` |

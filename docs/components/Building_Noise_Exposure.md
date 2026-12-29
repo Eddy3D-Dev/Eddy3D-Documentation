@@ -19,9 +19,4 @@ Evaluates building-level WHO Environmental Noise Guidelines (2018) compliance, E
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | Summary |  | Markdown summary of compliance counts and EU END Annex III 5 dB exposure bands. | `Text` |
-| CSV |  | Per-building compliance and demographic metrics formatted as invariant CSV. | `Text` |
-| Max Facade Lden | MaxLden | Most exposed facade Lden per building, dB(A). | `Number` |
-| Quiet Facade | Quiet | True when the building has a quiet facade per EU END criteria. | `Boolean` |
-| Exposed Buildings | ExposedBldgs | Number of buildings whose most exposed facade exceeds the Lden limit. | `Integer` |
-| Exposed Residents | ExposedResidents | Estimated number of residents in buildings exceeding the Lden limit. | `Number` |
 | Exposure |  | Full BuildingExposureSummary object, for Noise Report. | `Generic Data` |

@@ -71,7 +71,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/WRF_Map.png" class="nav-gh-icon"> WRF Map
             </div>
-            <div class="index-quicklink-text">Lat/lon graticule with labels, the run's own coastline from LANDMASK, and a site marker — in the same plane as the WRF Probe points and WRF Domain rectangles. Wire Labels + Label Points (and Site Label + Site Point) to a Text Tag to draw the annotations.</div>
+            <div class="index-quicklink-text">Lat/lon graticule with labels, the run's own coastline from LANDMASK, and a site marker — in the same plane as the WRF Probe points and WRF Domain rectangles. The component draws the annotations itself; for a Text Tag of your own, zoom in and add Labels + Label Points (and Site Label + Site Point) with the +.</div>
         </div>
     </a>
     <a href="/components/WRF_Probe/" style="text-decoration: none;">

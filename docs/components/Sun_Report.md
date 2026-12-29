@@ -10,8 +10,8 @@ Assemble the Sunlight-results chapter for the Site Report from per-date sun resu
 | ---- | -------- | ----------- | ---- |
 | Labels | L | One label per date, in branch order. Default: Equinox, Summer solstice, Winter solstice. | `Text` |
 | Sun Hours | H | Sun Hours' Sun Hours output, one branch per date (graft the three components' outputs together). | `Number` |
-| Morning Hours | AM | Sun Hours' Morning Hours output, one branch per date. | `Number` |
-| Afternoon Hours | PM | Sun Hours' Afternoon Hours output, one branch per date. | `Number` |
+| Morning Hours | AM | Sun Hours' Morning Hours output (zoom in and add it with the +), one branch per date. | `Number` |
+| Afternoon Hours | PM | Sun Hours' Afternoon Hours output (zoom in and add it with the +), one branch per date. | `Number` |
 | Irradiation | E | Solar Irradiation's Total output (kWh/m²), one branch per date. | `Number` |
 | Shadows | S | Shadow's Result output, one per date in date order — the source of the 9 / 12 / 15 / 18 h shadow grid. | `Generic Data` |
 | Images | Img | PNG or JPEG file per date, in date order: a capture of the coloured sun-hours result, printed above its bars. | `Text` |

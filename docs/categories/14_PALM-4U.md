@@ -47,7 +47,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/PALM_Settings.png" class="nav-gh-icon"> PALM Settings
             </div>
-            <div class="index-quicklink-text">Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is idealized (constant wind, cyclic boundaries). Comfort switches on radiation and the biometeorology module, whose PET/UTCI/MRT maps are PALM-4U's point.</div>
+            <div class="index-quicklink-text">Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is idealized: a constant wind, going round through cyclic sides or, with Fresh Air, entering at the upwind side. Comfort switches on radiation and the biometeorology module, whose PET/UTCI/MRT maps are PALM-4U's point.</div>
         </div>
     </a>
     <a href="/components/PALM_Progress/" style="text-decoration: none;">
