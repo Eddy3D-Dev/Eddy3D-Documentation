@@ -11,7 +11,7 @@ Every driveable road around a site from OpenStreetMap, as Road Sources with STRE
 | Latitude | Lat | Site latitude, decimal degrees — the model origin. | `Number` |
 | Longitude | Lon | Site longitude, decimal degrees. | `Number` |
 | Radius |  | Half-size of the window the roads are fetched for, m. Noise carries: take the study radius plus 150-300 m so the roads just outside the disc are in. | `Number` |
-| Fetch |  | Fetch the roads from OpenStreetMap (Overpass). A window already fetched is read from the cache; pressing again refreshes it. | `Boolean` |
+| Fetch |  | Fetch the roads from OpenStreetMap (Overpass). Cached windows load immediately from disk; right-click and choose 'Refresh from OpenStreetMap' to re-download. | `Boolean` |
 
 #### Output
 

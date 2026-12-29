@@ -26,15 +26,9 @@ Calculate Pedestrian Wind Comfort using predicted wind fields from the ONNX mode
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Comfort Rank | Rank | Wind comfort rank (integer). | `Number` |
-| Class Letter | Letter | Wind comfort class letter (e.g., A, B, C). | `Text` |
 | Class |  | Wind comfort class description. | `Text` |
 | Comfort Mesh | M | Colored mesh representing comfort levels. | `Mesh` |
 | Legend Mesh | LM | Legend mesh for comfort categories. | `Mesh` |
 | Legend Points | LP | Label points for the legend letters. | `Point` |
-| Legend Letters | LV | Letters (A-S) for the legend. | `Text` |
 | Metric Name | MetricName | The name of the currently active comfort/safety standard. | `Text` |
 | Category Explanations | Explanations | Detailed descriptions for each class (e.g., A: Sitting Long). | `Text` |
-| Comfort Rank (Roof) | RankRoof | Wind comfort rank (integer) for roof level. | `Number` |
-| Class Letter (Roof) | LetterRoof | Wind comfort class letter for roof level. | `Text` |
-| Class (Roof) | ClassRoof | Wind comfort class description for roof level. | `Text` |

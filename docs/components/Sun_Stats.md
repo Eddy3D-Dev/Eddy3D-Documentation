@@ -17,10 +17,6 @@ Area-weighted min/mean/median/max over a sun result, plus the area and fraction 
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Min |  | Smallest value. | `Number` |
 | Mean |  | Area-weighted mean. | `Number` |
-| Median | Med | Area-weighted median. | `Number` |
-| Max |  | Largest value. | `Number` |
 | Area Above | AA | Area at or above the threshold, in model units squared. | `Number` |
 | Fraction Above | FA | That area as a fraction of the total, 0-1. | `Number` |
-| Report | R | The summary, including how it was weighted. | `Text` |

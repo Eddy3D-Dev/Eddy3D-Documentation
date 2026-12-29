@@ -13,6 +13,8 @@ Traces where the runoff goes, as curves over the graded surface. From a full run
 | Minimum Catchment | MinArea | Terrain mode only: seed a line only where at least this much upslope area already drains through (m²). Raising it turns a hairball of sheet flow into the drainage NETWORK, which is usually what you want to look at. 0 seeds everywhere. | `Number` |
 | Maximum Length | MaxLen | Give up on a line after this many metres, so a slow eddy cannot spin forever. | `Number` |
 | Time |  | Minutes from the storm's start. Full runs only — the velocity field at the nearest stored snapshot is traced. Leave at 0 to use the peak-velocity field. | `Number` |
+| Seed Points | Seeds | Optional interactive pins to trace from instead of a full grid sweep. Drop a point at a culvert or low spot and set Direction to Upstream to map its contributing catchment. | `Point` |
+| Direction | Dir | Trace Downstream (where water goes), Upstream (where water at a pin comes from), or Both. | `Text` |
 
 #### Output
 

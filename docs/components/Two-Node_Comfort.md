@@ -22,11 +22,4 @@ Gagge two-node thermal comfort: SET, ET, PMV, TSENS and DISC.
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | SET |  | Standard Effective Temperature (°C). | `Number` |
-| ET |  | Effective Temperature (°C). | `Number` |
 | PMV |  | PMV from the two-node energy balance. | `Number` |
-| Sensation | TS | Predicted thermal sensation (TSENS). | `Number` |
-| Discomfort | DISC | Thermal discomfort. | `Number` |
-| Skin Temp | Tsk | Mean skin temperature (°C). | `Number` |
-| Core Temp | Tcr | Core temperature (°C). | `Number` |
-| Wettedness | W | Skin wettedness (0-1). | `Number` |
-| Sweat Rate | SW | Regulatory sweat rate (g/h/m2). | `Number` |

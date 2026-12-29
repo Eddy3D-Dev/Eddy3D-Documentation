@@ -16,7 +16,7 @@ Mean radiant temperature at each sensor, hour by hour. MRT = shortwave + longwav
 | Settings | C | MRT settings (optional). Leave unconnected for the fast pure-C# path — direct-raycast shortwave, ambient surface temperatures, no external engine. Connecting MRT Settings turns on the high-fidelity Radiance and EnergyPlus engines, which its own defaults enable and which take considerably longer. | `Generic Data` |
 | Engine |  | Run with the in-house host/OpenCL GPU engines (default, zero Radiance/EnergyPlus), natively with installed Radiance/EnergyPlus, or via the bundled container image (Podman or Docker). Only relevant when MRT Settings enables Radiance Reflections or EnergyPlus Surfaces. | `Text` |
 | Compute | Comp | Who runs the view-factor geometry and the per-hour longwave accumulation. Auto: the OpenCL GPU when one answers, else the CPU; a fallback is reported in the log and as a warning. CPU: the parallel loops. GPU: refuse to run silently on the CPU. Same answer either way. A GPU solve leaves the MRT field on the device, where UTCI (Simulation) reads it in place when Result is wired in. | `Text` |
-| Run | R | Run the MRT analysis. | `Boolean` |
+| Run | R | A wired True reuses matching MRT results and runs when inputs change. Click Run to solve again. | `Boolean` |
 
 #### Output
 
@@ -25,3 +25,4 @@ Mean radiant temperature at each sensor, hour by hour. MRT = shortwave + longwav
 | Sky Dome | D | The generated sky dome, shaded from a deep zenith to a pale horizon as vertex colours. Cosmetic — it carries no result. EMPTY unless "Show sky dome" is enabled in the right-click menu: the dome encloses the whole model, so it is off by default and is not built at all while off. | `Mesh` |
 | Probes | X | Solved probes (for UTCI component). | `Generic Data` |
 | Result | R | The whole solved MRT field as ONE item — every probe's full year. Feed it to Deconstruct MRT for probe-specific statistics or a chosen hour's tree, and to UTCI (Simulation), which reads it without any tree being built. | `Generic Data` |
+| Log |  | The run's full log, one line per item — stages, sizes, engine choice, timings. | `Text` |

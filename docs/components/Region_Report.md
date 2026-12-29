@@ -19,6 +19,4 @@ Reads the storm against regions you drew — courtyards, plots, streets: how dee
 | Locations | Pts | Deepest point of each region, at the water surface. | `Point` |
 | Depths | Depth | Peak depth anywhere in the region (mm). | `Number` |
 | Flooded |  | True where the region stood deeper than Threshold. | `Boolean` |
-| Flooded Areas | Area | Area of the region that stood deeper than Threshold (m²). | `Number` |
-| Upslope Share | Upslope | Percent of the ground draining into the region that lies OUTSIDE it — how much of its water is somebody else's rain. Read off the terrain alone (uniform rain, no losses, steepest descent over the filled surface): it says where water comes from, not how much arrives. | `Number` |
 | Summary |  | The count as a sentence. | `Text` |

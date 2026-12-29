@@ -18,6 +18,7 @@ Compute Velocity Amplification Factors (VAF) and annual wind speed at probes fro
 | TKE | k | Optional turbulent kinetic energy k (m²/s²) at the probes, one branch per simulated direction like Wind Velocity (the probe's k field). With the EPW it yields the Gust Speed output: U + g·√(2k/3), the Gust Equivalent Mean the ML predictor uses, scaled per hour by (EPW speed / reference speed)². Needed by gust-referenced criteria such as Wellington's 20 m/s safety class. | `Generic Data` |
 | Peak Factor | g | Gust peak factor g in U_gust = U + g·σ_u. 3.5 is the 3-second gust used by the Lawson family and Wellington; 3.0 is common for NEN 8100 / Davenport. | `Number` |
 | Wind Conditions | WC | Optional Wind Conditions record (from the Wind Conditions component). When it carries a station-to-site transfer, the EPW's hourly speeds are scaled by the SAME factor the inlet speeds were, so the annual field is consistent with the CFD reference. Without it the EPW speeds are used as recorded at the station. | `Generic Data` |
+| Factor Engine | Eng | Annual VAF and annual factor tree. Wind Comfort and UTCI use their own engine selections. | `Text` |
 
 #### Output
 

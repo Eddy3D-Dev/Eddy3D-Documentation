@@ -21,6 +21,7 @@ Configure mesh refinement, layers, and grading for Eddy3D.
 | Cells Between Levels | nCells | snappyHexMesh nCellsBetweenLevels: how many buffer cells separate two refinement levels. Higher is a gentler transition (and more cells). Optional; -1 keeps the existing behaviour — 8 when Add Layers is on, otherwise the template's 4. | `Integer` |
 | Perimeter Surface Level | PerimLvl | Refinement level for the outer ground ring between the inner ground and the domain edge. Lower than the Ground Surface Level saves cells far from the buildings. Optional; -1 uses the Ground Surface Level. | `Integer` |
 | Perimeter Layer Count | PerimLayers | Number of prism layers on the outer ground ring; 0 adds none there. Optional; -1 uses the Layer Count. | `Integer` |
+| Gap Refinement Levels | GapLvl | How many levels finer than the Building Surface Level to mesh inside narrow gaps between buildings. A gap narrower than about two building cells is otherwise closed and carries no wind. 1 is a good start in a dense district; each level adds cells and memory, and the cell estimate does not count them. Optional; default is 0 (off). | `Integer` |
 
 #### Output
 

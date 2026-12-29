@@ -26,6 +26,14 @@
             <div class="index-quicklink-text">Fetch OpenStreetMap land cover over the PALM domain and classify it into PALM surface types. Feed the output into PALM Case's Land Cover input. Urban block polygons are skipped and reported — paint those by hand.</div>
         </div>
     </a>
+    <a href="/components/PALM_Surface/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/PALM_Surface.png" class="nav-gh-icon"> PALM Surface
+            </div>
+            <div class="index-quicklink-text">Tag buildings, vegetation patches, pavements, water bodies, tree crowns, or soil zones with their own PALM-4U PIDS class (and optional Soil Type or Leaf Area Density). Wire any number of PALM Surface components into PALM Case's Surfaces input to assign different types per object while keeping PALM Case's dropdowns as scene-wide fallbacks.</div>
+        </div>
+    </a>
     <a href="/components/PALM_Case/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
@@ -39,7 +47,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/PALM_Settings.png" class="nav-gh-icon"> PALM Settings
             </div>
-            <div class="index-quicklink-text">Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is idealized (constant wind, cyclic boundaries). Comfort switches on radiation and the biometeorology module, whose PET/UTCI/MRT maps are PALM-4U's point.</div>
+            <div class="index-quicklink-text">Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is idealized: a constant wind, going round through cyclic sides or, with Fresh Air, entering at the upwind side. Comfort switches on radiation and the biometeorology module, whose PET/UTCI/MRT maps are PALM-4U's point.</div>
         </div>
     </a>
     <a href="/components/PALM_Progress/" style="text-decoration: none;">

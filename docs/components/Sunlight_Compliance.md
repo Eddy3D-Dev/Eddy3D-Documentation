@@ -8,7 +8,7 @@ EN 17037 sunlight exposure and BRE amenity overshadowing / APSH against a sun-ho
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Standard | S | 0 = BRE amenity overshadowing (hours on the assessment date) 1/2/3 = EN 17037 sunlight exposure, minimum / medium / high 4 = BRE annual probable sunlight hours (needs Winter Hours) | `Integer` |
+| Standard |  | BRE amenity and EN 17037 use single-day Sun Hours. BRE APSH also needs Winter Hours and both available-hour totals. Wired indices 0–4 follow menu order. | `Text` |
 | Sun Hours | H | Per-point sun hours. For the amenity and EN 17037 metrics this must be a SINGLE-DAY study on the assessment date, not an annual total. | `Number` |
 | Winter Hours | WH | Per-point sun hours within the winter window (21 Sep - 21 Mar). APSH only. | `Number` |
 | Areas | A | Optional area per point. Without it every point counts equally, which is only right for a uniform grid. | `Number` |

@@ -15,7 +15,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Design_Storm.png" class="nav-gh-icon"> Design Storm
             </div>
-            <div class="index-quicklink-text">Builds a design-storm hyetograph from an IDF (Intensity-Duration-Frequency) curve, with an optional climate allowance. Feed it to Stormwater Run.  Give it EITHER the three coefficients of an i = a/(t+b)^c fit, OR a published depth-duration table (the form NOAA Atlas 14, KOSTRA and FEH actually distribute). The alternating-block and Chicago patterns reproduce the IDF depth at every sub-duration, which is what makes the result a design event rather than a shape.  Drainage Depth takes the share the piped drainage carries off the storm before it reaches the surface model: the total depth of the storm the sewers were designed for (2-year, 24-hour in the source study), removed in proportion from every block, after the climate allowance. It is a volume allowance, not a pipe network.  Method: Shrestha et al. (2026), Urban Systems Lab, urban-flood-modeling-workflows, https://github.com/UrbanSystemsLab/urban-flood-modeling-workflows.</div>
+            <div class="index-quicklink-text">Builds a design-storm hyetograph from an IDF (Intensity-Duration-Frequency) curve, with a built-in library of regional stations (NOAA Atlas 14, KOSTRA-DWD, UK FEH, Meteo-France, JMA, PUB) and an optional climate allowance. Feed it to Stormwater Run.  Pick a built-in Rainfall station from the dropdown/library (scaled automatically by Return Period), OR override it with EITHER three IDF coefficients of an i = a/(t+b)^c fit, OR a published depth-duration table (Durations + Depths). The alternating-block and Chicago patterns reproduce the IDF depth at every sub-duration, which is what makes the result a design event rather than a shape.  Drainage Depth takes the share the piped drainage carries off the storm before it reaches the surface model: the total depth of the storm the sewers were designed for (2-year, 24-hour in the source study), removed in proportion from every block, after the climate allowance. It is a volume allowance, not a pipe network.  Method: Shrestha et al. (2026), Urban Systems Lab, urban-flood-modeling-workflows, https://github.com/UrbanSystemsLab/urban-flood-modeling-workflows.</div>
         </div>
     </a>
     <a href="/components/Land_Cover_Runoff/" style="text-decoration: none;">
@@ -40,6 +40,14 @@
                 <img src="/images/icons/Runoff_Zones.png" class="nav-gh-icon"> Runoff Zones
             </div>
             <div class="index-quicklink-text">Assigns a surface MATERIAL to an area of the site. The material's runoff coefficient is the share of the rain landing there that enters the surface flow, and it brings an overland Manning's n — change the material and both swap. Wire the zones into Stormwater Grid's Zones for the ground, or its Roof Zones for roofs; a zone with no Areas is the Default for every cell no other zone covers (or, as a roof zone, every roof).  Manning's n here is the OVERLAND FLOW value, several times the channel value for the same material — at the millimetre depths of sheet flow the surface texture is the whole channel, and using a channel roughness makes runoff arrive far too fast.  A Curve Number (1–100) replaces the coefficient with losses that grow through a storm as the ground wets up.  A Soil replaces both with Green-Ampt infiltration: all the rain reaches the ground and the soil takes water from whatever stands on it — run-on from upslope included, and ponds after the rain has stopped — at a rate that falls from unlimited toward the soil's saturated conductivity as it wets. Solved on the CPU.  Overland Manning's n after Engman (1986), J. Irrig. Drain. Eng. 112(1):39-53. Green-Ampt soil parameters as tabulated in the HEC-RAS 2D User's Manual, ported with the source study's workflow.  Method: DIN 1986-100:2016-12 (2016), DIN Media, Berlin Table 9, doi:10.31030/2586228; Green & Ampt (1911), Journal of Agricultural Science 4(1):1-24, doi:10.1017/S0021859600001441; Shrestha et al. (2026), Urban Systems Lab, urban-flood-modeling-workflows, https://github.com/UrbanSystemsLab/urban-flood-modeling-workflows.</div>
+        </div>
+    </a>
+    <a href="/components/Soil_From_Database/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Soil_From_Database.png" class="nav-gh-icon"> Soil From Database
+            </div>
+            <div class="index-quicklink-text">Looks up surface soil texture, NRCS Hydrologic Soil Group (A–D) and Green-Ampt hydraulic properties from open surveys without an API key: USDA-NRCS SSURGO inside the US (expanding outside mapped 'Urban land' footprints automatically) and ISRIC SoilGrids v2.0 globally.</div>
         </div>
     </a>
     <a href="/components/Deconstruct_Stormwater/" style="text-decoration: none;">
@@ -96,6 +104,14 @@
                 <img src="/images/icons/Water_Balance.png" class="nav-gh-icon"> Water Balance
             </div>
             <div class="index-quicklink-text">Where the water was at every stored time: rain delivered, run off the site, standing on it and lost to the ground, with the storm's intensity alongside. The numbers behind a water-balance chart.</div>
+        </div>
+    </a>
+    <a href="/components/Stormwater_Probe/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Stormwater_Probe.png" class="nav-gh-icon"> Stormwater Probe
+            </div>
+            <div class="index-quicklink-text">Samples a solved stormwater run at specific XY locations: time-series depth (mm) and speed (m/s) hydrographs across every saved frame, peak depth, estimated time to dry (hours), and whether standing water clears by soil infiltration, open-water evaporation or surface runoff.</div>
         </div>
     </a>
 </div>

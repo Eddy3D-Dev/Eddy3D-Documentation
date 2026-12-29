@@ -19,15 +19,12 @@ Direct sun hours and shadow by ray casting — an interactive preview, not a Rad
 | Offset | O | Distance to lift each point off its surface before tracing. Analysis grids usually sit ON geometry that also shades, and without this every point shadows itself. The default 0.2 m also clears a kerb foot or an unwelded terrain seam, where a mesh vertex lifted a centimetre reads 0 hours beside neighbours in full sun. | `Number` |
 | Canopy | Cn | Optional canopy layers from the Canopy component. Vegetation here ATTENUATES the beam and can drop out of leaf seasonally, instead of blocking it like Context. Sun hours become fractional. Slower: attenuating geometry cannot use the any-hit early-out. Geometry wired straight in (a tree mesh) gets the Canopy component's defaults: crowns passing 20 % of the beam, in leaf all year. | `Generic Data` |
 | Engine | Eng | Who traces the rays. Auto: the OpenCL GPU when there is one, else the CPU. GPU: the OpenCL GPU (NVIDIA, AMD, Intel, Apple), 15-20x the CPU; a fallback to the CPU is reported, never silent. CPU: the SIMD BVH on every core. | `Text` |
-| Date |  | A report date — equinox (20 Mar), summer solstice (21 Jun) or winter solstice (21 Dec) — runs that whole day's daylight hours and overrides Start Hour / End Hour. Custom leaves the hour inputs in charge. One component per date feeds the Sun Report. | `Text` |
+| Date |  | A report date — equinox (20 Mar), summer solstice (21 Jun) or winter solstice (21 Dec) — runs that whole day's daylight hours and overrides Start Hour / End Hour. Southern-hemisphere weather files swap the summer and winter solstices automatically. | `Text` |
+| Proposal | Prop | Optional proposed building/tree geometry to compare against Context. Wire proposed massing and set Mode to Lost sun hours or Retained fraction (BRE 209) to quantify impact. | `Generic Data` |
+| Mode |  | Total sun hours (Context + Proposal), Lost sun hours (Baseline minus Proposed), or Retained fraction (Proposed / Baseline from 0 to 1). | `Text` |
 
 #### Output
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | Sun Hours | H | Hours of direct sun at each point. | `Number` |
-| Fraction | F | Sunlit hours as a fraction of the daylight hours considered (0-1). | `Number` |
-| Colors | Col | Point-specific colour ramp over the sunlit fraction, for a mesh or point preview. | `Colour` |
-| Report | R | Rays traced, daylight hours, and elapsed time. | `Text` |
-| Morning Hours | AM | Hours of direct sun BEFORE solar noon at each point (the sun east of the meridian). Morning + Afternoon is Sun Hours. | `Number` |
-| Afternoon Hours | PM | Hours of direct sun AFTER solar noon at each point. | `Number` |

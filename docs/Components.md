@@ -153,15 +153,16 @@
 <a href="/components/Sun_Hours/" class="GhComponentItem" below-dataComment="Sun Hours"><img src="/images/icons/Sun_Hours.png" class="gh-component-selected" alt="Sun Hours" /></a>
 <a href="/components/Daily_Light_Integral/" class="GhComponentItem" above-dataComment="Daily Light Integral"><img src="/images/icons/Daily_Light_Integral.png" class="gh-component-selected" alt="Daily Light Integral" /></a>
 <a href="/components/Deconstruct_DLI/" class="GhComponentItem" below-dataComment="Deconstruct DLI"><img src="/images/icons/Deconstruct_DLI.png" class="gh-component-selected" alt="Deconstruct DLI" /></a>
-<a href="/components/Solar_Irradiation/" class="GhComponentItem" above-dataComment="Solar Irradiation"><img src="/images/icons/Solar_Irradiation.png" class="gh-component-selected" alt="Solar Irradiation" /></a>
-<a href="/components/Annual_Daylight/" class="GhComponentItem" below-dataComment="Annual Daylight"><img src="/images/icons/Annual_Daylight.png" class="gh-component-selected" alt="Annual Daylight" /></a>
-<a href="/components/Daylight_Factor/" class="GhComponentItem" above-dataComment="Daylight Factor"><img src="/images/icons/Daylight_Factor.png" class="gh-component-selected" alt="Daylight Factor" /></a>
-<a href="/components/Vertical_Sky_Component/" class="GhComponentItem" below-dataComment="Vertical Sky Component"><img src="/images/icons/Vertical_Sky_Component.png" class="gh-component-selected" alt="Vertical Sky Component" /></a>
-<a href="/components/View_Target/" class="GhComponentItem" above-dataComment="View Target"><img src="/images/icons/View_Target.png" class="gh-component-selected" alt="View Target" /></a>
-<a href="/components/Viewshed/" class="GhComponentItem" below-dataComment="Viewshed"><img src="/images/icons/Viewshed.png" class="gh-component-selected" alt="Viewshed" /></a>
-<a href="/components/Planting_Suitability/" class="GhComponentItem" above-dataComment="Planting Suitability"><img src="/images/icons/Planting_Suitability.png" class="gh-component-selected" alt="Planting Suitability" /></a>
-<a href="/components/Sun_Stats/" class="GhComponentItem" below-dataComment="Sun Stats"><img src="/images/icons/Sun_Stats.png" class="gh-component-selected" alt="Sun Stats" /></a>
-<a href="/components/Sunlight_Compliance/" class="GhComponentItem" above-dataComment="Sunlight Compliance"><img src="/images/icons/Sunlight_Compliance.png" class="gh-component-selected" alt="Sunlight Compliance" /></a>
+<a href="/components/Illuminance/" class="GhComponentItem" above-dataComment="Illuminance"><img src="/images/icons/Illuminance.png" class="gh-component-selected" alt="Illuminance" /></a>
+<a href="/components/Solar_Irradiation/" class="GhComponentItem" below-dataComment="Solar Irradiation"><img src="/images/icons/Solar_Irradiation.png" class="gh-component-selected" alt="Solar Irradiation" /></a>
+<a href="/components/Annual_Daylight/" class="GhComponentItem" above-dataComment="Annual Daylight"><img src="/images/icons/Annual_Daylight.png" class="gh-component-selected" alt="Annual Daylight" /></a>
+<a href="/components/Daylight_Factor/" class="GhComponentItem" below-dataComment="Daylight Factor"><img src="/images/icons/Daylight_Factor.png" class="gh-component-selected" alt="Daylight Factor" /></a>
+<a href="/components/Vertical_Sky_Component/" class="GhComponentItem" above-dataComment="Vertical Sky Component"><img src="/images/icons/Vertical_Sky_Component.png" class="gh-component-selected" alt="Vertical Sky Component" /></a>
+<a href="/components/View_Target/" class="GhComponentItem" below-dataComment="View Target"><img src="/images/icons/View_Target.png" class="gh-component-selected" alt="View Target" /></a>
+<a href="/components/Viewshed/" class="GhComponentItem" above-dataComment="Viewshed"><img src="/images/icons/Viewshed.png" class="gh-component-selected" alt="Viewshed" /></a>
+<a href="/components/Planting_Suitability/" class="GhComponentItem" below-dataComment="Planting Suitability"><img src="/images/icons/Planting_Suitability.png" class="gh-component-selected" alt="Planting Suitability" /></a>
+<a href="/components/Sun_Stats/" class="GhComponentItem" above-dataComment="Sun Stats"><img src="/images/icons/Sun_Stats.png" class="gh-component-selected" alt="Sun Stats" /></a>
+<a href="/components/Sunlight_Compliance/" class="GhComponentItem" below-dataComment="Sunlight Compliance"><img src="/images/icons/Sunlight_Compliance.png" class="gh-component-selected" alt="Sunlight Compliance" /></a>
 </div>
 </div>
 <div class="SubGroup-Title">Sun Shadow Daylight</div>
@@ -204,23 +205,23 @@
 <a href="/components/Velocity_Amplification_Factors_VAF/" class="GhComponentItem" above-dataComment="Velocity Amplification Factors VAF"><img src="/images/icons/Velocity_Amplification_Factors_VAF.png" class="gh-component-selected" alt="Velocity Amplification Factors VAF" /></a>
 <a href="/components/Create_Mesh/" class="GhComponentItem" below-dataComment="Create Mesh"><img src="/images/icons/Create_Mesh.png" class="gh-component-selected" alt="Create Mesh" /></a>
 <a href="/components/Cull_Ground_Mesh/" class="GhComponentItem" above-dataComment="Cull Ground Mesh"><img src="/images/icons/Cull_Ground_Mesh.png" class="gh-component-selected" alt="Cull Ground Mesh" /></a>
-<a href="/components/Flex_Legend/" class="GhComponentItem" below-dataComment="Flex Legend"><img src="/images/icons/Flex_Legend.png" class="gh-component-selected" alt="Flex Legend" /></a>
-<a href="/components/Read_Cells/" class="GhComponentItem" above-dataComment="Read Cells"><img src="/images/icons/Read_Cells.png" class="gh-component-selected" alt="Read Cells" /></a>
-<a href="/components/Scalar_Field_Viewer/" class="GhComponentItem" below-dataComment="Scalar Field Viewer"><img src="/images/icons/Scalar_Field_Viewer.png" class="gh-component-selected" alt="Scalar Field Viewer" /></a>
-<a href="/components/Vector_Field_Viewer/" class="GhComponentItem" above-dataComment="Vector Field Viewer"><img src="/images/icons/Vector_Field_Viewer.png" class="gh-component-selected" alt="Vector Field Viewer" /></a>
-<a href="/components/Create_OBJ/" class="GhComponentItem" below-dataComment="Create OBJ"><img src="/images/icons/Create_OBJ.png" class="gh-component-selected" alt="Create OBJ" /></a>
-<a href="/components/Export_to_Visualizer/" class="GhComponentItem" above-dataComment="Export to Visualizer"><img src="/images/icons/Export_to_Visualizer.png" class="gh-component-selected" alt="Export to Visualizer" /></a>
-<a href="/components/Open_In_ParaView/" class="GhComponentItem" below-dataComment="Open In ParaView"><img src="/images/icons/Open_In_ParaView.png" class="gh-component-selected" alt="Open In ParaView" /></a>
-<a href="/components/Share_Bundle/" class="GhComponentItem" above-dataComment="Share Bundle"><img src="/images/icons/Share_Bundle.png" class="gh-component-selected" alt="Share Bundle" /></a>
-<a href="/components/Site_Report/" class="GhComponentItem" below-dataComment="Site Report"><img src="/images/icons/Site_Report.png" class="gh-component-selected" alt="Site Report" /></a>
-<a href="/components/CheckMesh/" class="GhComponentItem" above-dataComment="CheckMesh"><img src="/images/icons/CheckMesh.png" class="gh-component-selected" alt="CheckMesh" /></a>
-<a href="/components/Face_Warnings/" class="GhComponentItem" below-dataComment="Face Warnings"><img src="/images/icons/Face_Warnings.png" class="gh-component-selected" alt="Face Warnings" /></a>
-<a href="/components/Live_Residuals/" class="GhComponentItem" above-dataComment="Live Residuals"><img src="/images/icons/Live_Residuals.png" class="gh-component-selected" alt="Live Residuals" /></a>
-<a href="/components/Meshing_Progress/" class="GhComponentItem" below-dataComment="Meshing Progress"><img src="/images/icons/Meshing_Progress.png" class="gh-component-selected" alt="Meshing Progress" /></a>
+<a href="/components/Field_Contours/" class="GhComponentItem" below-dataComment="Field Contours"><img src="/images/icons/Field_Contours.png" class="gh-component-selected" alt="Field Contours" /></a>
+<a href="/components/Flex_Legend/" class="GhComponentItem" above-dataComment="Flex Legend"><img src="/images/icons/Flex_Legend.png" class="gh-component-selected" alt="Flex Legend" /></a>
+<a href="/components/Read_Cells/" class="GhComponentItem" below-dataComment="Read Cells"><img src="/images/icons/Read_Cells.png" class="gh-component-selected" alt="Read Cells" /></a>
+<a href="/components/Scalar_Field_Viewer/" class="GhComponentItem" above-dataComment="Scalar Field Viewer"><img src="/images/icons/Scalar_Field_Viewer.png" class="gh-component-selected" alt="Scalar Field Viewer" /></a>
+<a href="/components/Vector_Field_Viewer/" class="GhComponentItem" below-dataComment="Vector Field Viewer"><img src="/images/icons/Vector_Field_Viewer.png" class="gh-component-selected" alt="Vector Field Viewer" /></a>
+<a href="/components/Create_OBJ/" class="GhComponentItem" above-dataComment="Create OBJ"><img src="/images/icons/Create_OBJ.png" class="gh-component-selected" alt="Create OBJ" /></a>
+<a href="/components/Export_to_Visualizer/" class="GhComponentItem" below-dataComment="Export to Visualizer"><img src="/images/icons/Export_to_Visualizer.png" class="gh-component-selected" alt="Export to Visualizer" /></a>
+<a href="/components/Open_In_ParaView/" class="GhComponentItem" above-dataComment="Open In ParaView"><img src="/images/icons/Open_In_ParaView.png" class="gh-component-selected" alt="Open In ParaView" /></a>
+<a href="/components/Share_Bundle/" class="GhComponentItem" below-dataComment="Share Bundle"><img src="/images/icons/Share_Bundle.png" class="gh-component-selected" alt="Share Bundle" /></a>
+<a href="/components/Site_Report/" class="GhComponentItem" above-dataComment="Site Report"><img src="/images/icons/Site_Report.png" class="gh-component-selected" alt="Site Report" /></a>
+<a href="/components/CheckMesh/" class="GhComponentItem" below-dataComment="CheckMesh"><img src="/images/icons/CheckMesh.png" class="gh-component-selected" alt="CheckMesh" /></a>
+<a href="/components/Face_Warnings/" class="GhComponentItem" above-dataComment="Face Warnings"><img src="/images/icons/Face_Warnings.png" class="gh-component-selected" alt="Face Warnings" /></a>
+<a href="/components/Live_Residuals/" class="GhComponentItem" below-dataComment="Live Residuals"><img src="/images/icons/Live_Residuals.png" class="gh-component-selected" alt="Live Residuals" /></a>
 <a href="/components/Parse_Case_Logs/" class="GhComponentItem" above-dataComment="Parse Case Logs"><img src="/images/icons/Parse_Case_Logs.png" class="gh-component-selected" alt="Parse Case Logs" /></a>
-<a href="/components/Plot_Residuals/" class="GhComponentItem" below-dataComment="Plot Residuals"><img src="/images/icons/Plot_Residuals.png" class="gh-component-selected" alt="Plot Residuals" /></a>
-<a href="/components/Read_Results/" class="GhComponentItem" above-dataComment="Read Results"><img src="/images/icons/Read_Results.png" class="gh-component-selected" alt="Read Results" /></a>
-<a href="/components/Read_checkMesh/" class="GhComponentItem" below-dataComment="Read checkMesh"><img src="/images/icons/Read_checkMesh.png" class="gh-component-selected" alt="Read checkMesh" /></a>
+<a href="/components/Read_Results/" class="GhComponentItem" below-dataComment="Read Results"><img src="/images/icons/Read_Results.png" class="gh-component-selected" alt="Read Results" /></a>
+<a href="/components/Read_checkMesh/" class="GhComponentItem" above-dataComment="Read checkMesh"><img src="/images/icons/Read_checkMesh.png" class="gh-component-selected" alt="Read checkMesh" /></a>
+<a href="/components/Noise_Report/" class="GhComponentItem" below-dataComment="Noise Report"><img src="/images/icons/Noise_Report.png" class="gh-component-selected" alt="Noise Report" /></a>
 <a href="/components/Ponding_Report/" class="GhComponentItem" above-dataComment="Ponding Report"><img src="/images/icons/Ponding_Report.png" class="gh-component-selected" alt="Ponding Report" /></a>
 <a href="/components/Region_Report/" class="GhComponentItem" below-dataComment="Region Report"><img src="/images/icons/Region_Report.png" class="gh-component-selected" alt="Region Report" /></a>
 <a href="/components/Screenshot/" class="GhComponentItem" above-dataComment="Screenshot"><img src="/images/icons/Screenshot.png" class="gh-component-selected" alt="Screenshot" /></a>
@@ -237,14 +238,15 @@
 <a href="/components/PET_Simulation/" class="GhComponentItem" above-dataComment="PET Simulation"><img src="/images/icons/PET_Simulation.png" class="gh-component-selected" alt="PET Simulation" /></a>
 <a href="/components/Thermal_Comfort/" class="GhComponentItem" below-dataComment="Thermal Comfort"><img src="/images/icons/Thermal_Comfort.png" class="gh-component-selected" alt="Thermal Comfort" /></a>
 <a href="/components/UTCI_Simulation/" class="GhComponentItem" above-dataComment="UTCI Simulation"><img src="/images/icons/UTCI_Simulation.png" class="gh-component-selected" alt="UTCI Simulation" /></a>
-<a href="/components/Deconstruct_UTCI/" class="GhComponentItem" below-dataComment="Deconstruct UTCI"><img src="/images/icons/Deconstruct_UTCI.png" class="gh-component-selected" alt="Deconstruct UTCI" /></a>
-<a href="/components/Pedestrian_Wind_Comfort/" class="GhComponentItem" above-dataComment="Pedestrian Wind Comfort"><img src="/images/icons/Pedestrian_Wind_Comfort.png" class="gh-component-selected" alt="Pedestrian Wind Comfort" /></a>
-<a href="/components/Wind_Comfort_Compare/" class="GhComponentItem" below-dataComment="Wind Comfort Compare"><img src="/images/icons/Wind_Comfort_Compare.png" class="gh-component-selected" alt="Wind Comfort Compare" /></a>
-<a href="/components/Wind_Comfort_Criteria/" class="GhComponentItem" above-dataComment="Wind Comfort Criteria"><img src="/images/icons/Wind_Comfort_Criteria.png" class="gh-component-selected" alt="Wind Comfort Criteria" /></a>
-<a href="/components/Comfort_Hours/" class="GhComponentItem" below-dataComment="Comfort Hours"><img src="/images/icons/Comfort_Hours.png" class="gh-component-selected" alt="Comfort Hours" /></a>
-<a href="/components/Thermal_Comfort_Legend/" class="GhComponentItem" above-dataComment="Thermal Comfort Legend"><img src="/images/icons/Thermal_Comfort_Legend.png" class="gh-component-selected" alt="Thermal Comfort Legend" /></a>
-<a href="/components/Comfort_Heat_Map/" class="GhComponentItem" below-dataComment="Comfort Heat Map"><img src="/images/icons/Comfort_Heat_Map.png" class="gh-component-selected" alt="Comfort Heat Map" /></a>
-<a href="/components/UTCI_Time_Plot/" class="GhComponentItem" above-dataComment="UTCI Time Plot"><img src="/images/icons/UTCI_Time_Plot.png" class="gh-component-selected" alt="UTCI Time Plot" /></a>
+<a href="/components/Comfort_Autonomy/" class="GhComponentItem" below-dataComment="Comfort Autonomy"><img src="/images/icons/Comfort_Autonomy.png" class="gh-component-selected" alt="Comfort Autonomy" /></a>
+<a href="/components/Deconstruct_UTCI/" class="GhComponentItem" above-dataComment="Deconstruct UTCI"><img src="/images/icons/Deconstruct_UTCI.png" class="gh-component-selected" alt="Deconstruct UTCI" /></a>
+<a href="/components/Pedestrian_Wind_Comfort/" class="GhComponentItem" below-dataComment="Pedestrian Wind Comfort"><img src="/images/icons/Pedestrian_Wind_Comfort.png" class="gh-component-selected" alt="Pedestrian Wind Comfort" /></a>
+<a href="/components/Wind_Comfort_Compare/" class="GhComponentItem" above-dataComment="Wind Comfort Compare"><img src="/images/icons/Wind_Comfort_Compare.png" class="gh-component-selected" alt="Wind Comfort Compare" /></a>
+<a href="/components/Wind_Comfort_Criteria/" class="GhComponentItem" below-dataComment="Wind Comfort Criteria"><img src="/images/icons/Wind_Comfort_Criteria.png" class="gh-component-selected" alt="Wind Comfort Criteria" /></a>
+<a href="/components/Comfort_Hours/" class="GhComponentItem" above-dataComment="Comfort Hours"><img src="/images/icons/Comfort_Hours.png" class="gh-component-selected" alt="Comfort Hours" /></a>
+<a href="/components/Thermal_Comfort_Legend/" class="GhComponentItem" below-dataComment="Thermal Comfort Legend"><img src="/images/icons/Thermal_Comfort_Legend.png" class="gh-component-selected" alt="Thermal Comfort Legend" /></a>
+<a href="/components/Comfort_Heat_Map/" class="GhComponentItem" above-dataComment="Comfort Heat Map"><img src="/images/icons/Comfort_Heat_Map.png" class="gh-component-selected" alt="Comfort Heat Map" /></a>
+<a href="/components/UTCI_Time_Plot/" class="GhComponentItem" below-dataComment="UTCI Time Plot"><img src="/images/icons/UTCI_Time_Plot.png" class="gh-component-selected" alt="UTCI Time Plot" /></a>
 </div>
 </div>
 <div class="SubGroup-Title">Post Comfort</div>
@@ -256,13 +258,15 @@
 <a href="/components/Land_Cover_Runoff/" class="GhComponentItem" below-dataComment="Land Cover Runoff"><img src="/images/icons/Land_Cover_Runoff.png" class="gh-component-selected" alt="Land Cover Runoff" /></a>
 <a href="/components/Layer_Runoff/" class="GhComponentItem" above-dataComment="Layer Runoff"><img src="/images/icons/Layer_Runoff.png" class="gh-component-selected" alt="Layer Runoff" /></a>
 <a href="/components/Runoff_Zones/" class="GhComponentItem" below-dataComment="Runoff Zones"><img src="/images/icons/Runoff_Zones.png" class="gh-component-selected" alt="Runoff Zones" /></a>
-<a href="/components/Deconstruct_Stormwater/" class="GhComponentItem" above-dataComment="Deconstruct Stormwater"><img src="/images/icons/Deconstruct_Stormwater.png" class="gh-component-selected" alt="Deconstruct Stormwater" /></a>
-<a href="/components/Stormwater_Grid/" class="GhComponentItem" below-dataComment="Stormwater Grid"><img src="/images/icons/Stormwater_Grid.png" class="gh-component-selected" alt="Stormwater Grid" /></a>
-<a href="/components/Stormwater_Run/" class="GhComponentItem" above-dataComment="Stormwater Run"><img src="/images/icons/Stormwater_Run.png" class="gh-component-selected" alt="Stormwater Run" /></a>
-<a href="/components/Stormwater_Settings/" class="GhComponentItem" below-dataComment="Stormwater Settings"><img src="/images/icons/Stormwater_Settings.png" class="gh-component-selected" alt="Stormwater Settings" /></a>
-<a href="/components/Stormwater_Flowlines/" class="GhComponentItem" above-dataComment="Stormwater Flowlines"><img src="/images/icons/Stormwater_Flowlines.png" class="gh-component-selected" alt="Stormwater Flowlines" /></a>
-<a href="/components/Stormwater_Legend/" class="GhComponentItem" below-dataComment="Stormwater Legend"><img src="/images/icons/Stormwater_Legend.png" class="gh-component-selected" alt="Stormwater Legend" /></a>
-<a href="/components/Water_Balance/" class="GhComponentItem" above-dataComment="Water Balance"><img src="/images/icons/Water_Balance.png" class="gh-component-selected" alt="Water Balance" /></a>
+<a href="/components/Soil_From_Database/" class="GhComponentItem" above-dataComment="Soil From Database"><img src="/images/icons/Soil_From_Database.png" class="gh-component-selected" alt="Soil From Database" /></a>
+<a href="/components/Deconstruct_Stormwater/" class="GhComponentItem" below-dataComment="Deconstruct Stormwater"><img src="/images/icons/Deconstruct_Stormwater.png" class="gh-component-selected" alt="Deconstruct Stormwater" /></a>
+<a href="/components/Stormwater_Grid/" class="GhComponentItem" above-dataComment="Stormwater Grid"><img src="/images/icons/Stormwater_Grid.png" class="gh-component-selected" alt="Stormwater Grid" /></a>
+<a href="/components/Stormwater_Run/" class="GhComponentItem" below-dataComment="Stormwater Run"><img src="/images/icons/Stormwater_Run.png" class="gh-component-selected" alt="Stormwater Run" /></a>
+<a href="/components/Stormwater_Settings/" class="GhComponentItem" above-dataComment="Stormwater Settings"><img src="/images/icons/Stormwater_Settings.png" class="gh-component-selected" alt="Stormwater Settings" /></a>
+<a href="/components/Stormwater_Flowlines/" class="GhComponentItem" below-dataComment="Stormwater Flowlines"><img src="/images/icons/Stormwater_Flowlines.png" class="gh-component-selected" alt="Stormwater Flowlines" /></a>
+<a href="/components/Stormwater_Legend/" class="GhComponentItem" above-dataComment="Stormwater Legend"><img src="/images/icons/Stormwater_Legend.png" class="gh-component-selected" alt="Stormwater Legend" /></a>
+<a href="/components/Water_Balance/" class="GhComponentItem" below-dataComment="Water Balance"><img src="/images/icons/Water_Balance.png" class="gh-component-selected" alt="Water Balance" /></a>
+<a href="/components/Stormwater_Probe/" class="GhComponentItem" above-dataComment="Stormwater Probe"><img src="/images/icons/Stormwater_Probe.png" class="gh-component-selected" alt="Stormwater Probe" /></a>
 </div>
 </div>
 <div class="SubGroup-Title">Stormwater</div>
@@ -340,11 +344,12 @@
 <div class="sub-group">
 <a href="/components/PALM_Domain/" class="GhComponentItem" above-dataComment="PALM Domain"><img src="/images/icons/PALM_Domain.png" class="gh-component-selected" alt="PALM Domain" /></a>
 <a href="/components/PALM_Land_Cover/" class="GhComponentItem" below-dataComment="PALM Land Cover"><img src="/images/icons/PALM_Land_Cover.png" class="gh-component-selected" alt="PALM Land Cover" /></a>
-<a href="/components/PALM_Case/" class="GhComponentItem" above-dataComment="PALM Case"><img src="/images/icons/PALM_Case.png" class="gh-component-selected" alt="PALM Case" /></a>
-<a href="/components/PALM_Settings/" class="GhComponentItem" below-dataComment="PALM Settings"><img src="/images/icons/PALM_Settings.png" class="gh-component-selected" alt="PALM Settings" /></a>
-<a href="/components/PALM_Progress/" class="GhComponentItem" above-dataComment="PALM Progress"><img src="/images/icons/PALM_Progress.png" class="gh-component-selected" alt="PALM Progress" /></a>
-<a href="/components/PALM_Run/" class="GhComponentItem" below-dataComment="PALM Run"><img src="/images/icons/PALM_Run.png" class="gh-component-selected" alt="PALM Run" /></a>
-<a href="/components/PALM_Results/" class="GhComponentItem" above-dataComment="PALM Results"><img src="/images/icons/PALM_Results.png" class="gh-component-selected" alt="PALM Results" /></a>
+<a href="/components/PALM_Surface/" class="GhComponentItem" above-dataComment="PALM Surface"><img src="/images/icons/PALM_Surface.png" class="gh-component-selected" alt="PALM Surface" /></a>
+<a href="/components/PALM_Case/" class="GhComponentItem" below-dataComment="PALM Case"><img src="/images/icons/PALM_Case.png" class="gh-component-selected" alt="PALM Case" /></a>
+<a href="/components/PALM_Settings/" class="GhComponentItem" above-dataComment="PALM Settings"><img src="/images/icons/PALM_Settings.png" class="gh-component-selected" alt="PALM Settings" /></a>
+<a href="/components/PALM_Progress/" class="GhComponentItem" below-dataComment="PALM Progress"><img src="/images/icons/PALM_Progress.png" class="gh-component-selected" alt="PALM Progress" /></a>
+<a href="/components/PALM_Run/" class="GhComponentItem" above-dataComment="PALM Run"><img src="/images/icons/PALM_Run.png" class="gh-component-selected" alt="PALM Run" /></a>
+<a href="/components/PALM_Results/" class="GhComponentItem" below-dataComment="PALM Results"><img src="/images/icons/PALM_Results.png" class="gh-component-selected" alt="PALM Results" /></a>
 </div>
 </div>
 <div class="SubGroup-Title">PALM-4U</div>
@@ -355,11 +360,16 @@
 <a href="/components/Noise_Area_Emitter/" class="GhComponentItem" above-dataComment="Noise Area Emitter"><img src="/images/icons/Noise_Area_Emitter.png" class="gh-component-selected" alt="Noise Area Emitter" /></a>
 <a href="/components/Noise_Emitter/" class="GhComponentItem" below-dataComment="Noise Emitter"><img src="/images/icons/Noise_Emitter.png" class="gh-component-selected" alt="Noise Emitter" /></a>
 <a href="/components/Noise_Line_Emitter/" class="GhComponentItem" above-dataComment="Noise Line Emitter"><img src="/images/icons/Noise_Line_Emitter.png" class="gh-component-selected" alt="Noise Line Emitter" /></a>
+<a href="/components/Rail_Source/" class="GhComponentItem" below-dataComment="Rail Source"><img src="/images/icons/Rail_Source.png" class="gh-component-selected" alt="Rail Source" /></a>
+<a href="/components/Railways_From_OSM/" class="GhComponentItem" above-dataComment="Railways From OSM"><img src="/images/icons/Railways_From_OSM.png" class="gh-component-selected" alt="Railways From OSM" /></a>
+<a href="/components/Road_Source/" class="GhComponentItem" below-dataComment="Road Source"><img src="/images/icons/Road_Source.png" class="gh-component-selected" alt="Road Source" /></a>
+<a href="/components/Roads_From_OSM/" class="GhComponentItem" above-dataComment="Roads From OSM"><img src="/images/icons/Roads_From_OSM.png" class="gh-component-selected" alt="Roads From OSM" /></a>
 <a href="/components/Noise_Receivers/" class="GhComponentItem" below-dataComment="Noise Receivers"><img src="/images/icons/Noise_Receivers.png" class="gh-component-selected" alt="Noise Receivers" /></a>
-<a href="/components/Road_Source/" class="GhComponentItem" above-dataComment="Road Source"><img src="/images/icons/Road_Source.png" class="gh-component-selected" alt="Road Source" /></a>
-<a href="/components/Roads_From_OSM/" class="GhComponentItem" below-dataComment="Roads From OSM"><img src="/images/icons/Roads_From_OSM.png" class="gh-component-selected" alt="Roads From OSM" /></a>
-<a href="/components/Noise_Run/" class="GhComponentItem" above-dataComment="Noise Run"><img src="/images/icons/Noise_Run.png" class="gh-component-selected" alt="Noise Run" /></a>
+<a href="/components/Acoustic_Barrier/" class="GhComponentItem" above-dataComment="Acoustic Barrier"><img src="/images/icons/Acoustic_Barrier.png" class="gh-component-selected" alt="Acoustic Barrier" /></a>
+<a href="/components/Noise_Run/" class="GhComponentItem" below-dataComment="Noise Run"><img src="/images/icons/Noise_Run.png" class="gh-component-selected" alt="Noise Run" /></a>
+<a href="/components/Building_Noise_Exposure/" class="GhComponentItem" above-dataComment="Building Noise Exposure"><img src="/images/icons/Building_Noise_Exposure.png" class="gh-component-selected" alt="Building Noise Exposure" /></a>
 <a href="/components/Noise_Map/" class="GhComponentItem" below-dataComment="Noise Map"><img src="/images/icons/Noise_Map.png" class="gh-component-selected" alt="Noise Map" /></a>
+<a href="/components/Noise_What_If/" class="GhComponentItem" above-dataComment="Noise What If"><img src="/images/icons/Noise_What_If.png" class="gh-component-selected" alt="Noise What If" /></a>
 </div>
 </div>
 <div class="SubGroup-Title">Noise</div>
@@ -390,7 +400,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Select_Template.png" class="nav-gh-icon"> Select Template
             </div>
-            <div class="index-quicklink-text">Load example Grasshopper definitions for common workflows.  Templates include microclimate simulations, outdoor comfort studies, and CFD analysis setups.  Version: 1.27.0.827</div>
+            <div class="index-quicklink-text">Load example Grasshopper definitions for common workflows.  Templates include microclimate simulations, outdoor comfort studies, and CFD analysis setups.  Version: 1.28.0.827</div>
         </div>
     </a>
 </div>
@@ -411,7 +421,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Download_Weather.png" class="nav-gh-icon"> Download Weather
             </div>
-            <div class="index-quicklink-text">Pick an EPW weather file from a bundled catalog of 60,867 climate files — every TMYx station on climate.onebuilding.org plus the EnergyPlus store (IWEC, TMY3, CWEC, SWERA, …) — with your own folders and Morph Weather results listed alongside them; its second list, Built for this site, holds the sources that build a file for your site (Open-Meteo, PVGIS, NASA POWER, Copernicus CDS, NSRDB). Click the Station widget and choose Weather file (catalog)… for a searchable table with a map, or type a name, WMO id, direct URL or a full address. The catalog is searched offline; only the chosen file is downloaded, once, into the weather cache. An address no file is named after is the one text that leaves the machine: it is sent to OpenStreetMap's search (Nominatim, then Photon) to be located, and the nearest file is taken. The catalog browser's unit setting (SI or Imperial) changes only what is displayed — the Message strip, the match list and the Info text; the EPW file and every number this component outputs stay SI, so wire them to other components as before.</div>
+            <div class="index-quicklink-text">Pick an EPW weather file from a bundled catalog of 72,671 climate files — every TMYx station on climate.onebuilding.org plus the EnergyPlus store (IWEC, TMY3, CWEC, SWERA, …) — with your own folders and Morph Weather results listed alongside them; its second list, Built for this site, holds the sources that build a file for your site (Open-Meteo, PVGIS, NASA POWER, Copernicus CDS, NSRDB). Click the Station widget and choose Weather file (catalog)… for a searchable table with a map, or type a name, WMO id, direct URL or a full address. The catalog is searched offline; only the chosen file is downloaded, once, into the weather cache. An address no file is named after is the one text that leaves the machine: it is sent to OpenStreetMap's search (Nominatim, then Photon) to be located, and the nearest file is taken. The catalog browser's unit setting (SI or Imperial) changes only what is displayed — the Message strip, the match list and the Info text; the EPW file and every number this component outputs stay SI, so wire them to other components as before.</div>
         </div>
     </a>
     <a href="/components/Morph_Settings/" style="text-decoration: none;">
@@ -475,7 +485,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Wind_Climate.png" class="nav-gh-icon"> Wind Climate
             </div>
-            <div class="index-quicklink-text">Long-term directional wind statistics for pedestrian comfort: for every direction sector (36 × 10° by default) and season (year + Dec-Feb, Mar-May, Jun-Aug, Sep-Nov, named for the hemisphere), the sector probability, the calm share and a Weibull c, k fitted by maximum likelihood to the non-calm hours of a MULTI-YEAR record — ERA5 via Open-Meteo (any coordinate, no key), the nearest NOAA ISD or GHCNh station, local EPW files or a CSV — or the City of London Annex A table. A typical year cannot carry a safety criterion: Lawson's 15 m/s for 0.022 % of the year is about two hours, and a TMY holds two hours of one composite year. Wire the Wind Climate output into Pedestrian Wind Comfort (with VAF's Speed Ratios) to classify from P(U > u) = Σ p·exp(−(u/(r·c))^k); the report says whether the record is long enough to measure the safety tail. Downloads run off the canvas and are cached per year in WeatherCache/WindRecords inside the Eddy3D folder of your local app data.Sources: ERA5 (Hersbach et al. 2020, Copernicus C3S) via Open-Meteo; NOAA NCEI Integrated Surface Database (ISD-Lite) and its successor GHCNh; City of London Wind Microclimate Guidelines (2019), Annex A.</div>
+            <div class="index-quicklink-text">Long-term directional wind statistics for pedestrian comfort: for every direction sector (36 × 10° by default) and season (year + Dec-Feb, Mar-May, Jun-Aug, Sep-Nov, named for the hemisphere), the sector probability, the calm share and a Weibull c, k fitted by maximum likelihood to the non-calm hours of a MULTI-YEAR record — ERA5 via Open-Meteo (any coordinate, no key), the nearest NOAA ISD or GHCNh station, local EPW files or a CSV — or the City of London Annex A table. A typical year cannot carry a safety criterion: Lawson's 15 m/s for 0.022 % of the year is about two hours, and a TMY holds two hours of one composite year. Wire the Wind Climate output into Pedestrian Wind Comfort (with VAF's Speed Ratios) to classify from P(U > u) = Σ p·exp(−(u/(r·c))^k); the report says whether the record is long enough to measure the safety tail. Downloads run off the canvas and are cached per year in WeatherCache/WindRecords inside the Eddy3D cache folder. Sources: ERA5 (Hersbach et al. 2020, Copernicus C3S) via Open-Meteo; NOAA NCEI Integrated Surface Database (ISD-Lite) and its successor GHCNh; City of London Wind Microclimate Guidelines (2019), Annex A.</div>
         </div>
     </a>
     <a href="/components/Geometry_Repair/" style="text-decoration: none;">
@@ -555,7 +565,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Import_GIS_Layer.png" class="nav-gh-icon"> Import GIS Layer
             </div>
-            <div class="index-quicklink-text">Reads a GeoJSON (.geojson/.json), a Shapefile (.shp with its .dbf and .prj beside it) or a GeoPackage (.gpkg) layer and places its features on the site: metres east/north of the site's latitude/longitude, the frame Site Context and City Surface build in. Shapefiles in WGS 84, a UTM zone, Lambert-93, RD New, LV95, British National Grid, LAEA Europe, Web Mercator and a few other national systems are projected back; any other system is refused by name — re-export it as GeoJSON. Each feature is one branch: its outlines in Curves (polygon rings closed, holes included), its points in Points, its attributes in Values (one per Fields entry, as text). Radius keeps only what reaches the site, and a GeoPackage's spatial index then reads only that part of a national file. File also takes the address of an ArcGIS REST service (…/FeatureServer or …/MapServer, as city open-data portals publish them): Layers lists its layers, Layer picks one, and Radius asks the service only for what meets the site.</div>
+            <div class="index-quicklink-text">Reads a GeoJSON (.geojson/.json), a Shapefile (.shp with its .dbf and .prj beside it) or a GeoPackage (.gpkg) layer and places its features on the site: metres east/north of the site's latitude/longitude, the frame Site Context and City Surface build in. Shapefiles in WGS 84, a UTM zone, Lambert-93, RD New, LV95, British National Grid, LAEA Europe, Web Mercator and a few other national systems are projected back; any other system is refused by name — re-export it as GeoJSON. Each feature is one branch: its outlines in Curves (polygon rings closed, holes included), its points in Points, its attributes in Values (one per Fields entry, as text; zoom in and add both with the +). Radius keeps only what reaches the site, and a GeoPackage's spatial index then reads only that part of a national file. File also takes the address of an ArcGIS REST service (…/FeatureServer or …/MapServer, as city open-data portals publish them): Layers (zoom in and add it with the +) lists its layers, Layer picks one, and Radius asks the service only for what meets the site.</div>
         </div>
     </a>
     <a href="/components/LiDAR_Site/" style="text-decoration: none;">
@@ -563,7 +573,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/LiDAR_Site.png" class="nav-gh-icon"> LiDAR Site
             </div>
-            <div class="index-quicklink-text">Fetch open LiDAR and building footprints for a site from its latitude and longitude, for City Surface: the footprints over a square of the given Size, the point cloud (the terrain) over a larger square, Terrain Size — the ground a CFD domain stands on reaches further than the buildings that matter. The Netherlands: AHN (Het Waterschapshuis, CC-BY 4.0) from its official sheets — a sheet is ~5 GB and is downloaded once into the cache, then every site in it is read from there — with BAG footprints (Kadaster, CC0). The United States: USGS 3DEP (public domain), only the point-cloud nodes over the site, with GlobalBuildingAtlas footprints (TUM, CC BY-NC 4.0; OpenStreetMap if it cannot be read). France (IGN LiDAR HD, Licence Ouverte), Switzerland (swissSURFACE3D, swisstopo), Bavaria (CC BY 4.0), Scotland (National LiDAR Programme, OGL), Estonia (Maa- ja Ruumiamet), Denmark (Danmarks Højdemodel), Spain (PNOA 2022-25: Aragon, Extremadura, the Canaries) and Slovenia (GURS CLSS), the last three from the open-lidar-data mirror: the 1 km tiles over the site, 65-250 MB each (Slovenia's 2024 flight up to 1 GB), cached once, with the same footprints. Everything comes out in metres around the site centre: wire Point Cloud, Footprints and Domain into City Surface. Tree Crowns are read from the cloud's own vegetation returns (one closed mesh per cluster, for the Tree component); Trees, Barriers and Furniture are for looking at and for a render (trees with rhombicuboctahedron crowns; with Roads on, OpenStreetMap fences, walls, hedges and street furniture); Layer Outlines, Layer Names, Layer Roughness and Flatten are OpenStreetMap land cover (ODbL) with its Davenport z0, in the footprints' frame — wire them into the City Surface inputs of the same names. Rivers, streams and canals mapped as lines come with them as water ribbons (the OpenStreetMap width tag, else river 20 m, canal 8 m, stream 3 m).</div>
+            <div class="index-quicklink-text">Fetch open LiDAR and building footprints for a site from its latitude and longitude, for City Surface: the footprints over a square of the given Size, the point cloud (the terrain) over a larger square, Terrain Size — the ground a CFD domain stands on reaches further than the buildings that matter. The Netherlands: AHN (Het Waterschapshuis, CC-BY 4.0) from its official sheets — a sheet is ~5 GB and is downloaded once into the cache, then every site in it is read from there — with BAG footprints (Kadaster, CC0). The United States: USGS 3DEP (public domain), only the point-cloud nodes over the site, or whole tiles from The National Map where that has a newer flight, with GlobalBuildingAtlas footprints (TUM, CC BY-NC 4.0; OpenStreetMap if it cannot be read). France (IGN LiDAR HD, Licence Ouverte), Switzerland (swissSURFACE3D, swisstopo), Bavaria (CC BY 4.0), Scotland (National LiDAR Programme, OGL), Estonia (Maa- ja Ruumiamet), Denmark (Danmarks Højdemodel), Spain (PNOA 2022-25: Aragon, Extremadura, the Canaries) and Slovenia (GURS CLSS), the last three from the open-lidar-data mirror: the 1 km tiles over the site, 65-250 MB each (Slovenia's 2024 flight up to 1 GB), cached once, with the same footprints. Everything comes out in metres around the site centre: wire Point Cloud, Footprints and Domain into City Surface. Tree Crowns are read from the cloud's own vegetation returns (one closed mesh per cluster, for the Tree component); Trees, Barriers and Street Objects are for looking at and for a render (trees with rhombicuboctahedron crowns; with Roads on, OpenStreetMap fences, walls, hedges and street furniture); Layer Outlines, Layer Names, Layer Roughness and Flatten are OpenStreetMap land cover (ODbL) with its Davenport z0, in the footprints' frame — wire them into the City Surface inputs of the same names. Rivers, streams and canals mapped as lines come with them as water ribbons (the OpenStreetMap width tag, else river 20 m, canal 8 m, stream 3 m).</div>
         </div>
     </a>
     <a href="/components/Analysis_Period/" style="text-decoration: none;">
@@ -579,7 +589,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Calendar.png" class="nav-gh-icon"> Calendar
             </div>
-            <div class="index-quicklink-text">Interactively select a month, day, and hour for annual analysis. Click the controls on the component to change the date and time.</div>
+            <div class="index-quicklink-text">Interactively select a month, day, and hour for annual analysis. Click the controls on the component to change the date and time. Right-click to select a key date such as an equinox, a key hour, a season or a whole month.</div>
         </div>
     </a>
     <a href="/components/Hour_of_Year/" style="text-decoration: none;">
@@ -1226,7 +1236,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Ventilation_Effectiveness.png" class="nav-gh-icon"> Ventilation Effectiveness
             </div>
-            <div class="index-quicklink-text">How well the supply reaches the occupants, from a solved Indoor case. Turn on Age of Air on the Indoor Case, probe 'age' (seconds) at the occupied points, give the room volume, and wire what the case wrote under postProcessing/ through Read Results: the flow it carried (Dataset exhaustFlow, m³/s on both the isothermal and the buoyant path), the flux-weighted exhaust age (exhaustAge) and, for a tracer, its flux-weighted exhaust value (exhaustCO2 / exhaustViral). Returns the nominal time constant τn = V/Q, the local air-change index εp = τref/τp per point, the air-change efficiency εa = τref/(2⟨τ⟩) (50 % mixing, 100 % piston; REHVA Guidebook 2, Mundt et al. 2004), ASHRAE 129's air change effectiveness E = τref/⟨τ⟩ over the breathing zone, and — from a probed tracer (CO2, viral) with its exhaust value — the contaminant removal effectiveness εc = (Ce − Cs)/(⟨C⟩ − Cs). τref is the exhaust age τe when it is wired, else τn: the Indoor case keeps the age function object's turbulent diffusion on (without it the ages follow the mesh), and with age fixed at 0 on the supply age can diffuse out through the supply opening. The isothermal case derives its supply turbulence from the opening and balances (τe/τn 0.999); the buoyant path keeps the template's fixed supply turbulence and leaks — every age reads low, τe/τn 0.891 on the 300 W reference room, 0.797 on the isothermal room at 0.15 m/s with that turbulence. τe carries the same leak, so the indices referenced to it land within a few percent of a leak-free supply (measured down to τe/τn 0.745), where V/Q-referenced ones read 27–32 % high at 0.797 (enough to move E across 1). The Exhaust Check output is τe/τn: 1.00 for pure advection, below 1 by the leak; outside the range a converged field with the case's volume and carried flow can give, E, εa and εp are WITHHELD (an Error names why) — referenced to τe they would look plausible whatever state the age field is in. Point means are volume means only on a uniform grid.</div>
+            <div class="index-quicklink-text">How well the supply reaches the occupants, from a solved Indoor case. Turn on Age of Air on the Indoor Case, probe 'age' (seconds) at the occupied points, give the room volume, and wire what the case wrote under postProcessing/ through Read Results: the flow it carried (Dataset exhaustFlow, m³/s on both the isothermal and the buoyant path), the flux-weighted exhaust age (exhaustAge) and, for a tracer, its flux-weighted exhaust value (exhaustCO2 / exhaustViral). Returns the nominal time constant τn = V/Q, the local air-change index εp = τref/τp per point, the air-change efficiency εa = τref/(2⟨τ⟩) (50 % mixing, 100 % piston; REHVA Guidebook 2, Mundt et al. 2004), ASHRAE 129's air change effectiveness E = τref/⟨τ⟩ over the breathing zone, and — from a probed tracer (CO2, viral) with its exhaust value — the contaminant removal effectiveness εc = (Ce − Cs)/(⟨C⟩ − Cs). τref is the exhaust age τe when it is wired, else τn: the Indoor case keeps the age function object's turbulent diffusion on (without it the ages follow the mesh), and with age fixed at 0 on the supply age can diffuse out through the supply opening. The isothermal case derives its supply turbulence from the opening and balances (τe/τn 0.999); the buoyant path keeps the template's fixed supply turbulence and leaks — every age reads low, τe/τn 0.891 on the 300 W reference room, 0.797 on the isothermal room at 0.15 m/s with that turbulence. τe carries the same leak, so the indices referenced to it land within a few percent of a leak-free supply (measured down to τe/τn 0.745), where V/Q-referenced ones read 27–32 % high at 0.797 (enough to move E across 1). The Exhaust Check output (zoom in and add it with the +) is τe/τn: 1.00 for pure advection, below 1 by the leak; outside the range a converged field with the case's volume and carried flow can give, E, εa and εp are WITHHELD (an Error names why) — referenced to τe they would look plausible whatever state the age field is in. Point means are volume means only on a uniform grid.</div>
         </div>
     </a>
 </div>
@@ -1314,12 +1324,20 @@
             <div class="index-quicklink-text">Per-point daily light integral — period mean and worst month — and, for an explicit Month selection, the per-month tree, from a Daily Light Integral Result.</div>
         </div>
     </a>
+    <a href="/components/Illuminance/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Illuminance.png" class="nav-gh-icon"> Illuminance
+            </div>
+            <div class="index-quicklink-text">Point-in-time or annual daylight illuminance (lux) on room and facade grids from opaque surfaces, glazing transmittance (VLT), and EPW hours or CIE Overcast / Clear skies. Outputs illuminance values for Daylight Factor and annual .ill matrices for Annual Daylight (sDA / ASE).</div>
+        </div>
+    </a>
     <a href="/components/Solar_Irradiation/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
                 <img src="/images/icons/Solar_Irradiation.png" class="nav-gh-icon"> Solar Irradiation
             </div>
-            <div class="index-quicklink-text">Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch). An interactive preview, not a Radiance simulation. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.</div>
+            <div class="index-quicklink-text">Cumulative incident solar energy per point in kWh/m² — beam plus sky plus ground reflection, with every sun traced under an isotropic sky, or a cumulative Perez sky (Radiance's gendaymtx dome, one ray per patch), or the same sky path-traced with reflections between surfaces in passes that sharpen the map. An interactive preview, not the MRT path. Method: Perez et al. (1993), Solar Energy 50(3):235-245, https://www.osti.gov/biblio/6594681; Subramaniam (2017), Lawrence Berkeley National Laboratory, tutorial (Nov 2017 revision) Ch. 2, App. B, https://www.radiance-online.org/learning/tutorials/matrix-based-methods.</div>
         </div>
     </a>
     <a href="/components/Annual_Daylight/" style="text-decoration: none;">
@@ -1460,7 +1478,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/MRT_Surface.png" class="nav-gh-icon"> MRT Surface
             </div>
-            <div class="index-quicklink-text">Tags Breps or Meshes as a radiation surface for an MRT analysis. Breps are meshed at Patch Size, and Mesh faces larger than Patch Size are split to it. Tree surfaces are tree CROWNS that transmit part of the radiation (SOLWEIG canopy, Lindberg & Grimmond 2011: 3 % of the beam in leaf, 50 % out of leaf, leaf season from the site latitude, leaves at air temperature for longwave) unless Tree Settings says otherwise; model them as closed crown volumes. Documents saved before canopy transmittance keep their opaque crowns (right-click).</div>
+            <div class="index-quicklink-text">Tags Breps or Meshes as a radiation surface for an MRT analysis. Breps are meshed at Patch Size, and Mesh faces larger than Patch Size are split to it. Tree surfaces are tree CROWNS that transmit part of the radiation (SOLWEIG canopy, Lindberg & Grimmond 2011: 3 % of the beam in leaf, 50 % out of leaf, leaf season from the site latitude, leaves at air temperature for longwave) unless Tree Settings says otherwise; model them as closed crown volumes. Water surfaces default to an eddy-mixed, freely evaporating ocean/deep-lake column (albedo 0.06, emissivity 0.96, Wetness 1.0); wire SurfaceTemp Material for River / Canal or Shallow Pond presets, or Tsrf for measured water temperatures. Documents saved before canopy transmittance keep their opaque crowns (right-click).</div>
         </div>
     </a>
     <a href="/components/Sky_Exposure/" style="text-decoration: none;">
@@ -1620,6 +1638,14 @@
             <div class="index-quicklink-text">Cut building footprints out of a ground mesh to make an analysis ground mesh. The ground is quad-remeshed to Target Face Count (or taken as wired when that is 0), then every vertex under a building is removed together with the faces that use it.</div>
         </div>
     </a>
+    <a href="/components/Field_Contours/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Field_Contours.png" class="nav-gh-icon"> Field Contours
+            </div>
+            <div class="index-quicklink-text">Extracts 3D iso-contour polylines and label anchor points from any scalar result field (wind speed, UTCI, daylight, noise dB(A), stormwater depth or time-to-dry) over Points or a Mesh.</div>
+        </div>
+    </a>
     <a href="/components/Flex_Legend/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
@@ -1713,15 +1739,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Live_Residuals.png" class="nav-gh-icon"> Live Residuals
             </div>
-            <div class="index-quicklink-text">Draws a case's residual convergence directly on the Grasshopper canvas, with lightweight timed updates. Wire the case and toggle 'Live' to monitor a running simulation without an external plotter window. When a warm-up ramp is enabled the solver restarts mid-run and writes a separate residual file per phase; all phases are stitched into one continuous curve so you see the full history (warm-up + main), not just the latest phase. An Outdoor+ (UMF) case solves its air region to convergence inside each time step, so its curve counts fluid iterations and the strip reads 'step 3/24 · iter 51'.</div>
-        </div>
-    </a>
-    <a href="/components/Meshing_Progress/" style="text-decoration: none;">
-        <div class="index-quicklink">
-            <div class="index-quicklink-title">
-                <img src="/images/icons/Meshing_Progress.png" class="nav-gh-icon"> Meshing Progress
-            </div>
-            <div class="index-quicklink-text">Monitor blockMesh, surfaceFeatures, and snappyHexMesh progress from the mesh case logs.</div>
+            <div class="index-quicklink-text">Draws a case's residual convergence directly on the Grasshopper canvas, with lightweight timed updates. Wire the case and toggle 'Live' to monitor a running simulation without an external plotter window. When a warm-up ramp is enabled the solver restarts mid-run and writes a separate residual file per phase; all phases are stitched into one continuous curve so you see the full history (warm-up + main), not just the latest phase. An Outdoor+ (UMF) case solves its air region to convergence inside each time step, so its curve counts fluid iterations and the strip reads 'step 3/24 · iter 51'. 'Web Plot' opens the same history in the web plotter.</div>
         </div>
     </a>
     <a href="/components/Parse_Case_Logs/" style="text-decoration: none;">
@@ -1729,15 +1747,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Parse_Case_Logs.png" class="nav-gh-icon"> Parse Case Logs
             </div>
-            <div class="index-quicklink-text">Parses log files in a case folder and reports any FOAM errors. OutdoorPlus</div>
-        </div>
-    </a>
-    <a href="/components/Plot_Residuals/" style="text-decoration: none;">
-        <div class="index-quicklink">
-            <div class="index-quicklink-title">
-                <img src="/images/icons/Plot_Residuals.png" class="nav-gh-icon"> Plot Residuals
-            </div>
-            <div class="index-quicklink-text">Open the web-based residual plotter for a wind case's convergence history (one trace per direction).</div>
+            <div class="index-quicklink-text">Parses log files in a case folder and reports any FOAM errors. For a wind or indoor case it also reads the meshing progress (blockMesh, surfaceFeatures, snappyHexMesh); toggle 'Live' to follow it. OutdoorPlus</div>
         </div>
     </a>
     <a href="/components/Read_Results/" style="text-decoration: none;">
@@ -1754,6 +1764,14 @@
                 <img src="/images/icons/Read_checkMesh.png" class="nav-gh-icon"> Read checkMesh
             </div>
             <div class="index-quicklink-text">Read and visualize sets produced by checkMesh. OutdoorPlus</div>
+        </div>
+    </a>
+    <a href="/components/Noise_Report/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Noise_Report.png" class="nav-gh-icon"> Noise Report
+            </div>
+            <div class="index-quicklink-text">Assembles a CNOSSOS-EU environmental noise study into a Markdown/CSV summary and a Site Report chapter (IReportContributor) covering period statistics, END 5 dB band shares and optional building exposure compliance. Wire Report to Site Report's Results.</div>
         </div>
     </a>
     <a href="/components/Ponding_Report/" style="text-decoration: none;">
@@ -1777,7 +1795,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Screenshot.png" class="nav-gh-icon"> Screenshot
             </div>
-            <div class="index-quicklink-text">Save the active Rhino viewport as high-resolution PNGs from standard views: top, four isometrics and eight perspectives, ticked on in Views. Every view is framed on the bounding box of the wired Geometry with the same Margin, so the pictures of two design variants line up when the same geometry frames both. Uses the viewport's current display mode on a white background, without grid or axes; right-click for a transparent background, the clay look or outlines on the wired Geometry, and a north arrow. A legend on the canvas is also saved on its own, as <Name>_Legend_<Size>.png. Your own view is restored afterwards.</div>
+            <div class="index-quicklink-text">Save the active Rhino viewport as high-resolution PNGs from standard views or Rhino Named Views: top, four isometrics, eight perspectives, or any saved Named Views ticked or wired on Views. Wire Timestamps to batch-capture multiple instants with a corner badge. Every view is framed on the bounding box of the wired Geometry with the same Margin, so the pictures of two design variants line up when the same geometry frames both. Uses the viewport's current display mode on a white background, without grid or axes; right-click for a transparent background, the clay look or outlines on the wired Geometry, and a north arrow. A legend on the canvas is also saved on its own, as <Name>_Legend_<Size>.png. Your own view is restored afterwards.</div>
         </div>
     </a>
     <a href="/components/Study_Report/" style="text-decoration: none;">
@@ -1831,6 +1849,14 @@
                 <img src="/images/icons/UTCI_Simulation.png" class="nav-gh-icon"> UTCI Simulation
             </div>
             <div class="index-quicklink-text">Compute annual probe-specific UTCI from simulation outputs: MRT and wind-speed data trees, plus air temperature and relative humidity. For a weather-only calculator, use "UTCI (Weather)". Method: Kastner & Dogan (2022), Building and Environment 212:108639, doi:10.1016/j.buildenv.2021.108639; Kastner & Dogan (2019), Building Simulation 2019, Rome 621-628, doi:10.26868/25222708.2019.210458.</div>
+        </div>
+    </a>
+    <a href="/components/Comfort_Autonomy/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Comfort_Autonomy.png" class="nav-gh-icon"> Comfort Autonomy
+            </div>
+            <div class="index-quicklink-text">Compute Outdoor Thermal Comfort Autonomy (OTCA) metrics from either a UTCI/PET (Simulation) Result or any hourly comfort-index tree {point}(hours) (e.g. Thermal Comfort SET*, UTCI, PET, WBGT, SPMV). Returns per-probe OTCA (%), Weighted Autonomy OTCA_w (%), Thermal Stress ΔT_ave (°C), Cold % and Hot % discomfort frequencies, Comfort Hours, and whole-space Spatial and Continuous Autonomy (%). Method: Nazarian, Acero & Norford (2019), Building and Environment 155:145-160, doi:10.1016/j.buildenv.2019.03.028.</div>
         </div>
     </a>
     <a href="/components/Deconstruct_UTCI/" style="text-decoration: none;">
@@ -1907,7 +1933,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Design_Storm.png" class="nav-gh-icon"> Design Storm
             </div>
-            <div class="index-quicklink-text">Builds a design-storm hyetograph from an IDF (Intensity-Duration-Frequency) curve, with an optional climate allowance. Feed it to Stormwater Run.  Give it EITHER the three coefficients of an i = a/(t+b)^c fit, OR a published depth-duration table (the form NOAA Atlas 14, KOSTRA and FEH actually distribute). The alternating-block and Chicago patterns reproduce the IDF depth at every sub-duration, which is what makes the result a design event rather than a shape.  Drainage Depth takes the share the piped drainage carries off the storm before it reaches the surface model: the total depth of the storm the sewers were designed for (2-year, 24-hour in the source study), removed in proportion from every block, after the climate allowance. It is a volume allowance, not a pipe network.  Method: Shrestha et al. (2026), Urban Systems Lab, urban-flood-modeling-workflows, https://github.com/UrbanSystemsLab/urban-flood-modeling-workflows.</div>
+            <div class="index-quicklink-text">Builds a design-storm hyetograph from an IDF (Intensity-Duration-Frequency) curve, with a built-in library of regional stations (NOAA Atlas 14, KOSTRA-DWD, UK FEH, Meteo-France, JMA, PUB) and an optional climate allowance. Feed it to Stormwater Run.  Pick a built-in Rainfall station from the dropdown/library (scaled automatically by Return Period), OR override it with EITHER three IDF coefficients of an i = a/(t+b)^c fit, OR a published depth-duration table (Durations + Depths). The alternating-block and Chicago patterns reproduce the IDF depth at every sub-duration, which is what makes the result a design event rather than a shape.  Drainage Depth takes the share the piped drainage carries off the storm before it reaches the surface model: the total depth of the storm the sewers were designed for (2-year, 24-hour in the source study), removed in proportion from every block, after the climate allowance. It is a volume allowance, not a pipe network.  Method: Shrestha et al. (2026), Urban Systems Lab, urban-flood-modeling-workflows, https://github.com/UrbanSystemsLab/urban-flood-modeling-workflows.</div>
         </div>
     </a>
     <a href="/components/Land_Cover_Runoff/" style="text-decoration: none;">
@@ -1932,6 +1958,14 @@
                 <img src="/images/icons/Runoff_Zones.png" class="nav-gh-icon"> Runoff Zones
             </div>
             <div class="index-quicklink-text">Assigns a surface MATERIAL to an area of the site. The material's runoff coefficient is the share of the rain landing there that enters the surface flow, and it brings an overland Manning's n — change the material and both swap. Wire the zones into Stormwater Grid's Zones for the ground, or its Roof Zones for roofs; a zone with no Areas is the Default for every cell no other zone covers (or, as a roof zone, every roof).  Manning's n here is the OVERLAND FLOW value, several times the channel value for the same material — at the millimetre depths of sheet flow the surface texture is the whole channel, and using a channel roughness makes runoff arrive far too fast.  A Curve Number (1–100) replaces the coefficient with losses that grow through a storm as the ground wets up.  A Soil replaces both with Green-Ampt infiltration: all the rain reaches the ground and the soil takes water from whatever stands on it — run-on from upslope included, and ponds after the rain has stopped — at a rate that falls from unlimited toward the soil's saturated conductivity as it wets. Solved on the CPU.  Overland Manning's n after Engman (1986), J. Irrig. Drain. Eng. 112(1):39-53. Green-Ampt soil parameters as tabulated in the HEC-RAS 2D User's Manual, ported with the source study's workflow.  Method: DIN 1986-100:2016-12 (2016), DIN Media, Berlin Table 9, doi:10.31030/2586228; Green & Ampt (1911), Journal of Agricultural Science 4(1):1-24, doi:10.1017/S0021859600001441; Shrestha et al. (2026), Urban Systems Lab, urban-flood-modeling-workflows, https://github.com/UrbanSystemsLab/urban-flood-modeling-workflows.</div>
+        </div>
+    </a>
+    <a href="/components/Soil_From_Database/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Soil_From_Database.png" class="nav-gh-icon"> Soil From Database
+            </div>
+            <div class="index-quicklink-text">Looks up surface soil texture, NRCS Hydrologic Soil Group (A–D) and Green-Ampt hydraulic properties from open surveys without an API key: USDA-NRCS SSURGO inside the US (expanding outside mapped 'Urban land' footprints automatically) and ISRIC SoilGrids v2.0 globally.</div>
         </div>
     </a>
     <a href="/components/Deconstruct_Stormwater/" style="text-decoration: none;">
@@ -1988,6 +2022,14 @@
                 <img src="/images/icons/Water_Balance.png" class="nav-gh-icon"> Water Balance
             </div>
             <div class="index-quicklink-text">Where the water was at every stored time: rain delivered, run off the site, standing on it and lost to the ground, with the storm's intensity alongside. The numbers behind a water-balance chart.</div>
+        </div>
+    </a>
+    <a href="/components/Stormwater_Probe/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Stormwater_Probe.png" class="nav-gh-icon"> Stormwater Probe
+            </div>
+            <div class="index-quicklink-text">Samples a solved stormwater run at specific XY locations: time-series depth (mm) and speed (m/s) hydrographs across every saved frame, peak depth, estimated time to dry (hours), and whether standing water clears by soil infiltration, open-water evaporation or surface runoff.</div>
         </div>
     </a>
 </div>
@@ -2303,7 +2345,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/WRF_Map.png" class="nav-gh-icon"> WRF Map
             </div>
-            <div class="index-quicklink-text">Lat/lon graticule with labels, the run's own coastline from LANDMASK, and a site marker — in the same plane as the WRF Probe points and WRF Domain rectangles. Wire Labels + Label Points (and Site Label + Site Point) to a Text Tag to draw the annotations.</div>
+            <div class="index-quicklink-text">Lat/lon graticule with labels, the run's own coastline from LANDMASK, and a site marker — in the same plane as the WRF Probe points and WRF Domain rectangles. The component draws the annotations itself; for a Text Tag of your own, zoom in and add Labels + Label Points (and Site Label + Site Point) with the +.</div>
         </div>
     </a>
     <a href="/components/WRF_Probe/" style="text-decoration: none;">
@@ -2351,6 +2393,14 @@
             <div class="index-quicklink-text">Fetch OpenStreetMap land cover over the PALM domain and classify it into PALM surface types. Feed the output into PALM Case's Land Cover input. Urban block polygons are skipped and reported — paint those by hand.</div>
         </div>
     </a>
+    <a href="/components/PALM_Surface/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/PALM_Surface.png" class="nav-gh-icon"> PALM Surface
+            </div>
+            <div class="index-quicklink-text">Tag buildings, vegetation patches, pavements, water bodies, tree crowns, or soil zones with their own PALM-4U PIDS class (and optional Soil Type or Leaf Area Density). Wire any number of PALM Surface components into PALM Case's Surfaces input to assign different types per object while keeping PALM Case's dropdowns as scene-wide fallbacks.</div>
+        </div>
+    </a>
     <a href="/components/PALM_Case/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
@@ -2364,7 +2414,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/PALM_Settings.png" class="nav-gh-icon"> PALM Settings
             </div>
-            <div class="index-quicklink-text">Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is idealized (constant wind, cyclic boundaries). Comfort switches on radiation and the biometeorology module, whose PET/UTCI/MRT maps are PALM-4U's point.</div>
+            <div class="index-quicklink-text">Steer the PALM-4U run: duration, wind, temperature and outputs. Forcing is idealized: a constant wind, going round through cyclic sides or, with Fresh Air, entering at the upwind side. Comfort switches on radiation and the biometeorology module, whose PET/UTCI/MRT maps are PALM-4U's point.</div>
         </div>
     </a>
     <a href="/components/PALM_Progress/" style="text-decoration: none;">
@@ -2420,12 +2470,20 @@
             <div class="index-quicklink-text">A fixed LINE source of sound for Noise Run, to ask "what if": a conveyor, a rail spur, a row of loading bays, a queue. Give it a curve (its z is the source height, m) and a sound power level dB(A) PER METRE — or a data sheet's eight octave levels per metre — and the hours it runs in the day (12 h), evening (4 h) and night (8 h). It is cut into point sources like a road, with no directivity and no reflection off the wall beside it. For one unit at one place use Noise Emitter.</div>
         </div>
     </a>
-    <a href="/components/Noise_Receivers/" style="text-decoration: none;">
+    <a href="/components/Rail_Source/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
-                <img src="/images/icons/Noise_Receivers.png" class="nav-gh-icon"> Noise Receivers
+                <img src="/images/icons/Rail_Source.png" class="nav-gh-icon"> Rail Source
             </div>
-            <div class="index-quicklink-text">Where the levels are asked for: a ground grid inside a disc at pedestrian height (1.5 m; set 4 m to match an END strategic map), and a point in front of every facade at every storey of the buildings wired in. Facade levels are free-field, without the reflection off the facade they stand before, as CNOSSOS and the END define them.</div>
+            <div class="index-quicklink-text">A railway track as a CNOSSOS-EU dual-height line source (0.5 m rolling/track and 4.0 m traction/aerodynamic): its centreline, service type, daily train count, night share, speed and bridge flag. Curve squeal is added automatically from track curvature.  Method: Commission Directive (EU) 2015/996 (2015), Official Journal of the European Union L 168/1, Annex II, https://eur-lex.europa.eu/eli/dir/2015/996/oj; Bocher et al. (2019), ISPRS International Journal of Geo-Information 8(3):130, doi:10.3390/ijgi8030130.</div>
+        </div>
+    </a>
+    <a href="/components/Railways_From_OSM/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Railways_From_OSM.png" class="nav-gh-icon"> Railways From OSM
+            </div>
+            <div class="index-quicklink-text">Railway, light-rail, tram and metro tracks around a site from OpenStreetMap, as Rail Sources with service-type traffic defaults, posted maxspeed, bridge/viaduct flags and curve-radius squeal estimates. Override tracks that matter with Rail Source.</div>
         </div>
     </a>
     <a href="/components/Road_Source/" style="text-decoration: none;">
@@ -2433,7 +2491,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Road_Source.png" class="nav-gh-icon"> Road Source
             </div>
-            <div class="index-quicklink-text">A road as a CNOSSOS-EU line source: its centreline, a daily traffic total, the heavy-vehicle share and a speed. One item per curve, or one value for all of them. Feed the sources to Noise Run.  The daily total is split 70/20/10 % over day (07-19), evening (19-23) and night (23-07), and heavies half-and-half between two-axle and multi-axle trucks — the neutral defaults when a count says no more.</div>
+            <div class="index-quicklink-text">A road as a CNOSSOS-EU line source: its centreline, a daily traffic total, the heavy-vehicle share and a speed. One item per curve, or one value for all of them. Feed the sources to Noise Run.  The daily total is split 70/20/10 % over day (07-19), evening (19-23) and night (23-07), and heavies half-and-half between two-axle and multi-axle trucks — the neutral defaults when a count says no more.  Method: Commission Directive (EU) 2015/996 (2015), Official Journal of the European Union L 168/1, Annex II, https://eur-lex.europa.eu/eli/dir/2015/996/oj; Bocher et al. (2019), ISPRS International Journal of Geo-Information 8(3):130, doi:10.3390/ijgi8030130.</div>
         </div>
     </a>
     <a href="/components/Roads_From_OSM/" style="text-decoration: none;">
@@ -2444,12 +2502,36 @@
             <div class="index-quicklink-text">Every driveable road around a site from OpenStreetMap, as Road Sources with STREET-TYPE DEFAULTS for traffic: a residential street a few hundred vehicles a day, a primary road fifteen thousand, a motorway sixty thousand. A posted maxspeed wins over the class speed; four lanes carry twice the two-lane default. These are placeholders for a count — override the roads that matter with Road Source. Roads are placed in metres east/north of the site, at z = 0.</div>
         </div>
     </a>
+    <a href="/components/Noise_Receivers/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Noise_Receivers.png" class="nav-gh-icon"> Noise Receivers
+            </div>
+            <div class="index-quicklink-text">Where the levels are asked for: a ground grid inside a disc at pedestrian height (1.5 m; set 4 m to match an END strategic map), and a point in front of every facade at every storey of the buildings wired in. Facade levels are free-field, without the reflection off the facade they stand before, as CNOSSOS and the END define them.</div>
+        </div>
+    </a>
+    <a href="/components/Acoustic_Barrier/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Acoustic_Barrier.png" class="nav-gh-icon"> Acoustic Barrier
+            </div>
+            <div class="index-quicklink-text">A thin acoustic screen or noise wall along a polyline for Noise Run: its height above the draped ground (or a fixed top elevation) and face absorption coefficient (0 = reflective, 1 = fully absorptive). Wire Barriers into Noise Run.</div>
+        </div>
+    </a>
     <a href="/components/Noise_Run/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
                 <img src="/images/icons/Noise_Run.png" class="nav-gh-icon"> Noise Run
             </div>
-            <div class="index-quicklink-text">Road-traffic noise after CNOSSOS-EU (Directive 2015/996, 2021/1226 coefficients): the emission of every road and the propagation to every receiver — divergence, air absorption, the ground effect on the mean plane, diffraction over roofs and crests — summed per octave band and period into Lday, Levening, Lnight and Lden. Lden (L_den) is the day-evening-night level of the EU Environmental Noise Directive 2002/49/EC: the long-term A-weighted level in dB(A) over a whole day, with the 4 h evening counted +5 dB and the 8 h night +10 dB (the day is 12 h), so night and evening noise weigh more than their hours.  PROTOTYPE LIMITS: homogeneous atmospheric conditions only (no favourable-propagation share, so distant levels run a little low); no facade reflections; no path around a corner (a receiver behind a block gets the over-the-roof path only, which reads low); one ground factor for the whole site; no rail, aircraft or industry. Not a compliance calculation.  Method: CNOSSOS-EU, Commission Directive (EU) 2015/996 Annex II (road emission §2.2, propagation §2.5), coefficients per Delegated Directive (EU) 2021/1226, https://eur-lex.europa.eu/eli/dir/2015/996/oj — pinned against NoiseModelling (Université Gustave Eiffel) on the ISO/TR 17534-4 cases.</div>
+            <div class="index-quicklink-text">Road and railway traffic noise after CNOSSOS-EU (Directive 2015/996, 2021/1226 coefficients): direct emission and propagation (divergence, air absorption, ground effect, roof/crest diffraction), 1st-order specular facade reflections, and optional weather-weighted favourable propagation summed per octave band and period into Lday, Levening, Lnight and Lden. Lden (L_den) is the day-evening-night level of the EU Environmental Noise Directive 2002/49/EC: the long-term A-weighted level in dB(A) over a whole day, with the 4 h evening counted +5 dB and the 8 h night +10 dB (the day is 12 h), so night and evening noise weigh more than their hours.  Wire Ground from Site Context's Ground Zones (or Land Cover Roughness) for spatially varying land-cover attenuation; leave unwired for hard/paved urban ground (G = 0). Wire Weather (EPW path, Weather record, or wind-from bearing) for directional downward-refraction weighting. Reflections and lateral corner diffraction are toggled on the component's right-click menu.  Method: Commission Directive (EU) 2015/996 (2015), Official Journal of the European Union L 168/1, Annex II, https://eur-lex.europa.eu/eli/dir/2015/996/oj; Bocher et al. (2019), ISPRS International Journal of Geo-Information 8(3):130, doi:10.3390/ijgi8030130.</div>
+        </div>
+    </a>
+    <a href="/components/Building_Noise_Exposure/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Building_Noise_Exposure.png" class="nav-gh-icon"> Building Noise Exposure
+            </div>
+            <div class="index-quicklink-text">Evaluates building-level WHO Environmental Noise Guidelines (2018) compliance, EU END quiet-facade availability, exposed buildings and estimated exposed residents from facade receiver levels on a Noise Run or Noise What If result.</div>
         </div>
     </a>
     <a href="/components/Noise_Map/" style="text-decoration: none;">
@@ -2457,7 +2539,15 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Noise_Map.png" class="nav-gh-icon"> Noise Map
             </div>
-            <div class="index-quicklink-text">Colours a run's receivers in the END 5 dB bands (yellow from 50-55, orange at 60, red at 65, blue above 80): a ground mesh of the grid, a vertical quad per facade receiver, and the points, values and colours behind them for custom tagging. Pick Lden or a single period. Lden (L_den) is the day-evening-night level of the EU Environmental Noise Directive 2002/49/EC: the long-term A-weighted level in dB(A) over a whole day, with the 4 h evening counted +5 dB and the 8 h night +10 dB (the day is 12 h), so night and evening noise weigh more than their hours.</div>
+            <div class="index-quicklink-text">Unpacks a solved Noise Run or Noise What If result into Values, Points, an Analysis Mesh, the 35-85 dB(A) EU END Range and Metric name for Flex Legend (or Scalar Field Viewer). Pick Lden or a single period and filter to All, Ground, Facades or Roofs. Lden (L_den) is the day-evening-night level of the EU Environmental Noise Directive 2002/49/EC: the long-term A-weighted level in dB(A) over a whole day, with the 4 h evening counted +5 dB and the 8 h night +10 dB (the day is 12 h), so night and evening noise weigh more than their hours.</div>
+        </div>
+    </a>
+    <a href="/components/Noise_What_If/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Noise_What_If.png" class="nav-gh-icon"> Noise What If
+            </div>
+            <div class="index-quicklink-text">Instant traffic what-if re-evaluation on a Noise Run result that carries a precomputed Acoustic Transfer Matrix: scale traffic flow, override heavy-vehicle percentage or speed, shift fleet EV share or apply a 24-hour diurnal profile without re-cutting terrain sections.</div>
         </div>
     </a>
 </div>

@@ -14,6 +14,8 @@ Solver controls for Stormwater Run. The defaults suit a 1–5 m urban raster; le
 | CFL |  | Courant number for the adaptive timestep: the fraction of the largest stable step for the fastest signal on the grid (a gravity wave plus the flow riding on it), so any value up to 1 is stable. 0.7 is the working value. It sets how finely time is cut, not the answer: flumes with a closed-form answer settle to Manning's normal depth at 0.7 and move less than 2 % between 0.3 and 0.9, so lowering it only costs run time. | `Number` |
 | Minimum Depth | MinD | Depth in MILLIMETRES below which a cell carries no flow. Not a fudge: the friction term divides by depth^(7/3), so without a floor the timestep collapses at the wetting front. 1 mm is negligible against any depth worth reporting. | `Number` |
 | Debris Factor | DF | Added to the flood hazard rating HR = d·(v + 0.5) + DF. 0 is open ground with no debris source; UK guidance uses 0.5 to 1.0 where debris is expected. | `Number` |
+| Evaporation | Evap | Open-water evaporation rate in mm/day (typically 1–8 mm/day in warm months). Leave 0 or wire Weather to compute mean Penman open-water evaporation automatically. | `Number` |
+| Weather | W | Optional EPW file path or Weather object. Used to derive Penman open-water evaporation when Evaporation is left at 0. | `Generic Data` |
 
 #### Output
 

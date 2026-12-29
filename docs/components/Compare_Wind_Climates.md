@@ -16,8 +16,5 @@ Puts two wind climates of one site side by side — a station record (ISD, EPW) 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
 | Rose Overlap | Overlap | Shared share of the two direction distributions, 0-1. | `Number` |
-| Speed Ratio | Ratio | Mean speed of B over A, non-calm hours. | `Number` |
 | Agree |  | True when the overlap is at least 0.85 and the mean speeds are within 15 % (round thresholds, not a standard). | `Boolean` |
-| Directions | Dir | Sector centres (degrees from north). | `Number` |
-| Difference | Diff | Probability of B minus A in each sector (percentage points). | `Number` |
 | Report |  | The verdict and the sector table (Markdown). | `Text` |

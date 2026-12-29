@@ -25,3 +25,4 @@ Export the solved MRT field as a machine-learning dataset: one row per sensor pe
 | Files | F | The written CSV parts, in order. | `Text` |
 | Rows | R | Total data rows written, excluding headers. | `Integer` |
 | Columns | C | The dataset's column names, in write order. | `Text` |
+| Log |  | Export log — sensor/hour counts, CSV parts written and elapsed time. | `Text` |

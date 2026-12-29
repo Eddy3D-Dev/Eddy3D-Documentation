@@ -98,6 +98,14 @@
             <div class="index-quicklink-text">Cut building footprints out of a ground mesh to make an analysis ground mesh. The ground is quad-remeshed to Target Face Count (or taken as wired when that is 0), then every vertex under a building is removed together with the faces that use it.</div>
         </div>
     </a>
+    <a href="/components/Field_Contours/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Field_Contours.png" class="nav-gh-icon"> Field Contours
+            </div>
+            <div class="index-quicklink-text">Extracts 3D iso-contour polylines and label anchor points from any scalar result field (wind speed, UTCI, daylight, noise dB(A), stormwater depth or time-to-dry) over Points or a Mesh.</div>
+        </div>
+    </a>
     <a href="/components/Flex_Legend/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">
@@ -191,15 +199,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Live_Residuals.png" class="nav-gh-icon"> Live Residuals
             </div>
-            <div class="index-quicklink-text">Draws a case's residual convergence directly on the Grasshopper canvas, with lightweight timed updates. Wire the case and toggle 'Live' to monitor a running simulation without an external plotter window. When a warm-up ramp is enabled the solver restarts mid-run and writes a separate residual file per phase; all phases are stitched into one continuous curve so you see the full history (warm-up + main), not just the latest phase. An Outdoor+ (UMF) case solves its air region to convergence inside each time step, so its curve counts fluid iterations and the strip reads 'step 3/24 · iter 51'.</div>
-        </div>
-    </a>
-    <a href="/components/Meshing_Progress/" style="text-decoration: none;">
-        <div class="index-quicklink">
-            <div class="index-quicklink-title">
-                <img src="/images/icons/Meshing_Progress.png" class="nav-gh-icon"> Meshing Progress
-            </div>
-            <div class="index-quicklink-text">Monitor blockMesh, surfaceFeatures, and snappyHexMesh progress from the mesh case logs.</div>
+            <div class="index-quicklink-text">Draws a case's residual convergence directly on the Grasshopper canvas, with lightweight timed updates. Wire the case and toggle 'Live' to monitor a running simulation without an external plotter window. When a warm-up ramp is enabled the solver restarts mid-run and writes a separate residual file per phase; all phases are stitched into one continuous curve so you see the full history (warm-up + main), not just the latest phase. An Outdoor+ (UMF) case solves its air region to convergence inside each time step, so its curve counts fluid iterations and the strip reads 'step 3/24 · iter 51'. 'Web Plot' opens the same history in the web plotter.</div>
         </div>
     </a>
     <a href="/components/Parse_Case_Logs/" style="text-decoration: none;">
@@ -207,15 +207,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Parse_Case_Logs.png" class="nav-gh-icon"> Parse Case Logs
             </div>
-            <div class="index-quicklink-text">Parses log files in a case folder and reports any FOAM errors. OutdoorPlus</div>
-        </div>
-    </a>
-    <a href="/components/Plot_Residuals/" style="text-decoration: none;">
-        <div class="index-quicklink">
-            <div class="index-quicklink-title">
-                <img src="/images/icons/Plot_Residuals.png" class="nav-gh-icon"> Plot Residuals
-            </div>
-            <div class="index-quicklink-text">Open the web-based residual plotter for a wind case's convergence history (one trace per direction).</div>
+            <div class="index-quicklink-text">Parses log files in a case folder and reports any FOAM errors. For a wind or indoor case it also reads the meshing progress (blockMesh, surfaceFeatures, snappyHexMesh); toggle 'Live' to follow it. OutdoorPlus</div>
         </div>
     </a>
     <a href="/components/Read_Results/" style="text-decoration: none;">
@@ -232,6 +224,14 @@
                 <img src="/images/icons/Read_checkMesh.png" class="nav-gh-icon"> Read checkMesh
             </div>
             <div class="index-quicklink-text">Read and visualize sets produced by checkMesh. OutdoorPlus</div>
+        </div>
+    </a>
+    <a href="/components/Noise_Report/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Noise_Report.png" class="nav-gh-icon"> Noise Report
+            </div>
+            <div class="index-quicklink-text">Assembles a CNOSSOS-EU environmental noise study into a Markdown/CSV summary and a Site Report chapter (IReportContributor) covering period statistics, END 5 dB band shares and optional building exposure compliance. Wire Report to Site Report's Results.</div>
         </div>
     </a>
     <a href="/components/Ponding_Report/" style="text-decoration: none;">
@@ -255,7 +255,7 @@
             <div class="index-quicklink-title">
                 <img src="/images/icons/Screenshot.png" class="nav-gh-icon"> Screenshot
             </div>
-            <div class="index-quicklink-text">Save the active Rhino viewport as high-resolution PNGs from standard views: top, four isometrics and eight perspectives, ticked on in Views. Every view is framed on the bounding box of the wired Geometry with the same Margin, so the pictures of two design variants line up when the same geometry frames both. Uses the viewport's current display mode on a white background, without grid or axes; right-click for a transparent background, the clay look or outlines on the wired Geometry, and a north arrow. A legend on the canvas is also saved on its own, as <Name>_Legend_<Size>.png. Your own view is restored afterwards.</div>
+            <div class="index-quicklink-text">Save the active Rhino viewport as high-resolution PNGs from standard views or Rhino Named Views: top, four isometrics, eight perspectives, or any saved Named Views ticked or wired on Views. Wire Timestamps to batch-capture multiple instants with a corner badge. Every view is framed on the bounding box of the wired Geometry with the same Margin, so the pictures of two design variants line up when the same geometry frames both. Uses the viewport's current display mode on a white background, without grid or axes; right-click for a transparent background, the clay look or outlines on the wired Geometry, and a north arrow. A legend on the canvas is also saved on its own, as <Name>_Legend_<Size>.png. Your own view is restored afterwards.</div>
         </div>
     </a>
     <a href="/components/Study_Report/" style="text-decoration: none;">

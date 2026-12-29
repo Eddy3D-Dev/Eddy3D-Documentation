@@ -34,6 +34,14 @@
             <div class="index-quicklink-text">Compute annual probe-specific UTCI from simulation outputs: MRT and wind-speed data trees, plus air temperature and relative humidity. For a weather-only calculator, use "UTCI (Weather)". Method: Kastner & Dogan (2022), Building and Environment 212:108639, doi:10.1016/j.buildenv.2021.108639; Kastner & Dogan (2019), Building Simulation 2019, Rome 621-628, doi:10.26868/25222708.2019.210458.</div>
         </div>
     </a>
+    <a href="/components/Comfort_Autonomy/" style="text-decoration: none;">
+        <div class="index-quicklink">
+            <div class="index-quicklink-title">
+                <img src="/images/icons/Comfort_Autonomy.png" class="nav-gh-icon"> Comfort Autonomy
+            </div>
+            <div class="index-quicklink-text">Compute Outdoor Thermal Comfort Autonomy (OTCA) metrics from either a UTCI/PET (Simulation) Result or any hourly comfort-index tree {point}(hours) (e.g. Thermal Comfort SET*, UTCI, PET, WBGT, SPMV). Returns per-probe OTCA (%), Weighted Autonomy OTCA_w (%), Thermal Stress ΔT_ave (°C), Cold % and Hot % discomfort frequencies, Comfort Hours, and whole-space Spatial and Continuous Autonomy (%). Method: Nazarian, Acero & Norford (2019), Building and Environment 155:145-160, doi:10.1016/j.buildenv.2019.03.028.</div>
+        </div>
+    </a>
     <a href="/components/Deconstruct_UTCI/" style="text-decoration: none;">
         <div class="index-quicklink">
             <div class="index-quicklink-title">

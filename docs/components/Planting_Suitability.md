@@ -8,8 +8,8 @@ Nursery-label planting suitability from a Sun Hours study: Sunny (6 h or more of
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Morning Hours | AM | Direct-sun hours before solar noon at each point — Sun Hours' Morning Hours output. | `Number` |
-| Afternoon Hours | PM | Direct-sun hours after solar noon at each point — Sun Hours' Afternoon Hours output. | `Number` |
+| Morning Hours | AM | Direct-sun hours before solar noon at each point — Sun Hours' Morning Hours output (zoom in and add it with the +). | `Number` |
+| Afternoon Hours | PM | Direct-sun hours after solar noon at each point — Sun Hours' Afternoon Hours output (zoom in and add it with the +). | `Number` |
 | Sunny Hours | Sun | Direct sun at or above this is Sunny (full sun). | `Number` |
 | Part Sun Hours | Part | At or above this, below Sunny Hours: Part sun. | `Number` |
 | Partial Shade Hours | PShade | At or above this, below Part Sun Hours: Partial shade. Below it: Shade. | `Number` |

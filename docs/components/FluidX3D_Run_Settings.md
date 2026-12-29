@@ -8,7 +8,7 @@ Solver controls for the FluidX3D GPU engine (memory, simulated time, export inte
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Memory | M | GPU memory budget (MB), or 0 for auto. Auto detects this machine's GPU memory and takes 75% of a discrete card's VRAM / 30% of unified memory (Apple Silicon, integrated), and says so in a Remark. With Grid Spacing set this is only a cap; with Grid Spacing 0 it SIZES the lattice, so a big auto budget means a big, slow run. | `Integer` |
+| Memory | M | GPU memory budget (MB), or 0 for auto. Auto detects this machine's GPU memory and takes 75% of a discrete card's VRAM (36% on NVIDIA) / 30% of unified memory (Apple Silicon, integrated), and says so in a Remark. With Grid Spacing set this is only a cap; with Grid Spacing 0 it SIZES the lattice, so a big auto budget means a big, slow run. | `Integer` |
 | Sim Time | T | Physical simulated time (s) of an Interactive run, or of a plain solve with per-interval frames; a plain solve with Warmup, Averaging or Settle set runs warm-up + averaging instead (below). | `Number` |
 | Export Interval | E | VTK export interval (s, simulated time). | `Number` |
 | Ground Z | Z | Ground plane Z (model units). | `Number` |

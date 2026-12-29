@@ -14,7 +14,7 @@ Run a written wind study on another machine over SSH (a workstation, server or c
 | Remote CLI | CLI | Eddy3D's CLI on the remote; an absolute path when a non-interactive ssh shell does not have E3D on PATH. | `Text` |
 | Parallel |  | MPI ranks for the remote run; 0 = what the study is decomposed for. | `Integer` |
 | Attempts |  | Numerics ladder attempts per direction (1-5), as `E3D run --attempts`. | `Integer` |
-| Watch Port | Port | 0 = none. Otherwise also serve a read-only progress page on the remote's loopback port; the Tunnel output is the ssh command that opens it here at http://localhost:<port>. | `Integer` |
+| Watch Port | Port | 0 = none. Otherwise also serve a read-only progress page on the remote's loopback port; the Tunnel output is the ssh command that opens it here at http://127.0.0.1:<port>/. | `Integer` |
 | Submit |  | Package, upload and start the remote run. | `Boolean` |
 | Fetch |  | Copy the solved study back over the local one. | `Boolean` |
 
@@ -25,5 +25,5 @@ Run a written wind study on another machine over SSH (a workstation, server or c
 | Status |  | Running, Finished, FinishedUnconverged, Failed, Lost or Unreachable. | `Text` |
 | Directions | Dirs | Each direction case and its convergence verdict on the remote. | `Text` |
 | Log |  | The tail of the remote run.log, then this component's own steps. | `Text` |
-| Tunnel |  | The ssh command that makes the remote progress page http://localhost:<port>. | `Text` |
+| Tunnel |  | The ssh command that makes the remote progress page http://127.0.0.1:<port>/. | `Text` |
 | Study Folder | Folder | The local study folder (Fetch writes into it). | `Text` |

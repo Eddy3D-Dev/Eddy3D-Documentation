@@ -17,13 +17,15 @@ Write results as files anyone can open without Rhino: ONE self-contained HTML vi
 | Sets | S | One set name per branch (or one for all): switchable groups such as directions, seasons, or "Existing" / "Proposed". Two sets holding layers of the same name get the viewer's swipe and difference comparison. | `Text` |
 | Units | U | Unit per branch (or one for all), e.g. m/s, °C. | `Text` |
 | Classes | C | Class table for categorical layers: a Wind Comfort Criteria object, a metric name ("Lawson LDDC", "Davenport" …) or class labels best first. Applied to every branch whose values are category numbers (1..n; 0 = no data, as Pedestrian Wind Comfort's Rank). | `Generic Data` |
-| Context | Ctx | Buildings, terrain, trees, ground layers, in the site's clay look. A mesh from City Surface, LiDAR Site, Site Look or Site Context is drawn as what it is (trees green, water blue …); any other mesh as a building. Empty with a wind Study wired: the building and terrain surfaces the study was meshed from. | `Mesh` |
+| Context | Ctx | Buildings, terrain, trees, ground layers, in the site's clay look. A mesh from City Surface, LiDAR Site, Site Look or Site Context is drawn as what it is (trees green, water blue …); any other mesh is split into its ground and its buildings. Empty with a wind Study wired: the building and terrain surfaces the study was meshed from. | `Mesh` |
 | Latitude | Lat | Latitude of the model origin (0,0), +Y north. With Longitude, GeoTIFFs are written in UTM and the viewer reads out latitude/longitude. Empty: the Study's wind-climate site, if any. | `Number` |
 | Longitude | Lon | Longitude of the model origin (0,0). | `Number` |
 | Study |  | The case the results came from: a Wind Study (or its folder), or any case a Probe accepts. Fills every input left empty — Folder (<case>/share), Title, site, Context — and adds the origin (engine, directions, Eddy3D version, the study report, the wind climate as a wind rose). A Wind Conditions record may be wired too (the wind rose). | `Generic Data` |
 | Formats | F | Which files: a choice, or a list such as "html,glb,tif,pdf,png". | `Text` |
 | Color Map | CM | Colour ramp of every continuous layer — pick the same map as the legend on the canvas. Class layers keep their class colours. | `Text` |
 | Steps |  | Bands the colour bar is cut into: every value in a band takes one colour, in the map, the legend and the viewer. 0 (or 1) keeps the smooth ramp; at most 64. | `Integer` |
+| Vectors | Vec | Optional velocity vectors (one branch per layer, or one shared branch). Overlays curved quivers (path-following arrows scaled by speed with a matching speed key) on PNG, PDF, Site Report and HTML exports; when Values is empty, vector magnitude \|V\| supplies the layer values. | `Vector` |
+| Notes |  | What was calculated, for the page's "About the study": wire the Report of the component the Values come from (Sun Hours names its period, weather and time step). A line "Label: value" becomes a row of its own. | `Text` |
 | Write | W | Write the bundle. Edge-triggered: a click, or a wired value turning true, writes once. | `Boolean` |
 
 #### Output

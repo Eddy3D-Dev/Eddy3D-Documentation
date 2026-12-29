@@ -18,6 +18,4 @@ Puts two weather files of one site side by side before one of them drives a stud
 | Quantities | Names | The quantities compared, with their units. | `Text` |
 | Annual A | A | Each quantity over the year in file A (mean, or sum for radiation and precipitation). | `Number` |
 | Annual B | B | The same in file B. | `Number` |
-| Monthly Difference | Diff | B minus A for each month, one branch per quantity. | `Number` |
-| Distance | Dist | Distance between the two files' stated locations (km). | `Number` |
 | Report |  | The summary and the monthly tables (Markdown). | `Text` |

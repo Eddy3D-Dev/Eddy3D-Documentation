@@ -12,7 +12,7 @@ Routes a design storm over the graded terrain and reports ponding depth, flow ve
 | Storm |  | The design storm from Design Storm. Not needed in Fast mode, which reads the terrain alone. | `Generic Data` |
 | Settings |  | Solver settings. Leave unconnected for defaults suited to a 1–5 m urban raster. | `Generic Data` |
 | Mode |  | Fast: terrain analytics only — instant, and enough for most grading questions. Full: adds the shallow-water solve for depth and velocity under the design storm. | `Text` |
-| Engine |  | Who solves the shallow water. Auto: the OpenCL GPU when there is one, else the CPU. GPU: the OpenCL GPU; a fallback to the CPU is reported, never silent. CPU: every core, in double. | `Text` |
+| Engine |  | Who solves the shallow water. Auto: the OpenCL GPU when there is one (single precision on Apple GPUs), else the CPU. GPU: the OpenCL GPU; a fallback to the CPU is reported, never silent. CPU: every core, in double. | `Text` |
 | Run |  | Route the storm. Works as an inline button or as a wired toggle — with a wire held true, the run relaunches whenever the inputs change. | `Boolean` |
 
 #### Output

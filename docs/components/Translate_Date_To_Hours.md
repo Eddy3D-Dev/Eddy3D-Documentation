@@ -8,7 +8,7 @@ Translate a Ladybug analysis period to hours of the year.
 
 | Name | Nickname | Description | Type |
 | ---- | -------- | ----------- | ---- |
-| Analysis Period | Period | Analysis period (Ladybug format), e.g. (2,2,2) and (11,11,11) for the second hour of February 2nd until the 11th hour of November 11th. | `Text` |
+| Analysis Period | Period | Analysis period (Ladybug format), e.g. (2,2,2) and (11,11,11) for hours 2 to 11 of every day from February 2nd to November 11th. Dates and hours wrap when the start is later than the end. | `Text` |
 
 #### Output
 

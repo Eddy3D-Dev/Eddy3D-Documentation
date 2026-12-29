@@ -19,8 +19,8 @@ Build a CO2 species case (OpenFOAM 14 multicomponentFluid) with a breathing mani
 | Occupant | O | Optional occupant (Occupant CO2 component). When given, the mouth's exhaled CO2 and peak velocity are derived from age, activity and minute volume instead of from the Exhaled CO2 and Breaths inputs. | `Generic Data` |
 | Ambient CO2 | A | Initial/background CO2 (ppm). | `Number` |
 | Duration | T | Simulated seconds. | `Number` |
-| Probes | P | Probe points sampled for CO2 and temperature. | `Point` |
-| Extras |  | Optional user additions from the Refinement Region and Custom Function Object components. Applied every time the case is written, so they survive a re-write. | `Generic Data` |
+| Probes | P | Probe points sampled for CO2 and temperature. Branches are flattened. | `Point` |
+| Extras |  | Optional user additions from the Refinement Region and Custom Function Object components. Applied every time the case is written, so they survive a re-write. Branches are flattened. | `Generic Data` |
 | Engine |  | OpenFOAM 14 execution environment for this case: FoamWin, WSL, or Containerized (Docker/Podman). Read by the Run component. | `Text` |
 | Write | W | Click to write the case to disk. Resets automatically so it never re-writes on recompute. | `Boolean` |
 | Clear | X | Click to delete the case folder. Resets automatically so it never re-deletes on recompute. | `Boolean` |
