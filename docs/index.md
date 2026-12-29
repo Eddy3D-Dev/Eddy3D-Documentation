@@ -77,6 +77,8 @@ Eddy3D is free for all users. To keep it that way, the plugin collects anonymous
 
 The analytics server also derives country, region and city from the IP address. Network organization and city together are the most identifying pair: a small institution in a small town can single out one lab.
 
+From version 1.28.1, Eddy3D also sends run timings after a simulation or analysis, so that run times can be compared between computers. Each record holds the Eddy3D version, the engine or analysis, the mesh size, iterations, timings and whether the run finished, the processor and graphics card models, core count, memory, operating system, the time of the run, and a random ID created on your computer. File names, folder paths, geometry, results and log text are not sent. As with any connection, the server receives your IP address.
+
 ## Requirements
 
 | Module   | Overview                                                     | Core engine            | Package | Rhino (ver) | OS support  | OpenFOAM (ver) | Radiance (ver) |
